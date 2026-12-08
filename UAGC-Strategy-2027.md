@@ -111,7 +111,25 @@ The sync also shows about 24 programs added and 21 dropped versus the earlier pr
 ### 2.4 Brand and domain migration: uagc.edu to the Arizona brand
 UAGC is being retired as a brand and relaunched under the University of Arizona brand, with uagc.edu content moving to an Arizona domain or subdomain. This reshapes the whole strategy: brand-confusion content from 2025 (for example the "University of Arizona vs. UAGC" explainer) becomes migration messaging, and every content and SEO target below has to survive the move.
 
-`TODO(migration)`: target domain/subdomain structure, timeline, URL mapping and 301 plan, preserving rankings and backlinks, branded-search transition, Search Console and analytics continuity, structured data and AI-answer (LLM) brand facts, and risk/rollback checkpoints.
+Full plan: [UAGC-Domain-Migration-SEO-Plan.md](https://github.com/omac049/UAGC-Strategic-Intelligence/blob/claude/project-thread-0h8i0x/UAGC-Domain-Migration-SEO-Plan.md) ([PR 3](https://github.com/omac049/UAGC-Strategic-Intelligence/pull/3)). The destination is not confirmed yet. The plan assumes a dedicated arizona.edu subdomain with a 1:1 move, and covers merging into online.arizona.edu or a www.arizona.edu subfolder as alternatives.
+
+uagc.edu is not just a website move, it is a **domain change plus a brand retirement**, which is the riskiest kind of migration. Redirects can carry rankings for non-brand pages, but they cannot carry demand for a name people stop searching for.
+
+**What is at stake (Semrush US, Nov 2026):**
+- ~40,000 ranking keywords and ~156,000 estimated monthly organic visits across uagc.edu and its subdomains.
+- 6,162 referring domains and ~109,000 backlinks (Authority Score 57), including Wikipedia, Forbes, US News, NIH, Britannica, Healthline and wikiHow.
+- About 62% of Search Console clicks in the top 1,000 queries are branded ("uagc", "university of arizona global campus", "ashford") (GSC export, Jul 2024 to Jul 2025).
+
+**Non-negotiables:**
+1. One-hop 301 redirects for every URL that has traffic, links or is indexed, page-to-equivalent-page, on every uagc.edu subdomain (and on the legacy ashford.edu chain), kept for **at least 3 years**, ideally permanently.
+2. Change of Address in Search Console for **every** uagc.edu variant (www, apex and each subdomain), as Google's guidance now requires.
+3. Move content 1:1 first, redesign and consolidate later. Never change domain, templates, URL structure and brand on the same day if it can be avoided.
+4. A dual-brand bridge period ("UAGC is now [new name], part of the University of Arizona") on page, in titles and in structured data, so search engines and AI answer engines connect the old and new entity.
+5. Benchmarks captured before launch and a monitored, staged cutover with a rollback plan.
+
+**Expected impact:** plan for a 10% to 30% dip in non-brand organic traffic for 2 to 4 months after cutover, recovering by month 6 if redirects are clean. Branded "uagc" traffic will decline permanently as the name fades; the goal is to have the new brand capture that intent, not to keep it.
+
+**Timeline:** ~6 months from decision to cutover, plus 12 months of post-move monitoring (section 12).
 
 ---
 
@@ -128,7 +146,7 @@ Carried forward from the 2026 proposal, with the 2025 funnel model mapped onto t
 | 5. Humanize the brand | Student and faculty stories, one story to many assets | All | 2025 humanization, 2026 PDF |
 | 6. Rich media and reach | Webinars, video, media refresh, newsletter, social, partners | Discovery | 2026 PDF |
 | 7. Personalization | Persona paths, personalized post-RFI, channel-specific landing variants (built in Groundwork); extend with cookie/UTM data | All | 2026 PDF (was blank), cookie/ project, Groundwork |
-| 0. Migration (overrides all) | Move uagc.edu to the Arizona brand without losing search visibility or leads | All | `TODO(migration)` |
+| 0. Migration (overrides all) | Move uagc.edu to the Arizona brand without losing search visibility or leads: 1:1 move, one-hop 301s, dual-brand bridge, staged cutover | All | Migration plan (2.4) |
 | 8. SEO health | Quarterly audit and refresh, annual compliance review, blog redesign | All | 2026 PDF |
 
 ---
@@ -205,7 +223,11 @@ Status from the Groundwork map (Dec 8, 2026). "Module" means the idea now lives 
 KPIs by funnel stage (carried from the 2025 roadmap): discovery (organic traffic, branded search, backlinks, rankings), research (comparison and program page traffic, engagement, assisted conversions), decision (application starts and completions, RFIs, advisor bookings, enrollments).
 
 ### 6.1 Targets
-`TODO(metrics)`: 2027 targets for CTR, clicks, RFIs, enrollments, set from the measured 2025 to 2026 trend.
+`TODO`: set 2027 targets once a same-scope GSC baseline exists (2.1). Constraints the targets must respect:
+- **Migration dip:** allow a 10–30% non-brand organic dip for 2–4 months after cutover, recovering by month 6.
+- **Brand decline:** about 62% of top-query clicks are branded ("uagc", "university of arizona global campus", "ashford"). That demand will fall as the name retires. Track new-brand capture of that intent, not "uagc" traffic.
+- **Measure from the new property:** set up GSC and analytics for the new domain before cutover and report old + new combined through the transition.
+- **A/B test:** use the Groundwork test scorecard (early Jan 2027) to set inquiry to app start and 14-day decision rate targets.
 
 ---
 

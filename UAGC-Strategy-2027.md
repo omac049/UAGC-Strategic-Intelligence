@@ -34,6 +34,11 @@
 ### 2.3 Degree portfolio changes
 `TODO(degrees)`: new, renamed, and retired programs since mid-2025, and the content each one now needs.
 
+### 2.4 Brand and domain migration: uagc.edu to the Arizona brand
+UAGC is being retired as a brand and relaunched under the University of Arizona brand, with uagc.edu content moving to an Arizona domain or subdomain. This reshapes the whole strategy: brand-confusion content from 2025 (for example the "University of Arizona vs. UAGC" explainer) becomes migration messaging, and every content and SEO target below has to survive the move.
+
+`TODO(migration)`: target domain/subdomain structure, timeline, URL mapping and 301 plan, preserving rankings and backlinks, branded-search transition, Search Console and analytics continuity, structured data and AI-answer (LLM) brand facts, and risk/rollback checkpoints.
+
 ---
 
 ## 3. Strategic pillars
@@ -43,12 +48,13 @@ Carried forward from the 2026 proposal, with the 2025 funnel model mapped onto t
 | Pillar | Goal | Funnel stage | Carried from |
 |---|---|---|---|
 | 1. Authority | SME/faculty articles and research that set UAGC apart from generic AI content | Discovery | 2026 PDF, 2025 Tier 1 research studies |
-| 2. Competitive clarity | Win comparison shoppers (U of A connection, competitor and accreditation comparisons) | Research | 2025 roadmap Sprint 1 |
+| 2. Competitive clarity | Win comparison shoppers (Arizona brand transition, competitor and accreditation comparisons) | Research | 2025 roadmap Sprint 1 |
 | 3. Program discoverability | Every degree has complete, current pages plus "What can I do with…" and "X vs Y" hub content | Research / Decision | 2026 content hub project, `TODO(degrees)` |
 | 4. Conversion paths | Application guide, start dates, financial aid tools, RFI flow | Decision | 2025 Sprint 3 |
 | 5. Humanize the brand | Student and faculty stories, one story to many assets | All | 2025 humanization, 2026 PDF |
 | 6. Rich media and reach | Webinars, video, media refresh, newsletter, social, partners | Discovery | 2026 PDF |
 | 7. Personalization | Cookie/UTM-driven personalization across site and blog | All | 2026 PDF (was blank), cookie/ project, `TODO(weblayout)` |
+| 0. Migration (overrides all) | Move uagc.edu to the Arizona brand without losing search visibility or leads | All | `TODO(migration)` |
 | 8. SEO health | Quarterly audit and refresh, annual compliance review, blog redesign | All | 2026 PDF |
 
 ---

@@ -10,14 +10,11 @@
 
 ## 1. Executive summary
 
-`TODO(metrics)`: one paragraph on where UAGC stood in mid-2025, where it stands now, and the goal for 2027.
+The 2025 plan aimed to turn huge search visibility into clicks with about 23 new SEO content pieces. That plan largely became **Project Groundwork**, a conversion redesign (7 templates, 49 modules, A/B test live since Dec 1, 2026) that turned many planned articles into page modules. On-site conversion improved, but **organic search shrank**: estimated traffic is down 54% and ranking keywords down 72% since July 2025, and undergrad leads fell 45%. The degree catalog changed substantially (57 programs, several renames and removals), and **uagc.edu is moving to the University of Arizona brand**. The 2027 strategy is therefore about protecting and rebuilding search visibility through the migration, filling the editorial gaps Groundwork left (expert content, content hub, research), and setting honest, measurable baselines.
 
-**2025 baseline (from the SEO/CRO audit, July 2025):**
-- 45.7M annual impressions, 25.8K clicks, 0.056% CTR
-- Goal set then: +15K to 25K monthly clicks in 12 months, 1.5 to 2% CTR
-- Proof point: Nursing pages at 24.75% CTR
+**2025 baseline (SEO/CRO audit, July 2025):** 45.7M impressions, 25.8K clicks, 0.056% CTR; goal +15–25K clicks/mo and 1.5–2% CTR. This baseline doesn't match its own GSC export (28.3M impressions, 56.2K clicks, 0.20% CTR), so it is retired. See 2.1.
 
-**Current state:** `TODO(metrics)`
+**Current state (Dec 2026):** ~156K organic visits/mo (Semrush est.), 40K ranking keywords, 93% of them showing an AI Overview; program pages holding at ~6.9K visits/mo; 7.2% of visits reach the RFI thank-you page.
 
 **2027 goals:** `TODO(metrics)` (targets reset from measured growth, not carried over from 2025)
 
@@ -26,13 +23,44 @@
 ## 2. What changed since 2025
 
 ### 2.1 Scorecard: 2025 plan vs. what happened
-`TODO(metrics)`: table of each 2025 target (CTR, clicks, RFIs, enrollments, content pieces) with baseline, target, and actual.
+Source: growth check, Dec 8, 2026 (`growth-check/then-vs-now-2025-vs-2026.md` in project files): Semrush US monthly, Contentsquare Sep 7–Dec 7 2026, and GSC/lead data from Groundwork (through Apr 2026).
 
-**Early numbers from Groundwork (to be confirmed by the metrics research):**
-- GSC, whole uagc.edu, Apr 2025–Apr 2026: 1.73M clicks, 165.8M impressions, 1.04% CTR, avg. position 15.0. *Not comparable* to the 2025 0.056% baseline, which used a narrower scope (the new figure includes portal and login traffic).
-- Organic clicks, Apr–Oct 2025 vs. Oct 2025–Apr 2026: homepage −41.6%, Writing Center −31.8%, management blog −49.7%. AI Overviews are the likely cause.
-- Leads, Oct 2025–Mar 2026 vs. Apr–Sep 2025: undergrad 149,356 (−45%), enrollments 2,629 (−32%); grad 26,467 (−13%), enrollments 698 (−30%). Brand/navigational traffic drove about 44% of enrollments, which makes the brand migration (2.4) high-risk.
-- GA4, 12 months: about 11.1M sessions, 348K conversions, 60% mobile; organic 1.57M sessions and 27.7K conversions; AI referral traffic 21.5K sessions.
+**Headline: organic search shrank, it didn't grow.**
+
+| Metric (Semrush, US) | Jul 2025 (audit) | Nov 2026 | Change |
+|---|---|---|---|
+| Organic traffic (est./mo) | 335K | 156K | −54% |
+| Ranking keywords | 140K | 40K | −72% |
+| Keywords in positions 1–3 | 4,968 | 2,314 | −53% |
+| Keywords in positions 4–10 | 10,395 | 4,256 | −59% |
+| Share of keywords with an AI Overview | 59% | 93% | |
+| Paid keywords | 153 | 11 | Paid search almost gone |
+| /online-degrees/ traffic | 6.4K | 6.9K | +8% (keywords −53%) |
+
+- Steepest drops: **Dec 2025 (−38% MoM)** and **May 2026 (−29% MoM)**. Check these against site releases and program-page changes.
+- Peers over the same period: SNHU traffic flat (+0.2%), Purdue Global −24%. AI Overviews explain part of UAGC's decline, but not all of it.
+- None of the audit's generic head terms ("online degrees", "online master's degrees", "online bachelor's degrees", "business degree online") rank in the top 100.
+- Most remaining organic traffic is the student portal, Writing Center and a few off-audience blog posts, not prospective-student pages.
+- GSC (Groundwork): clicks Apr–Oct 2025 vs. Oct 2025–Apr 2026 fell on the homepage (−41.6%), Writing Center (−31.8%) and management blog (−49.7%).
+- **Leads**, Oct 2025–Mar 2026 vs. Apr–Sep 2025: undergrad leads −45% (149K), enrollments −32% (2,629); grad leads −13% (26.5K), enrollments −30% (698). Brand/navigational traffic drove about 44% of enrollments.
+
+**2025 goals scored:**
+
+| 2025 goal | Status |
+|---|---|
+| CTR 1.5–2%, +15–25K clicks/mo | **Can't score yet**: needs a same-scope GSC export (see baseline note) |
+| Masters page avg. position 11.6 → 7 | Worse: "online master's degree(s)" not in top 100 |
+| "online degrees" from 60+ to page 1 | Worse: not in top 100 |
+| Organic traffic +20–35% | Missed: −54% sitewide; program pages flat |
+| Brand-term ranking | Fine: "uagc" ranks #1–2 |
+| Pages per session 2.9 → 3.8 | 3.68 (directional, different tool) |
+| Session duration 3.1 → 4.2 min | 5.3 min (directional) |
+| RFI conversion 6.5–8.5% | 7.2% of visits reached the RFI thank-you page (directional; likely fewer, higher-intent visitors) |
+| Core Web Vitals 50%+ mobile URLs good | Not re-measured |
+
+**The 2025 baseline was wrong.** The report's 45.7M impressions / 25.8K clicks / 0.056% CTR doesn't match its own GSC export (Dates.csv, /online-degrees/, Jul 2024–Jul 2025: **28.3M impressions, 56.2K clicks, 0.20% CTR**). The goal didn't add up either: 1.5–2% CTR on 3.8M impressions/mo would be 57–76K clicks, not 15–25K. The whole-site GSC figure (1.04% CTR, Apr 2025–Apr 2026) includes the portal and is not comparable. **Do not present 0.056% → 1.04% as growth.**
+
+**To close the gap:** export 16 months of GSC Performance data twice (whole site, and filtered to /online-degrees/) and set one documented baseline for 2027.
 
 ### 2.2 What the 2025 roadmap turned into: Project Groundwork
 Source: [brainstorming-weblayout](https://github.com/omac049/brainstorming-weblayout) ("Project Groundwork"), commit bb6fb64, Dec 8, 2026. Full map: `strategy-refresh/weblayout-project-map.md` in project files.

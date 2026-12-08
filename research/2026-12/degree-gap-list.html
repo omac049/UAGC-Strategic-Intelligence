@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Degree Catalog Gap List | UAGC Strategic Intelligence</title>
+<meta name="description" content="Degree Catalog Gap List: University of Arizona Global Campus strategic intelligence, as of December 8, 2026.">
+<style>
+  body { margin: 0; background: var(--white); font-size: 16px; line-height: 24px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 16px; top: 16px; background: var(--white); padding: 8px; z-index: 10; }
+  .doc-nav { background: var(--arizona-blue-dark); color: var(--white); padding: 12px 32px; font-size: 14px; line-height: 18px; }
+  .doc-nav a { color: var(--white); text-decoration: none; font-weight: 600; }
+  .doc-nav a:hover { color: var(--sky); text-decoration: underline; }
+  .doc-nav span { color: var(--silver); margin: 0 8px; }
+  .doc-header { background: var(--arizona-blue); color: var(--white); padding: 32px; }
+  .doc-header .eyebrow { margin: 0; font-size: 12px; line-height: 16px; letter-spacing: .5px; text-transform: uppercase; font-weight: 600; }
+  .doc-header h1 { margin: 8px 0 0; font-size: 32px; line-height: 40px; font-weight: 700; color: var(--white); }
+  .doc-header .meta { margin: 8px 0 0; color: var(--sky); }
+  .pill { display: inline-block; margin-left: 8px; padding: 0 8px; border-radius: 8px; font-size: 12px; line-height: 20px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; vertical-align: middle; }
+  .pill.current { background: var(--white); color: var(--arizona-blue); }
+  .pill.research { background: var(--blue); color: var(--white); }
+  .pill.superseded { background: var(--orange); color: var(--black); }
+  .layout { max-width: 1280px; margin: 0 auto; padding: 32px; display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 48px; }
+  .toc { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow: auto; font-size: 14px; line-height: 18px; border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; background: var(--light-gray-30); }
+  .toc h2 { font-size: 12px; line-height: 16px; text-transform: uppercase; letter-spacing: .5px; color: var(--dark-gray); margin: 0 0 8px; }
+  .toc ul { list-style: none; margin: 0; padding-left: 0; }
+  .toc ul ul { padding-left: 16px; }
+  .toc li { margin: 4px 0; }
+  aside.toc li a { color: var(--arizona-blue); text-decoration: none; }
+  aside.toc li a:hover { color: var(--arizona-red); text-decoration: underline; }
+  .toc .toc { border: 0; padding: 0; background: none; position: static; max-height: none; }
+  article { min-width: 0; color: var(--black); }
+  article h2 { color: var(--arizona-blue); font-size: 28px; line-height: 40px; font-weight: 600; margin: 48px 0 16px; padding-top: 16px; border-top: 4px solid var(--arizona-red); }
+  article h3 { color: var(--arizona-blue); font-size: 22px; line-height: 32px; font-weight: 600; margin: 32px 0 8px; }
+  article h4 { color: var(--arizona-blue); font-size: 18px; line-height: 24px; font-weight: 600; margin: 24px 0 8px; }
+  article p, article li { max-width: 80ch; }
+  article a { color: var(--arizona-red); text-decoration: underline; }
+  article a:hover, article a:active { color: var(--arizona-red-dark); }
+  article a:visited { color: var(--purple); }
+  article blockquote { margin: 16px 0; padding: 16px 24px; background: var(--light-gray-30); border-left: 4px solid var(--arizona-red); border-radius: 8px; }
+  article blockquote p { margin: 0 0 8px; }
+  article blockquote p:last-child { margin: 0; }
+  article code { font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 14px; background: var(--light-gray-30); padding: 0 4px; border-radius: 4px; }
+  article pre { background: var(--light-gray-30); border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; overflow: auto; }
+  article pre code { background: none; padding: 0; }
+  article hr { border: 0; border-top: 1px solid var(--light-gray); margin: 32px 0; }
+  .table-wrap { overflow-x: auto; margin: 16px 0 24px; border: 1px solid var(--light-gray); border-radius: 8px; }
+  article table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 20px; }
+  article th, article td { padding: 8px 12px; border: 1px solid var(--light-gray); text-align: left; vertical-align: top; }
+  article thead th { position: sticky; top: 0; }
+  article td.num, article th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .doc-footer { border-top: 1px solid var(--light-gray); background: var(--light-gray-30); color: var(--dark-gray); font-size: 14px; line-height: 18px; padding: 24px 32px; }
+  .doc-footer a { color: var(--arizona-red); }
+  @media (max-width: 960px) {
+    .layout { grid-template-columns: 1fr; padding: 24px 16px; gap: 24px; }
+    .toc { position: static; max-height: none; }
+    .doc-header h1 { font-size: 24px; line-height: 32px; }
+    article h2 { font-size: 24px; line-height: 32px; }
+  }
+  @media print {
+    @page { size: letter; margin: 0.5in; }
+    .doc-nav, .toc, .skip { display: none; }
+    .layout { display: block; padding: 0; }
+    .doc-header { padding: 16px; }
+    .table-wrap { overflow: visible; }
+    article h2 { break-after: avoid; }
+    article table { break-inside: auto; }
+  }
+</style>
+<link rel="stylesheet" href="../../assets/uagc-brand.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<nav class="doc-nav" aria-label="Breadcrumb"><a href="../../index.html">Strategic Intelligence Hub</a><span aria-hidden="true">›</span>Degree Catalog Gap List</nav>
+<header class="doc-header">
+  <p class="eyebrow">University of Arizona Global Campus</p>
+  <h1>Degree Catalog Gap List <span class="pill research">Research</span></h1>
+  <p class="meta">As of December 8, 2026 · Internal working document</p>
+</header>
+<div class="layout">
+  <aside class="toc" aria-label="Contents"><h2>Contents</h2><div class="toc">
+<ul>
+<li><a href="#1-headline">1. Headline</a></li>
+<li><a href="#2-program-changes-since-the-strategy-docs-summer-2025">2. Program changes since the strategy docs (summer 2025)</a></li>
+<li><a href="#3-live-url-problems-checked-dec-8">3. Live URL problems (checked Dec 8)</a></li>
+<li><a href="#4-suggested-content-per-gap">4. Suggested content per gap</a></li>
+<li><a href="#5-what-i-couldnt-verify">5. What I couldn't verify</a></li>
+</ul>
+</div>
+</aside>
+  <article id="content">
+<p><strong>Sources used</strong>
+- Live uagc.edu, checked in a browser on Dec 8, 2026: the bachelor's, master's and doctoral listing pages, plus about 25 program URLs tested one by one.
+- UAGC press releases (six programs relaunched Nov 10, 2025; MPS Leadership Apr 28, 2026; DPS Apr 7, 2026) and the 2026–27 catalog addendum and supplements.
+- <code>brainstorming-weblayout</code>: <code>prototypes/src/lib/program-data.ts</code>, <code>rfi-form-data.ts</code>, <code>organic-online-degrees-data.ts</code>, <code>data/lightcast-embed-codes.csv</code> and the Groundwork lead-funnel data (counts not published here).
+- <code>UAGC-Strategic-Intelligence</code>: the 2025 roadmap, the priority list, the 2026 PDF, and <code>Pages.csv</code> (GSC page clicks, Jul 2024 to Jul 2025).</p>
+<p>This builds on <code>weblayout-project-map.md</code> §4 and doesn't repeat it.</p>
+<h2 id="1-headline">1. Headline</h2>
+<ol>
+<li><strong>The strategy docs have no program-level plan.</strong> The 2025 roadmap and priority list name only a few programs in passing: MBA, Nursing (its CTR is cited as a model), Psychology, Criminal Justice, Cyber, MPH and military. The 2026 PDF has one generic "content hub" line ("What can I do with an X degree", "X vs Y"). It says new programs get reviewed "as they become available" but lists none. So <strong>all 57 current programs lack a content plan</strong>, and so do the 10 programs launched or renamed since summer 2025.</li>
+<li><strong>The live catalog matches the prototype's 57.</strong> The live site shows 4 associate, 33 bachelor's, 19 master's and 1 doctoral program, plus the Post-Bacc Teaching Certificate. The listing pages still say "29 degree programs" (bachelor's) and "17 degree programs" (master's). Those counts are stale on uagc.edu itself.</li>
+<li><strong>Doctoral is now DPS only.</strong> /online-degrees/doctoral lists only the Doctor of Professional Studies in Organizational Leadership, with four specializations and the next start on Jan 12, 2027. Every PhD and the PsyD is gone. Content built on "PhD" (the PhD vs doctorate post is the top blog page, with 5,042 clicks and 714K impressions) now points to programs UAGC no longer offers.</li>
+</ol>
+<h2 id="2-program-changes-since-the-strategy-docs-summer-2025">2. Program changes since the strategy docs (summer 2025)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Program</th>
+<th>Change</th>
+<th>Date</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BA Business Economics</td>
+<td>Relaunched</td>
+<td>Classes Jan 6, 2026</td>
+</tr>
+<tr>
+<td>BA Communication Studies</td>
+<td>Relaunched</td>
+<td>Jan 6, 2026</td>
+</tr>
+<tr>
+<td>BA Health and Wellness</td>
+<td>Relaunched</td>
+<td>Jan 6, 2026</td>
+</tr>
+<tr>
+<td>BA Social Science → <strong>BA Applied Social Science</strong></td>
+<td>Relaunched, then renamed</td>
+<td>Jan 2026; renamed Nov 2026</td>
+</tr>
+<tr>
+<td>BA Supply Chain Management</td>
+<td>Relaunched</td>
+<td>Jan 6, 2026</td>
+</tr>
+<tr>
+<td>MA Teaching and Learning with Technology</td>
+<td>Relaunched</td>
+<td>Jan 6, 2026</td>
+</tr>
+<tr>
+<td><strong>DPS Organizational Leadership</strong></td>
+<td>New</td>
+<td>Starts Jul 7, 2026</td>
+</tr>
+<tr>
+<td><strong>MPS Leadership</strong></td>
+<td>New</td>
+<td>Starts Jul 7, 2026</td>
+</tr>
+<tr>
+<td><strong>MPS Community Health</strong></td>
+<td>New, replaces the MPH</td>
+<td>Nov 2026</td>
+</tr>
+<tr>
+<td>BA Psychology → <strong>BA Applied Psychology</strong></td>
+<td>Renamed</td>
+<td>Nov 2026</td>
+</tr>
+<tr>
+<td>BA Liberal Arts → <strong>BA Applied Liberal Arts</strong></td>
+<td>Renamed</td>
+<td>Nov 2026</td>
+</tr>
+<tr>
+<td>BA Business Leadership → <strong>BA Leadership</strong></td>
+<td>Renamed</td>
+<td>Nov 2026</td>
+</tr>
+<tr>
+<td>BA Sociology</td>
+<td>Retired (still drawing leads)</td>
+<td>Nov 2026</td>
+</tr>
+<tr>
+<td>Master of Public Health</td>
+<td>Retired (see MPS above)</td>
+<td>Nov 2026</td>
+</tr>
+<tr>
+<td>PhD Ed, PhD Human Services, PhD ODL, PsyD, MSN</td>
+<td>Gone from the live catalog</td>
+<td>By 2026</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="3-live-url-problems-checked-dec-8">3. Live URL problems (checked Dec 8)</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Old or used URL</th>
+<th>What it does now</th>
+<th>2024–25 GSC clicks</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>/masters/public-health</td>
+<td class="num"><strong>403</strong></td>
+<td>493 (0.85% CTR)</td>
+<td>301 to /masters/community-health</td>
+</tr>
+<tr>
+<td>/bachelors/sociology</td>
+<td>Redirects to /sociology-archived, which returns <strong>403</strong></td>
+<td class="num">211</td>
+<td>301 to /bachelors/social-science (Applied Social Science)</td>
+</tr>
+<tr>
+<td>/bachelors/psychology</td>
+<td>200, serves Applied Psychology</td>
+<td>758 + 164 (-v2)</td>
+<td>OK. Update title and meta for "applied psychology" queries</td>
+</tr>
+<tr>
+<td>/bachelors/liberal-arts, /social-science, /business-leadership</td>
+<td>200, serve the renamed programs</td>
+<td>430 / – / 445</td>
+<td>OK. The slugs keep their equity</td>
+</tr>
+<tr>
+<td>/bachelors/criminal-justice</td>
+<td class="num">200</td>
+<td class="num">344</td>
+<td>OK</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Wrong hrefs in <code>program-data.ts</code></strong> (the Program Explorer links to these):</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Program</th>
+<th>Prototype href</th>
+<th>Live result</th>
+<th>Correct URL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BS Nursing</td>
+<td>/bachelors/nursing-rn-bsn</td>
+<td class="num">404</td>
+<td>/bachelors/nursing</td>
+</tr>
+<tr>
+<td>BA Homeland Security &amp; EM</td>
+<td>/bachelors/homeland-security</td>
+<td class="num">404</td>
+<td>/bachelors/homeland-security-emergency-management</td>
+</tr>
+<tr>
+<td>MBA</td>
+<td>/masters/mba</td>
+<td class="num">404</td>
+<td>/masters/business-administration</td>
+</tr>
+<tr>
+<td>MISM</td>
+<td>/masters/information-systems</td>
+<td class="num">404</td>
+<td>/masters/information-systems-management</td>
+</tr>
+<tr>
+<td>MPS Community Health</td>
+<td>/masters/public-health</td>
+<td class="num">403</td>
+<td>/masters/community-health</td>
+</tr>
+<tr>
+<td>Master of Accountancy</td>
+<td>/masters/accounting-v2</td>
+<td>Redirects</td>
+<td>/masters/accounting</td>
+</tr>
+<tr>
+<td>BA Social &amp; Criminal Justice</td>
+<td>/bachelors/social-criminal-justice</td>
+<td>Redirects</td>
+<td>/bachelors/criminal-justice</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Other stale data in the prototype</strong>
+- MPS Community Health shows "42 credits, ~21 months". That matches the old MPH and needs checking against the new program page.
+- <code>rfi-form-data.ts</code> still offers "Master of Public Health".
+- <code>organic-online-degrees-data.ts</code> and <code>design-system/pages/online-degrees-hub.md</code> still say "BA in Business Leadership".
+- The Lightcast CSV has no embeds for Communication Studies, Health and Wellness, MATLT, MPS Leadership, MPS Community Health, DPS or the "Applied" names. It still has PhD ×3, PsyD, MSN, Sociology and MPH.
+- Post-Bacc Teaching Certificate isn't in <code>program-data.ts</code>, but it's live and had 490 clicks at 1.35% CTR, among the best CTRs of any program page.</p>
+<h2 id="4-suggested-content-per-gap">4. Suggested content per gap</h2>
+<p>Priority is set by lead volume, organic traffic at risk and how new the program is.</p>
+<p><strong>P1: fix now (traffic or leads at risk)</strong>
+- <strong>MPS Community Health:</strong> set the 301 from the MPH URL. Write "MPH vs MPS in Community Health" (this captures MPH searchers honestly; the old MPH wasn't CEPH-accredited), plus "What can you do with a community health master's" and "Community health worker to manager career path".
+- <strong>BA Applied Psychology (largest renamed program):</strong> "Applied psychology vs psychology degree", "What can you do with an applied psychology degree", then a path into the MA Psychology. Add the missing career and salary rows.
+- <strong>DPS Organizational Leadership:</strong> refresh the PhD vs doctorate post so it leads to the DPS. Write "DPS vs PhD vs EdD", "What is a Doctor of Professional Studies", and one page per specialization (Organizational Effectiveness, Education Innovation, Performance Psychology, Human Services Leadership). Update the blog doctoral list, which still shows EdD and PhD.
+- <strong>BA Sociology (retired):</strong> set the 301. Rewrite or redirect any sociology "what can I do" posts toward Applied Social Science and Applied Behavioral Science.</p>
+<p><strong>P2: new programs with no content at all</strong>
+- <strong>MPS Leadership:</strong> "MPS vs MBA vs MA Org Management". Lean on the "AI-ready leadership" angle from the page copy.
+- <strong>BA Leadership:</strong> "Leadership vs business administration degree". Explain the name change.
+- <strong>BA Supply Chain Management</strong> (best conversion of the relaunches): "What can you do with a supply chain degree", "Supply chain vs operations management".
+- <strong>BA Health and Wellness</strong> (most leads of the relaunches): "Health and wellness degree careers", "Health and wellness vs health care administration".
+- <strong>BA Business Economics, BA Communication Studies:</strong> one "What can you do with…" piece each, plus "Economics vs finance degree".
+- <strong>MA Teaching and Learning with Technology:</strong> "MATLT vs MS Instructional Design &amp; Technology". These two overlap and need clear positioning.
+- <strong>BA Applied Liberal Arts, BA Applied Social Science:</strong> explain what "applied" means. These are degree-completion options for transfer students.</p>
+<p><strong>P3: programs that exist but have no plan in the strategy docs</strong>
+- High lead volume with weak organic presence (avg position 45–60): BA Business Admin, BA Health Care Admin, BA Social &amp; Criminal Justice, BA Homeland Security, BS Cyber, AA Business, AA Early Childhood Education, MA Health Care Admin, MS Criminal Justice. Each needs a "What can you do with…" piece and an "X vs Y" piece, per the 2026 PDF content-hub format.
+- Associate programs moved to 60 credits. Refresh any "how long is an associate degree" content.</p>
+<h2 id="5-what-i-couldnt-verify">5. What I couldn't verify</h2>
+<ul>
+<li>The blog's own URLs for retired degrees. Neither repo tracks blog URLs, so this needs a blog sitemap crawl. The old <code>blog-sitemap.xml</code> in the strategy repo is from 2025.</li>
+<li>Credits and length for MPS Community Health and MPS Leadership. The press release gives 30 credits and 15–18 months for MPS Leadership.</li>
+<li>GSC data after Apr 2026, so traffic on the new program pages is unknown.</li>
+</ul>
+  </article>
+</div>
+<footer class="doc-footer">
+  Source: <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/degree-gap-list.md">degree-gap-list.md</a> (the markdown is the source of truth) · As of December 8, 2026 · Built with scripts/build_plan_pages.py · <a href="../../index.html">Back to the hub</a>
+</footer>
+</body>
+</html>

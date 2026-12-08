@@ -154,7 +154,7 @@ The sync also shows about 24 programs added and 21 dropped versus the earlier pr
 ### 2.4 Brand and domain migration: uagc.edu to the Arizona brand
 UAGC is being retired as a brand and relaunched under the University of Arizona brand, with uagc.edu content moving to an Arizona domain or subdomain. This reshapes the whole strategy: brand-confusion content from 2025 (for example the "University of Arizona vs. UAGC" explainer) becomes migration messaging, and every content and SEO target below has to survive the move.
 
-Full plan: [UAGC-Domain-Migration-SEO-Plan.md](https://github.com/omac049/UAGC-Strategic-Intelligence/blob/claude/project-thread-0h8i0x/UAGC-Domain-Migration-SEO-Plan.md) ([PR 3](https://github.com/omac049/UAGC-Strategic-Intelligence/pull/3)). The destination is not confirmed yet. The plan assumes a dedicated arizona.edu subdomain with a 1:1 move, and covers merging into online.arizona.edu or a www.arizona.edu subfolder as alternatives.
+Full plan: [UAGC-Domain-Migration-SEO-Plan.md](UAGC-Domain-Migration-SEO-Plan.md) ([PR 3](https://github.com/omac049/UAGC-Strategic-Intelligence/pull/3)). The destination is not confirmed yet. The plan assumes a dedicated arizona.edu subdomain with a 1:1 move, and covers merging into online.arizona.edu or a www.arizona.edu subfolder as alternatives.
 
 uagc.edu is not just a website move, it is a **domain change plus a brand retirement**, which is the riskiest kind of migration. Redirects can carry rankings for non-brand pages, but they cannot carry demand for a name people stop searching for.
 

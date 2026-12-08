@@ -79,7 +79,7 @@ These fed the 2027 strategy. Each page now carries a banner saying how current i
 
 ## Styling
 
-All pages follow the UAGC brand for internal reports: Proxima Nova (with Helvetica/Arial fallback), the 2026 reskin palette (Arizona Red `#AB0520`, Arizona Blue `#0C234B`, Sky `#81D3EB`, Blue `#0076A8`, River `#007D8A`), Arizona Blue table headers, underlined Arizona Red links, and KPI tiles with a red top border. Shared tokens live in [assets/uagc-brand.css](assets/uagc-brand.css), which every report loads last. Use University of Arizona Global Campus on first mention, then UAGC; dates as Month DD, YYYY; Oxford comma.
+All pages follow the UAGC brand for internal reports: Proxima Nova (with Helvetica/Arial fallback), the 2026 reskin palette (Arizona Red `#AB0520`, Arizona Blue `#0C234B`, Sky `#81D3EB`, Blue `#0076A8`, River `#007D8A`), Arizona Blue table headers, underlined Arizona Red links, and KPI tiles with a red top border. Shared tokens live in [assets/uagc-brand.css](assets/uagc-brand.css), which every report loads last. Plan-page components (KPI tiles, charts, callouts, timelines) are documented in [docs/design-system.md](docs/design-system.md). Use University of Arizona Global Campus on first mention, then UAGC; dates as Month DD, YYYY; Oxford comma.
 
 ## Plan web pages
 
@@ -87,8 +87,11 @@ Each plan and research doc has a branded HTML page next to its markdown (same na
 
 ```bash
 pip install markdown
-python3 scripts/build_plan_pages.py
+python3 scripts/build_plan_pages.py            # all pages
+python3 scripts/build_plan_pages.py strategy   # one page
 ```
+
+Per-page KPIs, takeaways and charts live in `scripts/page_extras/`.
 
 ## Updating this hub
 

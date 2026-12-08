@@ -5,87 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Growth Check: 2025 vs. 2026 | UAGC Strategic Intelligence</title>
 <meta name="description" content="Growth Check: 2025 vs. 2026: University of Arizona Global Campus strategic intelligence, as of December 8, 2026.">
-<style>
-  body { margin: 0; background: var(--white); font-size: 16px; line-height: 24px; }
-  .skip { position: absolute; left: -9999px; }
-  .skip:focus { left: 16px; top: 16px; background: var(--white); padding: 8px; z-index: 10; }
-  .doc-nav { background: var(--arizona-blue-dark); color: var(--white); padding: 12px 32px; font-size: 14px; line-height: 18px; }
-  .doc-nav a { color: var(--white); text-decoration: none; font-weight: 600; }
-  .doc-nav a:hover { color: var(--sky); text-decoration: underline; }
-  .doc-nav span { color: var(--silver); margin: 0 8px; }
-  .doc-header { background: var(--arizona-blue); color: var(--white); padding: 32px; }
-  .doc-header .eyebrow { margin: 0; font-size: 12px; line-height: 16px; letter-spacing: .5px; text-transform: uppercase; font-weight: 600; }
-  .doc-header h1 { margin: 8px 0 0; font-size: 32px; line-height: 40px; font-weight: 700; color: var(--white); }
-  .doc-header .meta { margin: 8px 0 0; color: var(--sky); }
-  .pill { display: inline-block; margin-left: 8px; padding: 0 8px; border-radius: 8px; font-size: 12px; line-height: 20px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; vertical-align: middle; }
-  .pill.current { background: var(--white); color: var(--arizona-blue); }
-  .pill.research { background: var(--blue); color: var(--white); }
-  .pill.superseded { background: var(--orange); color: var(--black); }
-  .layout { max-width: 1280px; margin: 0 auto; padding: 32px; display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 48px; }
-  .toc { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow: auto; font-size: 14px; line-height: 18px; border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; background: var(--light-gray-30); }
-  .toc h2 { font-size: 12px; line-height: 16px; text-transform: uppercase; letter-spacing: .5px; color: var(--dark-gray); margin: 0 0 8px; }
-  .toc ul { list-style: none; margin: 0; padding-left: 0; }
-  .toc ul ul { padding-left: 16px; }
-  .toc li { margin: 4px 0; }
-  aside.toc li a { color: var(--arizona-blue); text-decoration: none; }
-  aside.toc li a:hover { color: var(--arizona-red); text-decoration: underline; }
-  .toc .toc { border: 0; padding: 0; background: none; position: static; max-height: none; }
-  article { min-width: 0; color: var(--black); }
-  article h2 { color: var(--arizona-blue); font-size: 28px; line-height: 40px; font-weight: 600; margin: 48px 0 16px; padding-top: 16px; border-top: 4px solid var(--arizona-red); }
-  article h3 { color: var(--arizona-blue); font-size: 22px; line-height: 32px; font-weight: 600; margin: 32px 0 8px; }
-  article h4 { color: var(--arizona-blue); font-size: 18px; line-height: 24px; font-weight: 600; margin: 24px 0 8px; }
-  article p, article li { max-width: 80ch; }
-  article a { color: var(--arizona-red); text-decoration: underline; }
-  article a:hover, article a:active { color: var(--arizona-red-dark); }
-  article a:visited { color: var(--purple); }
-  article blockquote { margin: 16px 0; padding: 16px 24px; background: var(--light-gray-30); border-left: 4px solid var(--arizona-red); border-radius: 8px; }
-  article blockquote p { margin: 0 0 8px; }
-  article blockquote p:last-child { margin: 0; }
-  article code { font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 14px; background: var(--light-gray-30); padding: 0 4px; border-radius: 4px; }
-  article pre { background: var(--light-gray-30); border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; overflow: auto; }
-  article pre code { background: none; padding: 0; }
-  article hr { border: 0; border-top: 1px solid var(--light-gray); margin: 32px 0; }
-  .table-wrap { overflow-x: auto; margin: 16px 0 24px; border: 1px solid var(--light-gray); border-radius: 8px; }
-  article table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 20px; }
-  article th, article td { padding: 8px 12px; border: 1px solid var(--light-gray); text-align: left; vertical-align: top; }
-  article thead th { position: sticky; top: 0; }
-  article td.num, article th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
-  .doc-footer { border-top: 1px solid var(--light-gray); background: var(--light-gray-30); color: var(--dark-gray); font-size: 14px; line-height: 18px; padding: 24px 32px; }
-  .doc-footer a { color: var(--arizona-red); }
-  @media (max-width: 960px) {
-    .layout { grid-template-columns: 1fr; padding: 24px 16px; gap: 24px; }
-    .toc { position: static; max-height: none; }
-    .doc-header h1 { font-size: 24px; line-height: 32px; }
-    article h2 { font-size: 24px; line-height: 32px; }
-  }
-  @media print {
-    @page { size: letter; margin: 0.5in; }
-    .doc-nav, .toc, .skip { display: none; }
-    .layout { display: block; padding: 0; }
-    .doc-header { padding: 16px; }
-    .table-wrap { overflow: visible; }
-    article h2 { break-after: avoid; }
-    article table { break-inside: auto; }
-  }
-</style>
 <link rel="stylesheet" href="../../assets/uagc-brand.css">
+<link rel="stylesheet" href="../../assets/uagc-plan.css">
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 <a class="skip" href="#content">Skip to content</a>
-<nav class="doc-nav" aria-label="Breadcrumb"><a href="../../index.html">Strategic Intelligence Hub</a><span aria-hidden="true">›</span>Growth Check: 2025 vs. 2026</nav>
+<nav class="doc-nav" aria-label="Breadcrumb">
+  <span class="crumbs"><a href="../../index.html">Strategic Intelligence Hub</a><span class="sep" aria-hidden="true">›</span>Growth Check: 2025 vs. 2026</span>
+  <button class="nav-btn" type="button" data-print>Print or save PDF</button>
+</nav>
 <header class="doc-header">
-  <p class="eyebrow">University of Arizona Global Campus</p>
-  <h1>Growth Check: 2025 vs. 2026 <span class="pill research">Research</span></h1>
-  <p class="meta">As of December 8, 2026 · Internal working document</p>
+  <div class="doc-header-inner">
+    <p class="eyebrow">University of Arizona Global Campus</p>
+    <h1>Growth Check: 2025 vs. 2026</h1>
+    <p class="meta"><span class="pill research">Research</span><span>As of December 8, 2026</span><span>Internal working document</span></p>
+  </div>
 </header>
+<div class="kpi-strip" role="list"><div role="listitem" class="kpi kpi-down"><span class="kpi-value"><span class="kpi-arrow" aria-hidden="true">▼</span>−54%</span><span class="kpi-label">Est. organic traffic</span><span class="kpi-note">Semrush, Jul 2025 to Nov 2026</span></div><div role="listitem" class="kpi kpi-down"><span class="kpi-value"><span class="kpi-arrow" aria-hidden="true">▼</span>−72%</span><span class="kpi-label">Ranking keywords</span><span class="kpi-note">Semrush, Jul 2025 to Nov 2026</span></div><div role="listitem" class="kpi kpi-up"><span class="kpi-value"><span class="kpi-arrow" aria-hidden="true">▲</span>+8%</span><span class="kpi-label">/online-degrees/ traffic</span><span class="kpi-note">Semrush, Jul 2025 to Nov 2026</span></div><div role="listitem" class="kpi kpi-default"><span class="kpi-value">0.056%</span><span class="kpi-label">CTR baseline retired</span><span class="kpi-note">Didn&#x27;t match its own Search Console export</span></div></div>
 <div class="layout">
-  <aside class="toc" aria-label="Contents"><h2>Contents</h2><div class="toc">
+  <aside class="toc" aria-label="Contents"><details open><summary>Contents</summary><div class="toc">
 <ul>
 <li><a href="#headline">Headline</a></li>
-<li><a href="#1-search-goals-from-seo-cro-audit-uagchtml-and-the-2025-roadmap">1. Search goals from seo-cro-audit-uagc.html and the 2025 roadmap</a><ul>
-<li><a href="#the-baseline-itself-is-inconsistent">The baseline itself is inconsistent</a></li>
-</ul>
-</li>
+<li><a href="#1-search-goals-from-seo-cro-audit-uagchtml-and-the-2025-roadmap">1. Search goals from seo-cro-audit-uagc.html and the 2025 roadmap</a></li>
 <li><a href="#2-semrush-trend-us-monthly">2. Semrush trend (US, monthly)</a></li>
 <li><a href="#3-on-site-and-conversion-contentsquare-sep-7-dec-7-2026">3. On-site and conversion (Contentsquare, Sep 7 – Dec 7, 2026)</a></li>
 <li><a href="#4-other-2025-numbers-not-re-measured">4. Other 2025 numbers not re-measured</a></li>
@@ -94,14 +36,16 @@
 <li><a href="#to-close-the-gaps">To close the gaps</a></li>
 </ul>
 </div>
-</aside>
+</details></aside>
   <article id="content">
-<p>As of Dec 8, 2026. Sources: the 2025 reports in UAGC-Strategic-Intelligence, Semrush (US database, monthly snapshots), and Contentsquare (project 39856, Sep 7 – Dec 7, 2026). Search Console couldn't be checked: the Google account in the browser doesn't have access to the uagc.edu property.</p>
-<h2 id="headline">Headline</h2>
+<section class="takeaways" aria-label="At a glance"><h2 class="takeaways-title">At a glance</h2><ul><li>Organic search shrank: Semrush traffic fell 54% and ranking keywords fell 72% since July 2025.</li><li>Peers held up better (SNHU +0.2%, Purdue Global −24%), so the market explains only part of the drop.</li><li>Program pages held steady on traffic, but none of the audit's generic head terms rank in the top 100.</li><li>The audit's CTR and click goals can't be scored until a same-scope Search Console baseline is set.</li></ul></section><p>As of Dec 8, 2026. Sources: the 2025 reports in UAGC-Strategic-Intelligence, Semrush (US database, monthly snapshots), and Contentsquare (project 39856, Sep 7 – Dec 7, 2026). Search Console couldn't be checked: the Google account in the browser doesn't have access to the uagc.edu property.</p>
+<h2 id="headline">Headline<a class="anchor" href="#headline" aria-label="Link to this section">#</a></h2>
 <p>Organic search didn't grow. It shrank. Semrush estimates uagc.edu's US organic traffic fell 54% between July 2025, when the audit was written, and November 2026 (335K to 156K a month). Ranking keywords fell 72% (140K to 40K). Peers did better over the same period: SNHU held flat on traffic (+0.2%) and Purdue Global fell 24%, so the market and AI Overviews explain part of this, but not all of it. The program pages (/online-degrees/) held steady on traffic (6.4K to 6.9K a month) while their keyword count halved. None of the generic head terms the audit targeted ("online degrees", "online master's degrees", "online bachelor's degrees", "business degree online") rank in the top 100 now.</p>
+<figure class="figure chart"><p class="figure-title">Most Semrush search metrics fell by half or more</p><p class="figure-sub">Change from July 2025 (audit) to November 2026, uagc.edu</p><div class="chart-scroll"><svg class="chart-svg" viewBox="0 0 720 188" role="img" aria-label="Most Semrush search metrics fell by half or more"><line x1="606.0" y1="0" x2="606.0" y2="184" stroke="#D0D0CE" stroke-width="1"/><g class="mark"><title>Organic traffic (est.): ▼ −54%</title><rect x="0" y="0" width="720" height="36" fill="transparent"/><text x="198" y="23.0" text-anchor="end" class="ax">Organic traffic (est.)</text><path d="M606.0,8.0 h-293.0 q-4,0 -4,4 v12 q0,4 4,4 h293.0 z" fill="#AB0520"/><text x="614.0" y="23.0" text-anchor="start" class="val">▼ −54%</text></g><g class="mark"><title>Ranking keywords: ▼ −72%</title><rect x="0" y="36" width="720" height="36" fill="transparent"/><text x="198" y="59.0" text-anchor="end" class="ax">Ranking keywords</text><path d="M606.0,44.0 h-392.0 q-4,0 -4,4 v12 q0,4 4,4 h392.0 z" fill="#AB0520"/><text x="614.0" y="59.0" text-anchor="start" class="val">▼ −72%</text></g><g class="mark"><title>Positions 1–3: ▼ −53%</title><rect x="0" y="72" width="720" height="36" fill="transparent"/><text x="198" y="95.0" text-anchor="end" class="ax">Positions 1–3</text><path d="M606.0,80.0 h-287.5 q-4,0 -4,4 v12 q0,4 4,4 h287.5 z" fill="#AB0520"/><text x="614.0" y="95.0" text-anchor="start" class="val">▼ −53%</text></g><g class="mark"><title>Positions 4–10: ▼ −59%</title><rect x="0" y="108" width="720" height="36" fill="transparent"/><text x="198" y="131.0" text-anchor="end" class="ax">Positions 4–10</text><path d="M606.0,116.0 h-320.5 q-4,0 -4,4 v12 q0,4 4,4 h320.5 z" fill="#AB0520"/><text x="614.0" y="131.0" text-anchor="start" class="val">▼ −59%</text></g><g class="mark"><title>/online-degrees/ traffic: ▲ +8%</title><rect x="0" y="144" width="720" height="36" fill="transparent"/><text x="198" y="167.0" text-anchor="end" class="ax">/online-degrees/ traffic</text><path d="M606.0,152.0 h40.0 q4,0 4,4 v12 q0,4 -4,4 h-40.0 z" fill="#0076A8"/><text x="658.0" y="167.0" text-anchor="start" class="val">▲ +8%</text></g></svg></div><figcaption class="figure-source">Source: Semrush, US database, monthly snapshots · As of December 8, 2026 · Grain: month (July 2025 vs. November 2026)</figcaption><details class="data-view"><summary>Show data</summary><div class="table-wrap"><table><caption>Most Semrush search metrics fell by half or more</caption><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>Organic traffic (est.)</td><td class="num">−54%</td></tr><tr><td>Ranking keywords</td><td class="num">−72%</td></tr><tr><td>Positions 1–3</td><td class="num">−53%</td></tr><tr><td>Positions 4–10</td><td class="num">−59%</td></tr><tr><td>/online-degrees/ traffic</td><td class="num">+8%</td></tr></tbody></table></div></details></figure>
+
 <p>The audit's CTR and click goals can't be scored yet, because they need Search Console. Its baseline numbers also don't match the Search Console export saved next to it (details below).</p>
 <p>On-site behavior and lead conversion look better than the 2025 baselines. They come from a different tool, though, so treat them as directional only.</p>
-<h2 id="1-search-goals-from-seo-cro-audit-uagchtml-and-the-2025-roadmap">1. Search goals from seo-cro-audit-uagc.html and the 2025 roadmap</h2>
+<h2 id="1-search-goals-from-seo-cro-audit-uagchtml-and-the-2025-roadmap"><span class="sec-num" aria-hidden="true">1</span><span>Search goals from seo-cro-audit-uagc.html and the 2025 roadmap</span><a class="anchor" href="#1-search-goals-from-seo-cro-audit-uagchtml-and-the-2025-roadmap" aria-label="Link to this section">#</a></h2>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -188,10 +132,14 @@
 </tr>
 </tbody>
 </table></div>
-<h3 id="the-baseline-itself-is-inconsistent">The baseline itself is inconsistent</h3>
+<h3 id="the-baseline-itself-is-inconsistent">The baseline itself is inconsistent<a class="anchor" href="#the-baseline-itself-is-inconsistent" aria-label="Link to this section">#</a></h3>
 <p>The GSC export in the repo (Dates.csv, filtered to pages containing /online-degrees/, Jul 12 2024 – Jul 11 2025) shows <strong>56,239 clicks, 28.25M impressions and a 0.20% CTR</strong>, which is about 4.7K clicks a month. The report's 25.8K clicks, 45.7M impressions and 0.056% CTR come from a different scope that isn't documented. The goal also doesn't add up: at 3.8M impressions a month, a 1.5–2% CTR would mean 57–76K clicks a month, not 15–25K. The rewrite should set one documented GSC baseline (property, filter and date range) and restate the goals from it.</p>
+<aside class="callout callout-warning" role="note"><span class="callout-icon" aria-hidden="true">!</span><div><p class="callout-title">The 2025 CTR baseline is retired</p><p>The audit's 0.056% CTR, 25.8K clicks, and 45.7M impressions don't match the Search Console export saved next to it (0.20% CTR for /online-degrees/). Don't score goals against it. Set one documented baseline (property, filter, and date range) and restate the goals from that.</p></div></aside>
+
 <p>The reputation report (updated Jan 2026) quotes GSC at 47K clicks and 9.6M impressions for 28 days, a 0.49% CTR. That is probably sitewide, including the student portal and branded traffic, so it isn't comparable to the 2025 baseline either. If it is right, though, sitewide clicks were well above the audit's 2.15K a month by early 2026.</p>
-<h2 id="2-semrush-trend-us-monthly">2. Semrush trend (US, monthly)</h2>
+<h2 id="2-semrush-trend-us-monthly"><span class="sec-num" aria-hidden="true">2</span><span>Semrush trend (US, monthly)</span><a class="anchor" href="#2-semrush-trend-us-monthly" aria-label="Link to this section">#</a></h2>
+<figure class="figure chart"><p class="figure-title">UAGC lost more organic traffic than its peers</p><p class="figure-sub">Change in estimated US organic traffic, July 2025 to November 2026</p><div class="chart-scroll"><svg class="chart-svg" viewBox="0 0 720 116" role="img" aria-label="UAGC lost more organic traffic than its peers"><line x1="648.4" y1="0" x2="648.4" y2="112" stroke="#D0D0CE" stroke-width="1"/><g class="mark"><title>snhu.edu: ▲ +0.2%</title><rect x="0" y="0" width="720" height="36" fill="transparent"/><text x="198" y="23.0" text-anchor="end" class="ax">snhu.edu</text><path d="M648.4,8.0 h-2.0 q4,0 4,4 v12 q0,4 -4,4 h--2.0 z" fill="#0076A8"/><text x="658.4" y="23.0" text-anchor="start" class="val">▲ +0.2%</text></g><g class="mark"><title>purdueglobal.edu: ▼ −24%</title><rect x="0" y="36" width="720" height="36" fill="transparent"/><text x="198" y="59.0" text-anchor="end" class="ax">purdueglobal.edu</text><path d="M648.4,44.0 h-190.8 q-4,0 -4,4 v12 q0,4 4,4 h190.8 z" fill="#AB0520"/><text x="656.4" y="59.0" text-anchor="start" class="val">▼ −24%</text></g><g class="mark"><title>uagc.edu: ▼ −54%</title><rect x="0" y="72" width="720" height="36" fill="transparent"/><text x="198" y="95.0" text-anchor="end" class="ax">uagc.edu</text><path d="M648.4,80.0 h-434.4 q-4,0 -4,4 v12 q0,4 4,4 h434.4 z" fill="#AB0520"/><text x="656.4" y="95.0" text-anchor="start" class="val">▼ −54%</text></g></svg></div><figcaption class="figure-source">Source: Semrush, US database, monthly snapshots · As of December 8, 2026 · Grain: month, per domain (July 2025 vs. November 2026)</figcaption><details class="data-view"><summary>Show data</summary><div class="table-wrap"><table><caption>UAGC lost more organic traffic than its peers</caption><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>snhu.edu</td><td class="num">+0.2%</td></tr><tr><td>purdueglobal.edu</td><td class="num">−24%</td></tr><tr><td>uagc.edu</td><td class="num">−54%</td></tr></tbody></table></div></details></figure>
+
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -210,7 +158,7 @@
 <td class="num">335K</td>
 <td class="num">292K</td>
 <td class="num">156K</td>
-<td class="num">−54%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−54%</span></td>
 </tr>
 <tr>
 <td>Ranking keywords</td>
@@ -218,7 +166,7 @@
 <td class="num">140K</td>
 <td class="num">81K</td>
 <td class="num">40K</td>
-<td class="num">−72%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−72%</span></td>
 </tr>
 <tr>
 <td>Keywords in positions 1–3</td>
@@ -226,7 +174,7 @@
 <td class="num">4,968</td>
 <td class="num">3,925</td>
 <td class="num">2,314</td>
-<td class="num">−53%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−53%</span></td>
 </tr>
 <tr>
 <td>Keywords in positions 4–10</td>
@@ -234,7 +182,7 @@
 <td class="num">10,395</td>
 <td class="num">8,659</td>
 <td class="num">4,256</td>
-<td class="num">−59%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−59%</span></td>
 </tr>
 <tr>
 <td>Keywords with an AI Overview</td>
@@ -277,19 +225,19 @@
 <td>Keywords</td>
 <td class="num">10,781</td>
 <td class="num">5,078</td>
-<td class="num">−53%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−53%</span></td>
 </tr>
 <tr>
 <td>Positions 1–3</td>
 <td class="num">253</td>
 <td class="num">130</td>
-<td class="num">−49%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−49%</span></td>
 </tr>
 <tr>
 <td>Positions 4–10</td>
 <td class="num">460</td>
 <td class="num">273</td>
-<td class="num">−41%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−41%</span></td>
 </tr>
 <tr>
 <td>Traffic (est.)</td>
@@ -311,24 +259,24 @@
 <tbody>
 <tr>
 <td>uagc.edu</td>
-<td class="num">−54%</td>
-<td class="num">−72%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−54%</span></td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−72%</span></td>
 </tr>
 <tr>
 <td>snhu.edu</td>
 <td>+0.2% (2.17M → 2.18M)</td>
-<td class="num">−49%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−49%</span></td>
 </tr>
 <tr>
 <td>purdueglobal.edu</td>
 <td>−24% (560K → 428K)</td>
-<td class="num">−34%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−34%</span></td>
 </tr>
 </tbody>
 </table></div>
 <p>The biggest drops came in Dec 2025 (−38% traffic month over month) and May 2026 (−29%). Those dates are worth checking against site releases, migrations or program-page changes.</p>
 <p>Most of UAGC's remaining organic traffic is the student portal (myuagc), the writing center, and a handful of blog posts ("phd vs doctorate", "love languages"). These are not prospective-student pages.</p>
-<h2 id="3-on-site-and-conversion-contentsquare-sep-7-dec-7-2026">3. On-site and conversion (Contentsquare, Sep 7 – Dec 7, 2026)</h2>
+<h2 id="3-on-site-and-conversion-contentsquare-sep-7-dec-7-2026"><span class="sec-num" aria-hidden="true">3</span><span>On-site and conversion (Contentsquare, Sep 7 – Dec 7, 2026)</span><a class="anchor" href="#3-on-site-and-conversion-contentsquare-sep-7-dec-7-2026" aria-label="Link to this section">#</a></h2>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -372,7 +320,7 @@
 <td>RFI conversion</td>
 <td>4.8% (baseline report) or 6.2% (success-metrics doc)</td>
 <td>6.5–8.5%</td>
-<td>7.2% of visits viewed the RFI thank-you page (66.5K)</td>
+<td>7.2% of visits viewed the RFI thank-you page</td>
 <td>Directional only: page views, not unique leads</td>
 </tr>
 <tr>
@@ -391,13 +339,13 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="4-other-2025-numbers-not-re-measured">4. Other 2025 numbers not re-measured</h2>
+<h2 id="4-other-2025-numbers-not-re-measured"><span class="sec-num" aria-hidden="true">4</span><span>Other 2025 numbers not re-measured</span><a class="anchor" href="#4-other-2025-numbers-not-re-measured" aria-label="Link to this section">#</a></h2>
 <ul>
 <li><strong>Core Web Vitals:</strong> In Jul 2025, 34 of 1,114 mobile URLs were "good" (the report says 8.5%; the goal was 50%+). Re-check in GSC's Core Web Vitals report or PageSpeed Insights.</li>
 <li><strong>Reputation and outcomes:</strong> enrollment, graduation rate, retention, review scores and the Reddit sentiment split are not search metrics, and the reports already contradict each other. For example, enrollment appears as 51K, 23K and 19.9K active. Refresh these from Student Facts or IPEDS, not from search tools.</li>
 <li><strong>Attribution and UTM targets</strong> (UTM capture 78% → 92%, cross-device attribution 72% → 88%) need GA4 or the lead system.</li>
 </ul>
-<h2 id="5-search-console-and-lead-data-from-the-weblayout-repo-added-after-first-draft">5. Search Console and lead data from the weblayout repo (added after first draft)</h2>
+<h2 id="5-search-console-and-lead-data-from-the-weblayout-repo-added-after-first-draft"><span class="sec-num" aria-hidden="true">5</span><span>Search Console and lead data from the weblayout repo (added after first draft)</span><a class="anchor" href="#5-search-console-and-lead-data-from-the-weblayout-repo-added-after-first-draft" aria-label="Link to this section">#</a></h2>
 <p>These numbers come from the brainstorming-weblayout repo, as summarized in <a href="weblayout-project-map.html">weblayout-project-map.md</a>. That repo has no data after April 2026.</p>
 <ul>
 <li><strong>GSC, whole uagc.edu domain, Apr 8 2025 – Apr 8 2026:</strong> 1.73M clicks, 165.8M impressions, 1.04% CTR, average position 15.0. This covers the whole site, including the student portal, so it is a different scope from the audit's 0.056%. Don't present the move from 0.056% to 1.04% as growth.</li>
@@ -405,18 +353,38 @@
 <li><strong>Leads, Oct 2025 – Mar 2026 vs Apr – Sep 2025:</strong> undergraduate leads −45% and enrollments −32%. Graduate leads −13% and enrollments −30%.</li>
 <li><strong>Implication:</strong> Semrush, GSC and the lead data all point the same way. Organic visibility and lead volume fell from late 2025. The higher RFI rate in Contentsquare (section 3) more likely reflects fewer, higher-intent visitors than real growth.</li>
 </ul>
-<h2 id="whats-directly-comparable">What's directly comparable</h2>
+<h2 id="whats-directly-comparable">What's directly comparable<a class="anchor" href="#whats-directly-comparable" aria-label="Link to this section">#</a></h2>
 <ul>
 <li><strong>Comparable:</strong> Semrush then vs. Semrush now, for traffic, keywords, positions and peers.</li>
 <li><strong>Not comparable without a same-scope GSC export:</strong> every CTR, click and impression goal in the audit. The whole-site 1.04% CTR is a different scope.</li>
 <li><strong>Directional only:</strong> Contentsquare engagement and conversion vs. GA4-based 2025 baselines.</li>
 </ul>
-<h2 id="to-close-the-gaps">To close the gaps</h2>
+<h2 id="to-close-the-gaps">To close the gaps<a class="anchor" href="#to-close-the-gaps" aria-label="Link to this section">#</a></h2>
 <p>Export GSC Performance data for the last 16 months twice: once for the whole site and once filtered to /online-degrees/. Then re-score the CTR and click goals against Dates.csv, which uses the same filter.</p>
   </article>
 </div>
 <footer class="doc-footer">
   Source: <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/growth-check-2025-vs-2026.md">growth-check-2025-vs-2026.md</a> (the markdown is the source of truth) · As of December 8, 2026 · Built with scripts/build_plan_pages.py · <a href="../../index.html">Back to the hub</a>
 </footer>
+<button class="to-top" type="button" aria-label="Back to top">↑</button>
+<script>
+(function(){
+  var bar=document.querySelector('.progress'), top=document.querySelector('.to-top');
+  var links=[].slice.call(document.querySelectorAll('aside.toc a[href^="#"]'));
+  var heads=links.map(function(a){return document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));});
+  function onScroll(){
+    var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+    if(bar) bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+    if(top) top.classList.toggle('show', h.scrollTop>600);
+    var cur=-1; for(var i=0;i<heads.length;i++){ if(heads[i] && heads[i].getBoundingClientRect().top<120) cur=i; }
+    links.forEach(function(a,i){a.classList.toggle('active', i===cur);});
+  }
+  document.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  if(top) top.addEventListener('click', function(){window.scrollTo({top:0});});
+  var pb=document.querySelector('[data-print]'); if(pb) pb.addEventListener('click', function(){
+    document.querySelectorAll('details.data-view').forEach(function(d){d.open=true;}); window.print();});
+  var toc=document.querySelector('.toc details'); if(toc && window.matchMedia('(max-width: 960px)').matches) toc.open=false;
+})();
+</script>
 </body>
 </html>

@@ -5,81 +5,26 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Degree Catalog Gap List | UAGC Strategic Intelligence</title>
 <meta name="description" content="Degree Catalog Gap List: University of Arizona Global Campus strategic intelligence, as of December 8, 2026.">
-<style>
-  body { margin: 0; background: var(--white); font-size: 16px; line-height: 24px; }
-  .skip { position: absolute; left: -9999px; }
-  .skip:focus { left: 16px; top: 16px; background: var(--white); padding: 8px; z-index: 10; }
-  .doc-nav { background: var(--arizona-blue-dark); color: var(--white); padding: 12px 32px; font-size: 14px; line-height: 18px; }
-  .doc-nav a { color: var(--white); text-decoration: none; font-weight: 600; }
-  .doc-nav a:hover { color: var(--sky); text-decoration: underline; }
-  .doc-nav span { color: var(--silver); margin: 0 8px; }
-  .doc-header { background: var(--arizona-blue); color: var(--white); padding: 32px; }
-  .doc-header .eyebrow { margin: 0; font-size: 12px; line-height: 16px; letter-spacing: .5px; text-transform: uppercase; font-weight: 600; }
-  .doc-header h1 { margin: 8px 0 0; font-size: 32px; line-height: 40px; font-weight: 700; color: var(--white); }
-  .doc-header .meta { margin: 8px 0 0; color: var(--sky); }
-  .pill { display: inline-block; margin-left: 8px; padding: 0 8px; border-radius: 8px; font-size: 12px; line-height: 20px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; vertical-align: middle; }
-  .pill.current { background: var(--white); color: var(--arizona-blue); }
-  .pill.research { background: var(--blue); color: var(--white); }
-  .pill.superseded { background: var(--orange); color: var(--black); }
-  .layout { max-width: 1280px; margin: 0 auto; padding: 32px; display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 48px; }
-  .toc { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow: auto; font-size: 14px; line-height: 18px; border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; background: var(--light-gray-30); }
-  .toc h2 { font-size: 12px; line-height: 16px; text-transform: uppercase; letter-spacing: .5px; color: var(--dark-gray); margin: 0 0 8px; }
-  .toc ul { list-style: none; margin: 0; padding-left: 0; }
-  .toc ul ul { padding-left: 16px; }
-  .toc li { margin: 4px 0; }
-  aside.toc li a { color: var(--arizona-blue); text-decoration: none; }
-  aside.toc li a:hover { color: var(--arizona-red); text-decoration: underline; }
-  .toc .toc { border: 0; padding: 0; background: none; position: static; max-height: none; }
-  article { min-width: 0; color: var(--black); }
-  article h2 { color: var(--arizona-blue); font-size: 28px; line-height: 40px; font-weight: 600; margin: 48px 0 16px; padding-top: 16px; border-top: 4px solid var(--arizona-red); }
-  article h3 { color: var(--arizona-blue); font-size: 22px; line-height: 32px; font-weight: 600; margin: 32px 0 8px; }
-  article h4 { color: var(--arizona-blue); font-size: 18px; line-height: 24px; font-weight: 600; margin: 24px 0 8px; }
-  article p, article li { max-width: 80ch; }
-  article a { color: var(--arizona-red); text-decoration: underline; }
-  article a:hover, article a:active { color: var(--arizona-red-dark); }
-  article a:visited { color: var(--purple); }
-  article blockquote { margin: 16px 0; padding: 16px 24px; background: var(--light-gray-30); border-left: 4px solid var(--arizona-red); border-radius: 8px; }
-  article blockquote p { margin: 0 0 8px; }
-  article blockquote p:last-child { margin: 0; }
-  article code { font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 14px; background: var(--light-gray-30); padding: 0 4px; border-radius: 4px; }
-  article pre { background: var(--light-gray-30); border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; overflow: auto; }
-  article pre code { background: none; padding: 0; }
-  article hr { border: 0; border-top: 1px solid var(--light-gray); margin: 32px 0; }
-  .table-wrap { overflow-x: auto; margin: 16px 0 24px; border: 1px solid var(--light-gray); border-radius: 8px; }
-  article table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 20px; }
-  article th, article td { padding: 8px 12px; border: 1px solid var(--light-gray); text-align: left; vertical-align: top; }
-  article thead th { position: sticky; top: 0; }
-  article td.num, article th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
-  .doc-footer { border-top: 1px solid var(--light-gray); background: var(--light-gray-30); color: var(--dark-gray); font-size: 14px; line-height: 18px; padding: 24px 32px; }
-  .doc-footer a { color: var(--arizona-red); }
-  @media (max-width: 960px) {
-    .layout { grid-template-columns: 1fr; padding: 24px 16px; gap: 24px; }
-    .toc { position: static; max-height: none; }
-    .doc-header h1 { font-size: 24px; line-height: 32px; }
-    article h2 { font-size: 24px; line-height: 32px; }
-  }
-  @media print {
-    @page { size: letter; margin: 0.5in; }
-    .doc-nav, .toc, .skip { display: none; }
-    .layout { display: block; padding: 0; }
-    .doc-header { padding: 16px; }
-    .table-wrap { overflow: visible; }
-    article h2 { break-after: avoid; }
-    article table { break-inside: auto; }
-  }
-</style>
 <link rel="stylesheet" href="../../assets/uagc-brand.css">
+<link rel="stylesheet" href="../../assets/uagc-plan.css">
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 <a class="skip" href="#content">Skip to content</a>
-<nav class="doc-nav" aria-label="Breadcrumb"><a href="../../index.html">Strategic Intelligence Hub</a><span aria-hidden="true">›</span>Degree Catalog Gap List</nav>
+<nav class="doc-nav" aria-label="Breadcrumb">
+  <span class="crumbs"><a href="../../index.html">Strategic Intelligence Hub</a><span class="sep" aria-hidden="true">›</span>Degree Catalog Gap List</span>
+  <button class="nav-btn" type="button" data-print>Print or save PDF</button>
+</nav>
 <header class="doc-header">
-  <p class="eyebrow">University of Arizona Global Campus</p>
-  <h1>Degree Catalog Gap List <span class="pill research">Research</span></h1>
-  <p class="meta">As of December 8, 2026 · Internal working document</p>
+  <div class="doc-header-inner">
+    <p class="eyebrow">University of Arizona Global Campus</p>
+    <h1>Degree Catalog Gap List</h1>
+    <p class="meta"><span class="pill research">Research</span><span>As of December 8, 2026</span><span>Internal working document</span></p>
+  </div>
 </header>
+<div class="kpi-strip" role="list"><div role="listitem" class="kpi kpi-default"><span class="kpi-value">57</span><span class="kpi-label">Live degree programs</span><span class="kpi-note">uagc.edu, December 8, 2026</span></div><div role="listitem" class="kpi kpi-default"><span class="kpi-value">10</span><span class="kpi-label">Launched or renamed</span><span class="kpi-note">Since summer 2025</span></div><div role="listitem" class="kpi kpi-default"><span class="kpi-value">1</span><span class="kpi-label">Doctoral program</span><span class="kpi-note">DPS only; PhDs and PsyD gone</span></div><div role="listitem" class="kpi kpi-down"><span class="kpi-value"><span class="kpi-arrow" aria-hidden="true">▼</span>2</span><span class="kpi-label">Program URLs returning 403</span><span class="kpi-note">MPH and Sociology</span></div></div>
 <div class="layout">
-  <aside class="toc" aria-label="Contents"><h2>Contents</h2><div class="toc">
+  <aside class="toc" aria-label="Contents"><details open><summary>Contents</summary><div class="toc">
 <ul>
 <li><a href="#1-headline">1. Headline</a></li>
 <li><a href="#2-program-changes-since-the-strategy-docs-summer-2025">2. Program changes since the strategy docs (summer 2025)</a></li>
@@ -88,21 +33,25 @@
 <li><a href="#5-what-i-couldnt-verify">5. What I couldn't verify</a></li>
 </ul>
 </div>
-</aside>
+</details></aside>
   <article id="content">
-<p><strong>Sources used</strong>
-- Live uagc.edu, checked in a browser on Dec 8, 2026: the bachelor's, master's and doctoral listing pages, plus about 25 program URLs tested one by one.
-- UAGC press releases (six programs relaunched Nov 10, 2025; MPS Leadership Apr 28, 2026; DPS Apr 7, 2026) and the 2026–27 catalog addendum and supplements.
-- <code>brainstorming-weblayout</code>: <code>prototypes/src/lib/program-data.ts</code>, <code>rfi-form-data.ts</code>, <code>organic-online-degrees-data.ts</code>, <code>data/lightcast-embed-codes.csv</code> and the Groundwork lead-funnel data (counts not published here).
-- <code>UAGC-Strategic-Intelligence</code>: the 2025 roadmap, the priority list, the 2026 PDF, and <code>Pages.csv</code> (GSC page clicks, Jul 2024 to Jul 2025).</p>
+<section class="takeaways" aria-label="At a glance"><h2 class="takeaways-title">At a glance</h2><ul><li>None of the 57 live programs has a program-level content plan in the strategy docs.</li><li>Two retired program URLs (MPH and Sociology) return 403 and need 301 redirects now.</li><li>Doctoral is now DPS only, so PhD-focused content points to programs UAGC no longer offers.</li><li>Start with four P1 programs, then give the new and renamed programs their first content.</li></ul></section><p><strong>Sources used</strong></p>
+<ul>
+<li>Live uagc.edu, checked in a browser on Dec 8, 2026: the bachelor's, master's and doctoral listing pages, plus about 25 program URLs tested one by one.</li>
+<li>UAGC press releases (six programs relaunched Nov 10, 2025; MPS Leadership Apr 28, 2026; DPS Apr 7, 2026) and the 2026–27 catalog addendum and supplements.</li>
+<li><code>brainstorming-weblayout</code>: <code>prototypes/src/lib/program-data.ts</code>, <code>rfi-form-data.ts</code>, <code>organic-online-degrees-data.ts</code>, <code>data/lightcast-embed-codes.csv</code> and the Groundwork lead-funnel data (counts not published here).</li>
+<li><code>UAGC-Strategic-Intelligence</code>: the 2025 roadmap, the priority list, the 2026 PDF, and <code>Pages.csv</code> (GSC page clicks, Jul 2024 to Jul 2025).</li>
+</ul>
 <p>This builds on <code>weblayout-project-map.md</code> §4 and doesn't repeat it.</p>
-<h2 id="1-headline">1. Headline</h2>
+<h2 id="1-headline"><span class="sec-num" aria-hidden="true">1</span><span>Headline</span><a class="anchor" href="#1-headline" aria-label="Link to this section">#</a></h2>
 <ol>
 <li><strong>The strategy docs have no program-level plan.</strong> The 2025 roadmap and priority list name only a few programs in passing: MBA, Nursing (its CTR is cited as a model), Psychology, Criminal Justice, Cyber, MPH and military. The 2026 PDF has one generic "content hub" line ("What can I do with an X degree", "X vs Y"). It says new programs get reviewed "as they become available" but lists none. So <strong>all 57 current programs lack a content plan</strong>, and so do the 10 programs launched or renamed since summer 2025.</li>
 <li><strong>The live catalog matches the prototype's 57.</strong> The live site shows 4 associate, 33 bachelor's, 19 master's and 1 doctoral program, plus the Post-Bacc Teaching Certificate. The listing pages still say "29 degree programs" (bachelor's) and "17 degree programs" (master's). Those counts are stale on uagc.edu itself.</li>
 <li><strong>Doctoral is now DPS only.</strong> /online-degrees/doctoral lists only the Doctor of Professional Studies in Organizational Leadership, with four specializations and the next start on Jan 12, 2027. Every PhD and the PsyD is gone. Content built on "PhD" (the PhD vs doctorate post is the top blog page, with 5,042 clicks and 714K impressions) now points to programs UAGC no longer offers.</li>
 </ol>
-<h2 id="2-program-changes-since-the-strategy-docs-summer-2025">2. Program changes since the strategy docs (summer 2025)</h2>
+<figure class="figure chart"><p class="figure-title">Live catalog by degree level</p><p class="figure-sub">57 degree programs; bachelor&#x27;s make up more than half (Post-Bacc Teaching Certificate not counted)</p><p class="legend"><span class="legend-item"><span class="swatch" style="background:#AB0520"></span>Associate <strong>4</strong></span><span class="legend-item"><span class="swatch" style="background:#0076A8"></span>Bachelor&#x27;s <strong>33</strong></span><span class="legend-item"><span class="swatch" style="background:#0C234B"></span>Master&#x27;s <strong>19</strong></span><span class="legend-item"><span class="swatch" style="background:#98A4AE"></span>Doctoral <strong>1</strong></span></p><div class="chart-scroll"><svg class="chart-svg" viewBox="0 0 720 40" role="img" aria-label="Live catalog by degree level"><g class="mark"><title>Associate: 4 (7%)</title><rect x="0.0" y="0" width="48.5" height="40" rx="4" fill="#AB0520"/></g><g class="mark"><title>Bachelor&#x27;s: 33 (58%)</title><rect x="50.5" y="0" width="414.8" height="40" rx="4" fill="#0076A8"/></g><g class="mark"><title>Master&#x27;s: 19 (33%)</title><rect x="467.4" y="0" width="238.0" height="40" rx="4" fill="#0C234B"/></g><g class="mark"><title>Doctoral: 1 (2%)</title><rect x="707.4" y="0" width="10.6" height="40" rx="4" fill="#98A4AE"/></g></svg></div><figcaption class="figure-source">Source: uagc.edu program listing pages · As of December 8, 2026 · Grain: live degree program</figcaption><details class="data-view"><summary>Show data</summary><div class="table-wrap"><table><caption>Live catalog by degree level</caption><thead><tr><th>Part</th><th>Count</th></tr></thead><tbody><tr><td>Associate</td><td class="num">4</td></tr><tr><td>Bachelor&#x27;s</td><td class="num">33</td></tr><tr><td>Master&#x27;s</td><td class="num">19</td></tr><tr><td>Doctoral</td><td class="num">1</td></tr></tbody></table></div></details></figure>
+
+<h2 id="2-program-changes-since-the-strategy-docs-summer-2025"><span class="sec-num" aria-hidden="true">2</span><span>Program changes since the strategy docs (summer 2025)</span><a class="anchor" href="#2-program-changes-since-the-strategy-docs-summer-2025" aria-label="Link to this section">#</a></h2>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -189,7 +138,9 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="3-live-url-problems-checked-dec-8">3. Live URL problems (checked Dec 8)</h2>
+<h2 id="3-live-url-problems-checked-dec-8"><span class="sec-num" aria-hidden="true">3</span><span>Live URL problems (checked Dec 8)</span><a class="anchor" href="#3-live-url-problems-checked-dec-8" aria-label="Link to this section">#</a></h2>
+<aside class="callout callout-warning" role="note"><span class="callout-icon" aria-hidden="true">!</span><div><p class="callout-title">Two 301 redirects fix the broken URLs</p><p><code>/masters/public-health</code> (403) should 301 to <code>/masters/community-health</code>, and <code>/bachelors/sociology</code> (403 after its redirect) should 301 to <code>/bachelors/social-science</code>. Together these URLs drew 704 Search Console clicks in 2024–25. The renamed programs kept their slugs, so they need only title and meta updates.</p></div></aside>
+
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -287,31 +238,41 @@
 </tr>
 </tbody>
 </table></div>
-<p><strong>Other stale data in the prototype</strong>
-- MPS Community Health shows "42 credits, ~21 months". That matches the old MPH and needs checking against the new program page.
-- <code>rfi-form-data.ts</code> still offers "Master of Public Health".
-- <code>organic-online-degrees-data.ts</code> and <code>design-system/pages/online-degrees-hub.md</code> still say "BA in Business Leadership".
-- The Lightcast CSV has no embeds for Communication Studies, Health and Wellness, MATLT, MPS Leadership, MPS Community Health, DPS or the "Applied" names. It still has PhD ×3, PsyD, MSN, Sociology and MPH.
-- Post-Bacc Teaching Certificate isn't in <code>program-data.ts</code>, but it's live and had 490 clicks at 1.35% CTR, among the best CTRs of any program page.</p>
-<h2 id="4-suggested-content-per-gap">4. Suggested content per gap</h2>
+<p><strong>Other stale data in the prototype</strong></p>
+<ul>
+<li>MPS Community Health shows "42 credits, ~21 months". That matches the old MPH and needs checking against the new program page.</li>
+<li><code>rfi-form-data.ts</code> still offers "Master of Public Health".</li>
+<li><code>organic-online-degrees-data.ts</code> and <code>design-system/pages/online-degrees-hub.md</code> still say "BA in Business Leadership".</li>
+<li>The Lightcast CSV has no embeds for Communication Studies, Health and Wellness, MATLT, MPS Leadership, MPS Community Health, DPS or the "Applied" names. It still has PhD ×3, PsyD, MSN, Sociology and MPH.</li>
+<li>Post-Bacc Teaching Certificate isn't in <code>program-data.ts</code>, but it's live and had 490 clicks at 1.35% CTR, among the best CTRs of any program page.</li>
+</ul>
+<h2 id="4-suggested-content-per-gap"><span class="sec-num" aria-hidden="true">4</span><span>Suggested content per gap</span><a class="anchor" href="#4-suggested-content-per-gap" aria-label="Link to this section">#</a></h2>
 <p>Priority is set by lead volume, organic traffic at risk and how new the program is.</p>
-<p><strong>P1: fix now (traffic or leads at risk)</strong>
-- <strong>MPS Community Health:</strong> set the 301 from the MPH URL. Write "MPH vs MPS in Community Health" (this captures MPH searchers honestly; the old MPH wasn't CEPH-accredited), plus "What can you do with a community health master's" and "Community health worker to manager career path".
-- <strong>BA Applied Psychology (largest renamed program):</strong> "Applied psychology vs psychology degree", "What can you do with an applied psychology degree", then a path into the MA Psychology. Add the missing career and salary rows.
-- <strong>DPS Organizational Leadership:</strong> refresh the PhD vs doctorate post so it leads to the DPS. Write "DPS vs PhD vs EdD", "What is a Doctor of Professional Studies", and one page per specialization (Organizational Effectiveness, Education Innovation, Performance Psychology, Human Services Leadership). Update the blog doctoral list, which still shows EdD and PhD.
-- <strong>BA Sociology (retired):</strong> set the 301. Rewrite or redirect any sociology "what can I do" posts toward Applied Social Science and Applied Behavioral Science.</p>
-<p><strong>P2: new programs with no content at all</strong>
-- <strong>MPS Leadership:</strong> "MPS vs MBA vs MA Org Management". Lean on the "AI-ready leadership" angle from the page copy.
-- <strong>BA Leadership:</strong> "Leadership vs business administration degree". Explain the name change.
-- <strong>BA Supply Chain Management</strong> (best conversion of the relaunches): "What can you do with a supply chain degree", "Supply chain vs operations management".
-- <strong>BA Health and Wellness</strong> (most leads of the relaunches): "Health and wellness degree careers", "Health and wellness vs health care administration".
-- <strong>BA Business Economics, BA Communication Studies:</strong> one "What can you do with…" piece each, plus "Economics vs finance degree".
-- <strong>MA Teaching and Learning with Technology:</strong> "MATLT vs MS Instructional Design &amp; Technology". These two overlap and need clear positioning.
-- <strong>BA Applied Liberal Arts, BA Applied Social Science:</strong> explain what "applied" means. These are degree-completion options for transfer students.</p>
-<p><strong>P3: programs that exist but have no plan in the strategy docs</strong>
-- High lead volume with weak organic presence (avg position 45–60): BA Business Admin, BA Health Care Admin, BA Social &amp; Criminal Justice, BA Homeland Security, BS Cyber, AA Business, AA Early Childhood Education, MA Health Care Admin, MS Criminal Justice. Each needs a "What can you do with…" piece and an "X vs Y" piece, per the 2026 PDF content-hub format.
-- Associate programs moved to 60 credits. Refresh any "how long is an associate degree" content.</p>
-<h2 id="5-what-i-couldnt-verify">5. What I couldn't verify</h2>
+<p class="figure-title">Priority programs at a glance</p><div class="card-grid"><div class="mini-card"><p class="mini-card-title"><span class="chip chip-red">P1</span> MPS Community Health</p><p>301 the MPH URL, then write “MPH vs MPS in Community Health”.</p></div><div class="mini-card"><p class="mini-card-title"><span class="chip chip-red">P1</span> BA Applied Psychology</p><p>Write “Applied psychology vs psychology degree” and add career and salary rows.</p></div><div class="mini-card"><p class="mini-card-title"><span class="chip chip-red">P1</span> DPS Organizational Leadership</p><p>Point the PhD vs doctorate post to the DPS; add one page per specialization.</p></div><div class="mini-card"><p class="mini-card-title"><span class="chip chip-red">P1</span> BA Sociology (retired)</p><p>301 to Applied Social Science and redirect sociology career posts.</p></div><div class="mini-card"><p class="mini-card-title"><span class="chip chip-blue">P2</span> MPS Leadership</p><p>Write “MPS vs MBA vs MA Org Management” with the AI-ready leadership angle.</p></div><div class="mini-card"><p class="mini-card-title"><span class="chip chip-blue">P2</span> BA Leadership</p><p>Write “Leadership vs business administration degree” and explain the rename.</p></div><div class="mini-card"><p class="mini-card-title"><span class="chip chip-blue">P2</span> BA Supply Chain Management</p><p>Write “What can you do with a supply chain degree” and a vs operations piece.</p></div><div class="mini-card"><p class="mini-card-title"><span class="chip chip-blue">P2</span> BA Health and Wellness</p><p>Write a careers piece and “Health and wellness vs health care administration”.</p></div></div>
+
+<p><strong>P1: fix now (traffic or leads at risk)</strong></p>
+<ul>
+<li><strong>MPS Community Health:</strong> set the 301 from the MPH URL. Write "MPH vs MPS in Community Health" (this captures MPH searchers honestly; the old MPH wasn't CEPH-accredited), plus "What can you do with a community health master's" and "Community health worker to manager career path".</li>
+<li><strong>BA Applied Psychology (largest renamed program):</strong> "Applied psychology vs psychology degree", "What can you do with an applied psychology degree", then a path into the MA Psychology. Add the missing career and salary rows.</li>
+<li><strong>DPS Organizational Leadership:</strong> refresh the PhD vs doctorate post so it leads to the DPS. Write "DPS vs PhD vs EdD", "What is a Doctor of Professional Studies", and one page per specialization (Organizational Effectiveness, Education Innovation, Performance Psychology, Human Services Leadership). Update the blog doctoral list, which still shows EdD and PhD.</li>
+<li><strong>BA Sociology (retired):</strong> set the 301. Rewrite or redirect any sociology "what can I do" posts toward Applied Social Science and Applied Behavioral Science.</li>
+</ul>
+<p><strong>P2: new programs with no content at all</strong></p>
+<ul>
+<li><strong>MPS Leadership:</strong> "MPS vs MBA vs MA Org Management". Lean on the "AI-ready leadership" angle from the page copy.</li>
+<li><strong>BA Leadership:</strong> "Leadership vs business administration degree". Explain the name change.</li>
+<li><strong>BA Supply Chain Management</strong> (best conversion of the relaunches): "What can you do with a supply chain degree", "Supply chain vs operations management".</li>
+<li><strong>BA Health and Wellness</strong> (most leads of the relaunches): "Health and wellness degree careers", "Health and wellness vs health care administration".</li>
+<li><strong>BA Business Economics, BA Communication Studies:</strong> one "What can you do with…" piece each, plus "Economics vs finance degree".</li>
+<li><strong>MA Teaching and Learning with Technology:</strong> "MATLT vs MS Instructional Design &amp; Technology". These two overlap and need clear positioning.</li>
+<li><strong>BA Applied Liberal Arts, BA Applied Social Science:</strong> explain what "applied" means. These are degree-completion options for transfer students.</li>
+</ul>
+<p><strong>P3: programs that exist but have no plan in the strategy docs</strong></p>
+<ul>
+<li>High lead volume with weak organic presence (avg position 45–60): BA Business Admin, BA Health Care Admin, BA Social &amp; Criminal Justice, BA Homeland Security, BS Cyber, AA Business, AA Early Childhood Education, MA Health Care Admin, MS Criminal Justice. Each needs a "What can you do with…" piece and an "X vs Y" piece, per the 2026 PDF content-hub format.</li>
+<li>Associate programs moved to 60 credits. Refresh any "how long is an associate degree" content.</li>
+</ul>
+<h2 id="5-what-i-couldnt-verify"><span class="sec-num" aria-hidden="true">5</span><span>What I couldn't verify</span><a class="anchor" href="#5-what-i-couldnt-verify" aria-label="Link to this section">#</a></h2>
 <ul>
 <li>The blog's own URLs for retired degrees. Neither repo tracks blog URLs, so this needs a blog sitemap crawl. The old <code>blog-sitemap.xml</code> in the strategy repo is from 2025.</li>
 <li>Credits and length for MPS Community Health and MPS Leadership. The press release gives 30 credits and 15–18 months for MPS Leadership.</li>
@@ -322,5 +283,25 @@
 <footer class="doc-footer">
   Source: <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/degree-gap-list.md">degree-gap-list.md</a> (the markdown is the source of truth) · As of December 8, 2026 · Built with scripts/build_plan_pages.py · <a href="../../index.html">Back to the hub</a>
 </footer>
+<button class="to-top" type="button" aria-label="Back to top">↑</button>
+<script>
+(function(){
+  var bar=document.querySelector('.progress'), top=document.querySelector('.to-top');
+  var links=[].slice.call(document.querySelectorAll('aside.toc a[href^="#"]'));
+  var heads=links.map(function(a){return document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));});
+  function onScroll(){
+    var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+    if(bar) bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+    if(top) top.classList.toggle('show', h.scrollTop>600);
+    var cur=-1; for(var i=0;i<heads.length;i++){ if(heads[i] && heads[i].getBoundingClientRect().top<120) cur=i; }
+    links.forEach(function(a,i){a.classList.toggle('active', i===cur);});
+  }
+  document.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  if(top) top.addEventListener('click', function(){window.scrollTo({top:0});});
+  var pb=document.querySelector('[data-print]'); if(pb) pb.addEventListener('click', function(){
+    document.querySelectorAll('details.data-view').forEach(function(d){d.open=true;}); window.print();});
+  var toc=document.querySelector('.toc details'); if(toc && window.matchMedia('(max-width: 960px)').matches) toc.open=false;
+})();
+</script>
 </body>
 </html>

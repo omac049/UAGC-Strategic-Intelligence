@@ -5,100 +5,41 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Project Groundwork Map | UAGC Strategic Intelligence</title>
 <meta name="description" content="Project Groundwork Map: University of Arizona Global Campus strategic intelligence, as of December 8, 2026.">
-<style>
-  body { margin: 0; background: var(--white); font-size: 16px; line-height: 24px; }
-  .skip { position: absolute; left: -9999px; }
-  .skip:focus { left: 16px; top: 16px; background: var(--white); padding: 8px; z-index: 10; }
-  .doc-nav { background: var(--arizona-blue-dark); color: var(--white); padding: 12px 32px; font-size: 14px; line-height: 18px; }
-  .doc-nav a { color: var(--white); text-decoration: none; font-weight: 600; }
-  .doc-nav a:hover { color: var(--sky); text-decoration: underline; }
-  .doc-nav span { color: var(--silver); margin: 0 8px; }
-  .doc-header { background: var(--arizona-blue); color: var(--white); padding: 32px; }
-  .doc-header .eyebrow { margin: 0; font-size: 12px; line-height: 16px; letter-spacing: .5px; text-transform: uppercase; font-weight: 600; }
-  .doc-header h1 { margin: 8px 0 0; font-size: 32px; line-height: 40px; font-weight: 700; color: var(--white); }
-  .doc-header .meta { margin: 8px 0 0; color: var(--sky); }
-  .pill { display: inline-block; margin-left: 8px; padding: 0 8px; border-radius: 8px; font-size: 12px; line-height: 20px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; vertical-align: middle; }
-  .pill.current { background: var(--white); color: var(--arizona-blue); }
-  .pill.research { background: var(--blue); color: var(--white); }
-  .pill.superseded { background: var(--orange); color: var(--black); }
-  .layout { max-width: 1280px; margin: 0 auto; padding: 32px; display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 48px; }
-  .toc { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow: auto; font-size: 14px; line-height: 18px; border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; background: var(--light-gray-30); }
-  .toc h2 { font-size: 12px; line-height: 16px; text-transform: uppercase; letter-spacing: .5px; color: var(--dark-gray); margin: 0 0 8px; }
-  .toc ul { list-style: none; margin: 0; padding-left: 0; }
-  .toc ul ul { padding-left: 16px; }
-  .toc li { margin: 4px 0; }
-  aside.toc li a { color: var(--arizona-blue); text-decoration: none; }
-  aside.toc li a:hover { color: var(--arizona-red); text-decoration: underline; }
-  .toc .toc { border: 0; padding: 0; background: none; position: static; max-height: none; }
-  article { min-width: 0; color: var(--black); }
-  article h2 { color: var(--arizona-blue); font-size: 28px; line-height: 40px; font-weight: 600; margin: 48px 0 16px; padding-top: 16px; border-top: 4px solid var(--arizona-red); }
-  article h3 { color: var(--arizona-blue); font-size: 22px; line-height: 32px; font-weight: 600; margin: 32px 0 8px; }
-  article h4 { color: var(--arizona-blue); font-size: 18px; line-height: 24px; font-weight: 600; margin: 24px 0 8px; }
-  article p, article li { max-width: 80ch; }
-  article a { color: var(--arizona-red); text-decoration: underline; }
-  article a:hover, article a:active { color: var(--arizona-red-dark); }
-  article a:visited { color: var(--purple); }
-  article blockquote { margin: 16px 0; padding: 16px 24px; background: var(--light-gray-30); border-left: 4px solid var(--arizona-red); border-radius: 8px; }
-  article blockquote p { margin: 0 0 8px; }
-  article blockquote p:last-child { margin: 0; }
-  article code { font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 14px; background: var(--light-gray-30); padding: 0 4px; border-radius: 4px; }
-  article pre { background: var(--light-gray-30); border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; overflow: auto; }
-  article pre code { background: none; padding: 0; }
-  article hr { border: 0; border-top: 1px solid var(--light-gray); margin: 32px 0; }
-  .table-wrap { overflow-x: auto; margin: 16px 0 24px; border: 1px solid var(--light-gray); border-radius: 8px; }
-  article table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 20px; }
-  article th, article td { padding: 8px 12px; border: 1px solid var(--light-gray); text-align: left; vertical-align: top; }
-  article thead th { position: sticky; top: 0; }
-  article td.num, article th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
-  .doc-footer { border-top: 1px solid var(--light-gray); background: var(--light-gray-30); color: var(--dark-gray); font-size: 14px; line-height: 18px; padding: 24px 32px; }
-  .doc-footer a { color: var(--arizona-red); }
-  @media (max-width: 960px) {
-    .layout { grid-template-columns: 1fr; padding: 24px 16px; gap: 24px; }
-    .toc { position: static; max-height: none; }
-    .doc-header h1 { font-size: 24px; line-height: 32px; }
-    article h2 { font-size: 24px; line-height: 32px; }
-  }
-  @media print {
-    @page { size: letter; margin: 0.5in; }
-    .doc-nav, .toc, .skip { display: none; }
-    .layout { display: block; padding: 0; }
-    .doc-header { padding: 16px; }
-    .table-wrap { overflow: visible; }
-    article h2 { break-after: avoid; }
-    article table { break-inside: auto; }
-  }
-</style>
 <link rel="stylesheet" href="../../assets/uagc-brand.css">
+<link rel="stylesheet" href="../../assets/uagc-plan.css">
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 <a class="skip" href="#content">Skip to content</a>
-<nav class="doc-nav" aria-label="Breadcrumb"><a href="../../index.html">Strategic Intelligence Hub</a><span aria-hidden="true">›</span>Project Groundwork Map</nav>
+<nav class="doc-nav" aria-label="Breadcrumb">
+  <span class="crumbs"><a href="../../index.html">Strategic Intelligence Hub</a><span class="sep" aria-hidden="true">›</span>Project Groundwork Map</span>
+  <button class="nav-btn" type="button" data-print>Print or save PDF</button>
+</nav>
 <header class="doc-header">
-  <p class="eyebrow">University of Arizona Global Campus</p>
-  <h1>Project Groundwork Map <span class="pill research">Research</span></h1>
-  <p class="meta">As of December 8, 2026 · Internal working document</p>
+  <div class="doc-header-inner">
+    <p class="eyebrow">University of Arizona Global Campus</p>
+    <h1>Project Groundwork Map</h1>
+    <p class="meta"><span class="pill research">Research</span><span>As of December 8, 2026</span><span>Internal working document</span></p>
+  </div>
 </header>
+<div class="kpi-strip" role="list"><div role="listitem" class="kpi kpi-default"><span class="kpi-value">7</span><span class="kpi-label">Page templates</span><span class="kpi-note">Paid, organic, and post-RFI</span></div><div role="listitem" class="kpi kpi-default"><span class="kpi-value">49</span><span class="kpi-label">Reusable modules</span><span class="kpi-note">GLOBAL-COMPONENTS.md</span></div><div role="listitem" class="kpi kpi-default"><span class="kpi-value">57</span><span class="kpi-label">Programs in the catalog</span><span class="kpi-note">Synced November 25, 2026</span></div><div role="listitem" class="kpi kpi-default"><span class="kpi-value">Live</span><span class="kpi-label">Omar A/B test</span><span class="kpi-note">Since December 1, 2026</span></div></div>
 <div class="layout">
-  <aside class="toc" aria-label="Contents"><h2>Contents</h2><div class="toc">
+  <aside class="toc" aria-label="Contents"><details open><summary>Contents</summary><div class="toc">
 <ul>
 <li><a href="#1-the-short-version">1. The short version</a></li>
 <li><a href="#2-site-structure-7-templates-8-prototype-routes">2. Site structure (7 templates, 8 prototype routes)</a></li>
 <li><a href="#3-content-heavy-modules-the-content-team-owns">3. Content-heavy modules the content team owns</a></li>
 <li><a href="#4-degree-updates-the-gap-to-fill">4. Degree updates (the gap to fill)</a></li>
-<li><a href="#5-old-roadmap-items-implemented-changed-or-dropped">5. Old roadmap items: implemented, changed or dropped</a><ul>
-<li><a href="#2025-roadmap-and-priority-list">2025 roadmap and priority list</a></li>
-<li><a href="#2026-content-roadmap-pdf">2026 content roadmap (PDF)</a></li>
-</ul>
-</li>
+<li><a href="#5-old-roadmap-items-implemented-changed-or-dropped">5. Old roadmap items: implemented, changed or dropped</a></li>
 <li><a href="#6-facts-to-correct-before-any-copy-ships">6. Facts to correct before any copy ships</a></li>
 <li><a href="#7-metrics-in-groundwork-for-the-growth-comparison">7. Metrics in Groundwork, for the growth comparison</a></li>
 </ul>
 </div>
-</aside>
+</details></aside>
   <article id="content">
-<p>Source repo: github.com/omac049/brainstorming-weblayout ("Project Groundwork"), read on Dec 8, 2026 at commit bb6fb64. Live preview: https://omac049.github.io/brainstorming-weblayout/
+<section class="takeaways" aria-label="At a glance"><h2 class="takeaways-title">At a glance</h2><ul><li>Project Groundwork is a conversion and landing-page redesign, not the SEO content machine the 2025 roadmap planned.</li><li>Most old content ideas came back as page modules, such as transfer credit, start dates, cost, and FAQs, rather than standalone articles.</li><li>Seven of the 12 items in the 2026 content roadmap have nothing in Groundwork yet, including SME articles, research, and the content hub.</li><li>The degree catalog changed, so renamed programs, old URLs, and blog posts for retired degrees need fixing before copy ships.</li></ul></section><p>Source repo: github.com/omac049/brainstorming-weblayout ("Project Groundwork"), read on Dec 8, 2026 at commit bb6fb64. Live preview: https://omac049.github.io/brainstorming-weblayout/
 Compared against: Strategic-Content-Roadmap-2025.md, UAGC-Content-Strategy-Priority-List.md and Content-Strategy_2026_Roadmap.pdf in omac049/UAGC-Strategic-Intelligence.</p>
-<h2 id="1-the-short-version">1. The short version</h2>
+<h2 id="1-the-short-version"><span class="sec-num" aria-hidden="true">1</span><span>The short version</span><a class="anchor" href="#1-the-short-version" aria-label="Link to this section">#</a></h2>
 <ul>
 <li>The 2025 roadmaps planned an <strong>SEO content machine</strong>: about 23 new articles, studies and tools, scored by search volume, to lift CTR from 0.056% to 1.5 to 2%.</li>
 <li>The 2026 PDF planned <strong>editorial programs</strong>: SME articles, research, webinars, a media refresh, success stories, SEO refreshes, a newsletter and a blog redesign. Its personalization section was left blank.</li>
@@ -106,7 +47,9 @@ Compared against: Strategic-Content-Roadmap-2025.md, UAGC-Content-Strategy-Prior
 <li>Few of the old content pieces were written as standalone articles. Many of them reappear as <strong>page modules</strong> instead: comparisons, transfer credit, start dates, cost and aid, career outcomes, testimonials and FAQs.</li>
 <li>Timeline: Apr 22 to Jul 29, 2026 for audit, prototypes and handoff. No commits from Aug to mid-Nov. Nov 24 to Dec 8, 2026 for the degree catalog update, the "Omar" A/B test brief and organic copy docs.</li>
 </ul>
-<h2 id="2-site-structure-7-templates-8-prototype-routes">2. Site structure (7 templates, 8 prototype routes)</h2>
+<h2 id="2-site-structure-7-templates-8-prototype-routes"><span class="sec-num" aria-hidden="true">2</span><span>Site structure (7 templates, 8 prototype routes)</span><a class="anchor" href="#2-site-structure-7-templates-8-prototype-routes" aria-label="Link to this section">#</a></h2>
+<div class="card-grid"><div class="mini-card"><p class="mini-card-title"><span class="chip chip-red">Paid</span> request-info-v5</p><p>About 16 modules with the RFI form in the hero.</p></div><div class="mini-card"><p class="mini-card-title"><span class="chip chip-red">Paid</span> degree-programs-v7</p><p>About 16 modules built around the full Program Explorer.</p></div><div class="mini-card"><p class="mini-card-title"><span class="chip chip-red">Paid</span> online-college-courses-v5</p><p>Lean, about 10 modules; leads with a free trial course.</p></div><div class="mini-card"><p class="mini-card-title"><span class="chip chip-blue">Organic</span> Organic homepage</p><p>About 14 modules; no form in the hero, persona paths, and a cost estimator.</p></div><div class="mini-card"><p class="mini-card-title"><span class="chip chip-blue">Organic</span> Online degrees hub</p><p>About 16 modules: explorer, tuition band, testimonials, and journey steps.</p></div><div class="mini-card"><p class="mini-card-title"><span class="chip chip-blue">Organic</span> Blog article</p><p>TOC, contextual CTA, and a sticky sidebar with a program filter.</p></div><div class="mini-card"><p class="mini-card-title"><span class="chip chip-river">Post-RFI</span> Thank-you page</p><p>Personalized hero, next steps, advisors, and a time-to-graduation calculator.</p></div></div>
+
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -168,20 +111,22 @@ Compared against: Strategic-Content-Roadmap-2025.md, UAGC-Content-Strategy-Prior
 </tbody>
 </table></div>
 <p>Handoff docs in <code>design-system/</code>: GLOBAL-COMPONENTS.md (the module catalog), DRUPAL-HANDOFF.md, BACKEND-REQUIREMENTS.md, MASTER.md (tokens), MOBILE.md, per-page specs, JSON module manifests. Drupal build phases are all still unchecked. There are 14 open back-end decisions, including Lead API schema, program and start-date data sources, Lightcast mapping, newsletter ESP, video hosting and canonical tuition rates.</p>
-<h2 id="3-content-heavy-modules-the-content-team-owns">3. Content-heavy modules the content team owns</h2>
-<p>These are the modules where copy or data must be written and kept current:
-- <strong>Heroes</strong>: one per template.
-- <strong>IMPACT stats</strong>: "50+ programs, 100% online, 95,000+ alumni, 86% receive aid, 1:1 support". Two of these are flagged as wrong or unsourced (see section 6).
-- <strong>VP-01 / WHY-CHOOSE</strong>: reasons to choose UAGC.
-- <strong>TRUST-01 testimonials</strong>: text cards on paid pages, video on organic pages (Rocco Vargas, Jessica Smith, Wendy Bosquez). <strong>CRED-01</strong> employer credentials. <strong>ACCR-01</strong> WSCUC and University of Arizona accreditation.
-- <strong>START-01</strong> start dates, <strong>HUB-JOURNEY</strong> (transfer, apply, funding) and <strong>TY-NEXT</strong> steps.
-- <strong>PROG-01 Program Explorer</strong>: 57 programs, each with description, credits, duration, careers and salaries, sample courses and accreditation. <strong>HUB-POPULAR</strong> top three requested degrees.
-- <strong>CAREER-01</strong> outcomes (optional Lightcast widget with 78 embed codes) and <strong>SALARY-01</strong> (BLS).
-- <strong>FIN-01, TUITION-BAND, WAYS-TO-SAVE, COST-EST</strong>: tuition and aid.
-- <strong>FAQ-01</strong>: emits FAQPage schema. 5 homepage questions, 7 hub questions, 18 on paid pages.
-- <strong>SKEPT-01</strong> (OCC only), <strong>EMOT-01</strong>, <strong>BLOG-BODY / BLOG-CTA / BLOG-SIDEBAR</strong>.</p>
+<h2 id="3-content-heavy-modules-the-content-team-owns"><span class="sec-num" aria-hidden="true">3</span><span>Content-heavy modules the content team owns</span><a class="anchor" href="#3-content-heavy-modules-the-content-team-owns" aria-label="Link to this section">#</a></h2>
+<p>These are the modules where copy or data must be written and kept current:</p>
+<ul>
+<li><strong>Heroes</strong>: one per template.</li>
+<li><strong>IMPACT stats</strong>: "50+ programs, 100% online, 95,000+ alumni, 86% receive aid, 1:1 support". Two of these are flagged as wrong or unsourced (see section 6).</li>
+<li><strong>VP-01 / WHY-CHOOSE</strong>: reasons to choose UAGC.</li>
+<li><strong>TRUST-01 testimonials</strong>: text cards on paid pages, video on organic pages (Rocco Vargas, Jessica Smith, Wendy Bosquez). <strong>CRED-01</strong> employer credentials. <strong>ACCR-01</strong> WSCUC and University of Arizona accreditation.</li>
+<li><strong>START-01</strong> start dates, <strong>HUB-JOURNEY</strong> (transfer, apply, funding) and <strong>TY-NEXT</strong> steps.</li>
+<li><strong>PROG-01 Program Explorer</strong>: 57 programs, each with description, credits, duration, careers and salaries, sample courses and accreditation. <strong>HUB-POPULAR</strong> top three requested degrees.</li>
+<li><strong>CAREER-01</strong> outcomes (optional Lightcast widget with 78 embed codes) and <strong>SALARY-01</strong> (BLS).</li>
+<li><strong>FIN-01, TUITION-BAND, WAYS-TO-SAVE, COST-EST</strong>: tuition and aid.</li>
+<li><strong>FAQ-01</strong>: emits FAQPage schema. 5 homepage questions, 7 hub questions, 18 on paid pages.</li>
+<li><strong>SKEPT-01</strong> (OCC only), <strong>EMOT-01</strong>, <strong>BLOG-BODY / BLOG-CTA / BLOG-SIDEBAR</strong>.</li>
+</ul>
 <p>Copy docs ready for writers are in <code>output/content-docs/</code>: three paid pages, the program finder (all 57 programs), and the organic homepage, hub, PhD-vs-doctorate blog and thank-you page (added Dec 8, 2026). Every claim is tagged Verified, Update needed, Needs source, Conflict or Illustrative.</p>
-<h2 id="4-degree-updates-the-gap-to-fill">4. Degree updates (the gap to fill)</h2>
+<h2 id="4-degree-updates-the-gap-to-fill"><span class="sec-num" aria-hidden="true">4</span><span>Degree updates (the gap to fill)</span><a class="anchor" href="#4-degree-updates-the-gap-to-fill" aria-label="Link to this section">#</a></h2>
 <p>The catalog in <code>prototypes/src/lib/program-data.ts</code> was synced Nov 25, 2026. It now holds <strong>57 programs</strong>: 4 associate, 33 bachelor's, 19 master's and 1 doctoral. By area: Business 21, Education 12, Health Care 8, Social &amp; Behavioral Science 5, Criminal Justice 4, IT 4, Liberal Arts 3. Public copy still says "50+".</p>
 <p>Program changes approved Nov 24, 2026 (from the Omar test brief):</p>
 <div class="table-wrap"><table>
@@ -225,18 +170,24 @@ Compared against: Strategic-Content-Roadmap-2025.md, UAGC-Content-Strategy-Prior
 <p>Versus the earlier prototype catalog, the sync also <strong>added</strong> BA Child Development, BA Early Childhood Development with Differentiated Instruction, BA Early Childhood Education Administration, BA Health and Wellness, BA Health and Human Services, BA Homeland Security and Emergency Management, BA Instructional Design, BA Operations Management and Analysis, BA Supply Chain Management, BA Social and Criminal Justice, BS Computer Software Technology, BS Cyber &amp; Data Security Technology, MA Early Childhood Education Leadership, MA Special Education, MA Teaching and Learning with Technology, MS Finance, MS Health Informatics and Analytics, MS Instructional Design and Technology, MS Technology Management, Master of Accountancy, Master of HR Management, MISM, MPS Leadership and DPS in Organizational Leadership.</p>
 <p>It <strong>dropped</strong> AA Criminal Justice, AA General Studies, AA Health Sciences, BA Criminal Justice, BA Cybercrime, BA Elementary Education, BA English, BA Entrepreneurship, BA Financial Planning, BA Political Science, BA Special Education, BS Cybersecurity, BS Data Management, MA Curriculum &amp; Instruction, MA Educational Leadership, MA Legal Studies, MBA Healthcare Management, MS Accounting, MS ABA, MS Health Administration and PhD Organizational Leadership.</p>
 <p>Treat the added/dropped list as "differences from the prototype's earlier catalog". Confirm against the live catalog before using it as a list of real launches and retirements.</p>
-<p>Known gaps:
-- Renamed programs still link to old URLs (for example, BA in Leadership links to /bachelors/business-leadership).
-- AA Military Studies, AA Organizational Management and BA Applied Psychology have no career or salary rows.
-- The Lightcast CSV and the hub's integrative-learning list still use retired names, and there are no Lightcast embeds for the new names.
-- The blog's doctoral list still shows EdD and PhD programs. Only the DPS is in the catalog.
-- Existing blog and content-hub posts ("What can I do with an X degree", "X vs Y") for retired or renamed degrees will need redirects or rewrites. This repo doesn't track blog URLs, so that check is still to do.</p>
-<h2 id="5-old-roadmap-items-implemented-changed-or-dropped">5. Old roadmap items: implemented, changed or dropped</h2>
-<p><strong>Status key</strong>
-- <strong>Built as a module</strong>: the idea is now a reusable page section, not a standalone article.
-- <strong>Changed</strong>: the idea survives in a different form.
-- <strong>Not addressed</strong>: nothing for it in this repo.</p>
-<h3 id="2025-roadmap-and-priority-list">2025 roadmap and priority list</h3>
+<p>Known gaps:</p>
+<ul>
+<li>Renamed programs still link to old URLs (for example, BA in Leadership links to /bachelors/business-leadership).</li>
+<li>AA Military Studies, AA Organizational Management and BA Applied Psychology have no career or salary rows.</li>
+<li>The Lightcast CSV and the hub's integrative-learning list still use retired names, and there are no Lightcast embeds for the new names.</li>
+<li>The blog's doctoral list still shows EdD and PhD programs. Only the DPS is in the catalog.</li>
+<li>Existing blog and content-hub posts ("What can I do with an X degree", "X vs Y") for retired or renamed degrees will need redirects or rewrites. This repo doesn't track blog URLs, so that check is still to do.</li>
+</ul>
+<h2 id="5-old-roadmap-items-implemented-changed-or-dropped"><span class="sec-num" aria-hidden="true">5</span><span>Old roadmap items: implemented, changed or dropped</span><a class="anchor" href="#5-old-roadmap-items-implemented-changed-or-dropped" aria-label="Link to this section">#</a></h2>
+<p><strong>Status key</strong></p>
+<ul>
+<li><strong>Built as a module</strong>: the idea is now a reusable page section, not a standalone article.</li>
+<li><strong>Changed</strong>: the idea survives in a different form.</li>
+<li><strong>Not addressed</strong>: nothing for it in this repo.</li>
+</ul>
+<h3 id="2025-roadmap-and-priority-list">2025 roadmap and priority list<a class="anchor" href="#2025-roadmap-and-priority-list" aria-label="Link to this section">#</a></h3>
+<figure class="figure chart"><p class="figure-title">2025 roadmap: most items survive as modules</p><p class="figure-sub">Status in Groundwork of the 17 items in the 2025 roadmap and priority list</p><p class="legend"><span class="legend-item"><span class="swatch" style="background:#AB0520"></span>Built as a module <strong>6</strong></span><span class="legend-item"><span class="swatch" style="background:#0076A8"></span>Changed <strong>8</strong></span><span class="legend-item"><span class="swatch" style="background:#0C234B"></span>Not addressed or dropped <strong>3</strong></span></p><div class="chart-scroll"><svg class="chart-svg" viewBox="0 0 720 40" role="img" aria-label="2025 roadmap: most items survive as modules"><g class="mark"><title>Built as a module: 6 (35%)</title><rect x="0.0" y="0" width="252.1" height="40" rx="4" fill="#AB0520"/></g><g class="mark"><title>Changed: 8 (47%)</title><rect x="254.1" y="0" width="336.8" height="40" rx="4" fill="#0076A8"/></g><g class="mark"><title>Not addressed or dropped: 3 (18%)</title><rect x="592.9" y="0" width="125.1" height="40" rx="4" fill="#0C234B"/></g></svg></div><figcaption class="figure-source">Source: Project Groundwork repo vs. UAGC content roadmaps · As of December 8, 2026 · Grain: roadmap item</figcaption><details class="data-view"><summary>Show data</summary><div class="table-wrap"><table><caption>2025 roadmap: most items survive as modules</caption><thead><tr><th>Part</th><th>Count</th></tr></thead><tbody><tr><td>Built as a module</td><td class="num">6</td></tr><tr><td>Changed</td><td class="num">8</td></tr><tr><td>Not addressed or dropped</td><td class="num">3</td></tr></tbody></table></div></details></figure>
+
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -315,7 +266,9 @@ Compared against: Strategic-Content-Roadmap-2025.md, UAGC-Content-Strategy-Prior
 </tr>
 </tbody>
 </table></div>
-<h3 id="2026-content-roadmap-pdf">2026 content roadmap (PDF)</h3>
+<h3 id="2026-content-roadmap-pdf">2026 content roadmap (PDF)<a class="anchor" href="#2026-content-roadmap-pdf" aria-label="Link to this section">#</a></h3>
+<figure class="figure chart"><p class="figure-title">2026 roadmap: most editorial programs are not addressed</p><p class="figure-sub">Status in Groundwork of the 12 items in the 2026 content roadmap PDF</p><p class="legend"><span class="legend-item"><span class="swatch" style="background:#AB0520"></span>Built <strong>2</strong></span><span class="legend-item"><span class="swatch" style="background:#0076A8"></span>Changed <strong>3</strong></span><span class="legend-item"><span class="swatch" style="background:#0C234B"></span>Not addressed <strong>7</strong></span></p><div class="chart-scroll"><svg class="chart-svg" viewBox="0 0 720 40" role="img" aria-label="2026 roadmap: most editorial programs are not addressed"><g class="mark"><title>Built: 2 (17%)</title><rect x="0.0" y="0" width="118.0" height="40" rx="4" fill="#AB0520"/></g><g class="mark"><title>Changed: 3 (25%)</title><rect x="120.0" y="0" width="178.0" height="40" rx="4" fill="#0076A8"/></g><g class="mark"><title>Not addressed: 7 (58%)</title><rect x="300.0" y="0" width="418.0" height="40" rx="4" fill="#0C234B"/></g></svg></div><figcaption class="figure-source">Source: Project Groundwork repo vs. UAGC content roadmaps · As of December 8, 2026 · Grain: roadmap item</figcaption><details class="data-view"><summary>Show data</summary><div class="table-wrap"><table><caption>2026 roadmap: most editorial programs are not addressed</caption><thead><tr><th>Part</th><th>Count</th></tr></thead><tbody><tr><td>Built</td><td class="num">2</td></tr><tr><td>Changed</td><td class="num">3</td></tr><tr><td>Not addressed</td><td class="num">7</td></tr></tbody></table></div></details></figure>
+
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -374,7 +327,7 @@ Compared against: Strategic-Content-Roadmap-2025.md, UAGC-Content-Strategy-Prior
 </tr>
 </tbody>
 </table></div>
-<h2 id="6-facts-to-correct-before-any-copy-ships">6. Facts to correct before any copy ships</h2>
+<h2 id="6-facts-to-correct-before-any-copy-ships"><span class="sec-num" aria-hidden="true">6</span><span>Facts to correct before any copy ships</span><a class="anchor" href="#6-facts-to-correct-before-any-copy-ships" aria-label="Link to this section">#</a></h2>
 <ul>
 <li><strong>Tuition</strong>: the copy docs (verified Jul 2026) say $460 per undergrad credit and grad "from $600". BACKEND-REQUIREMENTS.md still says $485 and $625. CostEstimator.tsx hard-codes $295 bachelor and $485 master.</li>
 <li><strong>Aid</strong>: "86% receive financial aid" should be "94% receive grant/scholarship aid" (2023–24 IPEDS).</li>
@@ -382,7 +335,7 @@ Compared against: Strategic-Content-Roadmap-2025.md, UAGC-Content-Strategy-Prior
 <li><strong>$250</strong> is the Liberty Grant, not tuition assistance.</li>
 <li>"95,000+ alumni" needs a source. "Around the clock" support conflicts with the listed hours.</li>
 </ul>
-<h2 id="7-metrics-in-groundwork-for-the-growth-comparison">7. Metrics in Groundwork, for the growth comparison</h2>
+<h2 id="7-metrics-in-groundwork-for-the-growth-comparison"><span class="sec-num" aria-hidden="true">7</span><span>Metrics in Groundwork, for the growth comparison</span><a class="anchor" href="#7-metrics-in-groundwork-for-the-growth-comparison" aria-label="Link to this section">#</a></h2>
 <ul>
 <li><strong>GSC, whole uagc.edu domain, Apr 8 2025 to Apr 8 2026:</strong> 1,730,192 clicks, 165.8M impressions, 1.04% CTR, average position 15.0.</li>
 <li><strong>Caution:</strong> the old 0.056% CTR (45.7M impressions, 25.8K clicks) is a different, narrower scope. The new number includes student portal and login traffic. Do not compare them directly.</li>
@@ -398,5 +351,25 @@ Compared against: Strategic-Content-Roadmap-2025.md, UAGC-Content-Strategy-Prior
 <footer class="doc-footer">
   Source: <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/weblayout-project-map.md">weblayout-project-map.md</a> (the markdown is the source of truth) · As of December 8, 2026 · Built with scripts/build_plan_pages.py · <a href="../../index.html">Back to the hub</a>
 </footer>
+<button class="to-top" type="button" aria-label="Back to top">↑</button>
+<script>
+(function(){
+  var bar=document.querySelector('.progress'), top=document.querySelector('.to-top');
+  var links=[].slice.call(document.querySelectorAll('aside.toc a[href^="#"]'));
+  var heads=links.map(function(a){return document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));});
+  function onScroll(){
+    var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+    if(bar) bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+    if(top) top.classList.toggle('show', h.scrollTop>600);
+    var cur=-1; for(var i=0;i<heads.length;i++){ if(heads[i] && heads[i].getBoundingClientRect().top<120) cur=i; }
+    links.forEach(function(a,i){a.classList.toggle('active', i===cur);});
+  }
+  document.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  if(top) top.addEventListener('click', function(){window.scrollTo({top:0});});
+  var pb=document.querySelector('[data-print]'); if(pb) pb.addEventListener('click', function(){
+    document.querySelectorAll('details.data-view').forEach(function(d){d.open=true;}); window.print();});
+  var toc=document.querySelector('.toc details'); if(toc && window.matchMedia('(max-width: 960px)').matches) toc.open=false;
+})();
+</script>
 </body>
 </html>

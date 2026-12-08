@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Strategic Content Roadmap 2025 | UAGC Strategic Intelligence</title>
+<meta name="description" content="Strategic Content Roadmap 2025: University of Arizona Global Campus strategic intelligence, as of December 8, 2026.">
+<style>
+  body { margin: 0; background: var(--white); font-size: 16px; line-height: 24px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 16px; top: 16px; background: var(--white); padding: 8px; z-index: 10; }
+  .doc-nav { background: var(--arizona-blue-dark); color: var(--white); padding: 12px 32px; font-size: 14px; line-height: 18px; }
+  .doc-nav a { color: var(--white); text-decoration: none; font-weight: 600; }
+  .doc-nav a:hover { color: var(--sky); text-decoration: underline; }
+  .doc-nav span { color: var(--silver); margin: 0 8px; }
+  .doc-header { background: var(--arizona-blue); color: var(--white); padding: 32px; }
+  .doc-header .eyebrow { margin: 0; font-size: 12px; line-height: 16px; letter-spacing: .5px; text-transform: uppercase; font-weight: 600; }
+  .doc-header h1 { margin: 8px 0 0; font-size: 32px; line-height: 40px; font-weight: 700; color: var(--white); }
+  .doc-header .meta { margin: 8px 0 0; color: var(--sky); }
+  .pill { display: inline-block; margin-left: 8px; padding: 0 8px; border-radius: 8px; font-size: 12px; line-height: 20px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; vertical-align: middle; }
+  .pill.current { background: var(--white); color: var(--arizona-blue); }
+  .pill.research { background: var(--blue); color: var(--white); }
+  .pill.superseded { background: var(--orange); color: var(--black); }
+  .layout { max-width: 1280px; margin: 0 auto; padding: 32px; display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 48px; }
+  .toc { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow: auto; font-size: 14px; line-height: 18px; border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; background: var(--light-gray-30); }
+  .toc h2 { font-size: 12px; line-height: 16px; text-transform: uppercase; letter-spacing: .5px; color: var(--dark-gray); margin: 0 0 8px; }
+  .toc ul { list-style: none; margin: 0; padding-left: 0; }
+  .toc ul ul { padding-left: 16px; }
+  .toc li { margin: 4px 0; }
+  aside.toc li a { color: var(--arizona-blue); text-decoration: none; }
+  aside.toc li a:hover { color: var(--arizona-red); text-decoration: underline; }
+  .toc .toc { border: 0; padding: 0; background: none; position: static; max-height: none; }
+  article { min-width: 0; color: var(--black); }
+  article h2 { color: var(--arizona-blue); font-size: 28px; line-height: 40px; font-weight: 600; margin: 48px 0 16px; padding-top: 16px; border-top: 4px solid var(--arizona-red); }
+  article h3 { color: var(--arizona-blue); font-size: 22px; line-height: 32px; font-weight: 600; margin: 32px 0 8px; }
+  article h4 { color: var(--arizona-blue); font-size: 18px; line-height: 24px; font-weight: 600; margin: 24px 0 8px; }
+  article p, article li { max-width: 80ch; }
+  article a { color: var(--arizona-red); text-decoration: underline; }
+  article a:hover, article a:active { color: var(--arizona-red-dark); }
+  article a:visited { color: var(--purple); }
+  article blockquote { margin: 16px 0; padding: 16px 24px; background: var(--light-gray-30); border-left: 4px solid var(--arizona-red); border-radius: 8px; }
+  article blockquote p { margin: 0 0 8px; }
+  article blockquote p:last-child { margin: 0; }
+  article code { font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 14px; background: var(--light-gray-30); padding: 0 4px; border-radius: 4px; }
+  article pre { background: var(--light-gray-30); border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; overflow: auto; }
+  article pre code { background: none; padding: 0; }
+  article hr { border: 0; border-top: 1px solid var(--light-gray); margin: 32px 0; }
+  .table-wrap { overflow-x: auto; margin: 16px 0 24px; border: 1px solid var(--light-gray); border-radius: 8px; }
+  article table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 20px; }
+  article th, article td { padding: 8px 12px; border: 1px solid var(--light-gray); text-align: left; vertical-align: top; }
+  article thead th { position: sticky; top: 0; }
+  article td.num, article th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .doc-footer { border-top: 1px solid var(--light-gray); background: var(--light-gray-30); color: var(--dark-gray); font-size: 14px; line-height: 18px; padding: 24px 32px; }
+  .doc-footer a { color: var(--arizona-red); }
+  @media (max-width: 960px) {
+    .layout { grid-template-columns: 1fr; padding: 24px 16px; gap: 24px; }
+    .toc { position: static; max-height: none; }
+    .doc-header h1 { font-size: 24px; line-height: 32px; }
+    article h2 { font-size: 24px; line-height: 32px; }
+  }
+  @media print {
+    @page { size: letter; margin: 0.5in; }
+    .doc-nav, .toc, .skip { display: none; }
+    .layout { display: block; padding: 0; }
+    .doc-header { padding: 16px; }
+    .table-wrap { overflow: visible; }
+    article h2 { break-after: avoid; }
+    article table { break-inside: auto; }
+  }
+</style>
+<link rel="stylesheet" href="assets/uagc-brand.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<nav class="doc-nav" aria-label="Breadcrumb"><a href="index.html">Strategic Intelligence Hub</a><span aria-hidden="true">›</span>Strategic Content Roadmap 2025</nav>
+<header class="doc-header">
+  <p class="eyebrow">University of Arizona Global Campus</p>
+  <h1>Strategic Content Roadmap 2025 <span class="pill superseded">Superseded</span></h1>
+  <p class="meta">As of December 8, 2026 · Internal working document</p>
+</header>
+<div class="layout">
+  <aside class="toc" aria-label="Contents"><h2>Contents</h2><div class="toc">
+<ul>
+<li><a href="#building-the-content-machine-for-15k-25k-monthly-clicks">Building the Content Machine for 15K-25K Monthly Clicks</a></li>
+<li><a href="#executive-summary">🎯 Executive Summary</a></li>
+<li><a href="#content-production-system-overview">🏭 Content Production System Overview</a><ul>
+<li><a href="#the-content-machine-framework">The Content Machine Framework</a></li>
+<li><a href="#production-methodology">Production Methodology</a></li>
+</ul>
+</li>
+<li><a href="#sprint-based-production-timeline">📅 Sprint-Based Production Timeline</a><ul>
+<li><a href="#sprint-1-crisis-recovery-days-1-30">🚨 Sprint 1: Crisis Recovery (Days 1-30)</a></li>
+<li><a href="#sprint-2-quick-wins-expansion-days-31-60">⚡ Sprint 2: Quick Wins Expansion (Days 31-60)</a></li>
+<li><a href="#sprint-3-strategic-foundation-days-61-90">🎯 Sprint 3: Strategic Foundation (Days 61-90)</a></li>
+</ul>
+</li>
+<li><a href="#content-assets-library">📊 Content Assets Library</a><ul>
+<li><a href="#content-organization-overview">Content Organization Overview</a></li>
+<li><a href="#discovery-awareness-content">🔍 Discovery &amp; Awareness Content</a></li>
+<li><a href="#research-consideration-content">📚 Research &amp; Consideration Content</a></li>
+<li><a href="#decision-conversion-content">✅ Decision &amp; Conversion Content</a></li>
+</ul>
+</li>
+<li><a href="#content-repurposing-matrix">🔄 Content Repurposing Matrix</a><ul>
+<li><a href="#one-research-study-multiple-assets-strategy">One Research Study → Multiple Assets Strategy</a></li>
+<li><a href="#content-multiplication-framework">Content Multiplication Framework</a></li>
+</ul>
+</li>
+<li><a href="#success-measurement-framework">📈 Success Measurement Framework</a><ul>
+<li><a href="#primary-kpis-by-content-type">Primary KPIs by Content Type</a></li>
+<li><a href="#monthly-performance-targets">Monthly Performance Targets</a></li>
+</ul>
+</li>
+<li><a href="#content-production-workflows">🎬 Content Production Workflows</a><ul>
+<li><a href="#sprint-planning-process">Sprint Planning Process</a></li>
+<li><a href="#role-responsibility-matrix">Role &amp; Responsibility Matrix</a></li>
+<li><a href="#quality-assurance-checklist">Quality Assurance Checklist</a></li>
+</ul>
+</li>
+<li><a href="#next-steps-implementation">🚀 Next Steps &amp; Implementation</a><ul>
+<li><a href="#immediate-actions-next-7-days">Immediate Actions (Next 7 Days)</a></li>
+<li><a href="#30-day-implementation-plan">30-Day Implementation Plan</a></li>
+<li><a href="#success-checkpoints">Success Checkpoints</a></li>
+</ul>
+</li>
+<li><a href="#strategic-considerations">💡 Strategic Considerations</a><ul>
+<li><a href="#resource-investment-priorities">Resource Investment Priorities</a></li>
+<li><a href="#risk-mitigation">Risk Mitigation</a></li>
+<li><a href="#competitive-advantages">Competitive Advantages</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</aside>
+  <article id="content">
+<blockquote>
+<p><strong>Superseded (Dec 2026):</strong> see <a href="UAGC-Strategy-2027.html">UAGC-Strategy-2027.md</a> for the current strategy.</p>
+</blockquote>
+<h2 id="building-the-content-machine-for-15k-25k-monthly-clicks">Building the Content Machine for 15K-25K Monthly Clicks</h2>
+<blockquote>
+<p><strong>📋 Note</strong>: This roadmap organizes and operationalizes the detailed content recommendations from the <a href="seo-cro-audit-uagc.html">UAGC SEO/CRO Audit</a>. For complete keyword research, audience targeting, and implementation specifications, reference the source audit document.</p>
+</blockquote>
+<hr />
+<h2 id="executive-summary">🎯 Executive Summary</h2>
+<p><strong>Mission</strong>: Transform UAGC's 0.056% CTR crisis into a systematic content production machine that drives 15K-25K monthly clicks within 12 months.</p>
+<p><strong>Current State</strong>: 45.7M impressions → 25.8K clicks (massive visibility, terrible conversion)<br />
+<strong>Target State</strong>: Strategic content ecosystem driving consistent qualified traffic across the marketing funnel</p>
+<p><strong>Key Metrics</strong>:
+- <strong>Short-term Goal</strong>: 8K-12K additional monthly clicks (90 days)
+- <strong>Long-term Goal</strong>: 15K-25K additional monthly clicks (12 months)
+- <strong>Target CTR</strong>: 1.5-2% (from current 0.056%)</p>
+<p><strong>Source Data</strong>: All content recommendations based on the comprehensive analysis in <a href="seo-cro-audit-uagc.html">seo-cro-audit-uagc.html</a> including detailed keyword research, search volumes, competitive analysis, and implementation specifications.</p>
+<hr />
+<h2 id="content-production-system-overview">🏭 Content Production System Overview</h2>
+<h3 id="the-content-machine-framework">The Content Machine Framework</h3>
+<pre><code>Discovery Content → Research Content → Decision Content
+     ↓                    ↓                  ↓
+Brand Awareness → Program Evaluation → Enrollment Action
+     ↓                    ↓                  ↓
+   SEO Focus    →    Comparison Focus  →  Conversion Focus
+</code></pre>
+<h3 id="production-methodology">Production Methodology</h3>
+<ul>
+<li><strong>Sprint-Based</strong>: 30-day production cycles</li>
+<li><strong>Priority-Driven</strong>: High-impact content first</li>
+<li><strong>Resource-Conscious</strong>: Effort levels clearly defined</li>
+<li><strong>Measurable</strong>: Each piece has specific KPIs</li>
+<li><strong>Repurposable</strong>: One piece becomes multiple assets</li>
+</ul>
+<hr />
+<h2 id="sprint-based-production-timeline">📅 Sprint-Based Production Timeline</h2>
+<h3 id="sprint-1-crisis-recovery-days-1-30">🚨 Sprint 1: Crisis Recovery (Days 1-30)</h3>
+<p><strong>Goal</strong>: Quick wins addressing biggest traffic opportunities</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Content Piece</th>
+<th>Type</th>
+<th>Effort</th>
+<th>Search Volume</th>
+<th>Expected Impact</th>
+<th>Audit Reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IACBE vs AACSB Business Accreditation Guide</td>
+<td>Landing Page</td>
+<td>Medium</td>
+<td>6K/month</td>
+<td>+1,200 clicks</td>
+<td>Research Tier 1 #2</td>
+</tr>
+<tr>
+<td>University of Arizona Brand Explainer</td>
+<td>About Page</td>
+<td>Low</td>
+<td>17K/month</td>
+<td>+3,200 clicks</td>
+<td>Discovery Tier 2 #4</td>
+</tr>
+<tr>
+<td>No GRE Required Graduate Programs</td>
+<td>Feature Page</td>
+<td>Medium</td>
+<td>19K/month</td>
+<td>+15,000 clicks</td>
+<td>Research Tier 2 #5</td>
+</tr>
+<tr>
+<td>UAGC vs Top Competitors Comparison</td>
+<td>Comparison Tool</td>
+<td>High</td>
+<td>10K/month</td>
+<td>+800 clicks</td>
+<td>Research Tier 1 #1</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Total Sprint 1 Impact</strong>: +20,200 monthly clicks  </p>
+<blockquote>
+<p>📋 <strong>Implementation Details</strong>: See <a href="seo-cro-audit-uagc.html">seo-cro-audit-uagc.html</a> Research &amp; Consideration section for complete specifications</p>
+</blockquote>
+<h3 id="sprint-2-quick-wins-expansion-days-31-60">⚡ Sprint 2: Quick Wins Expansion (Days 31-60)</h3>
+<p><strong>Goal</strong>: Build on initial momentum with high-volume content</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Content Piece</th>
+<th>Type</th>
+<th>Effort</th>
+<th>Search Volume</th>
+<th>Expected Impact</th>
+<th>Audit Reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Future of Work Skills 2030 Research Study</td>
+<td>White Paper</td>
+<td>High</td>
+<td>34K/month</td>
+<td>Authority Building</td>
+<td>Discovery Tier 1 #3</td>
+</tr>
+<tr>
+<td>Online vs Traditional Education Employer Study</td>
+<td>Research Report</td>
+<td>High</td>
+<td>42K/month</td>
+<td>Authority Building</td>
+<td>Discovery Tier 1 #2</td>
+</tr>
+<tr>
+<td>Adult Learner Success Analysis</td>
+<td>Blog Series</td>
+<td>Medium</td>
+<td>21K/month</td>
+<td>+500 clicks</td>
+<td>Discovery Tier 2 #5</td>
+</tr>
+<tr>
+<td>Transfer Credit Maximization Calculator</td>
+<td>Interactive Tool</td>
+<td>High</td>
+<td>13K/month</td>
+<td>+400 clicks</td>
+<td>Research Tier 2 #6</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Total Sprint 2 Impact</strong>: +900 clicks + Authority Foundation  </p>
+<blockquote>
+<p>📋 <strong>Implementation Details</strong>: See <a href="seo-cro-audit-uagc.html">seo-cro-audit-uagc.html</a> Discovery &amp; Awareness section for complete specifications</p>
+</blockquote>
+<h3 id="sprint-3-strategic-foundation-days-61-90">🎯 Sprint 3: Strategic Foundation (Days 61-90)</h3>
+<p><strong>Goal</strong>: Complete conversion funnel with decision-stage content</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Content Piece</th>
+<th>Type</th>
+<th>Effort</th>
+<th>Search Volume</th>
+<th>Expected Impact</th>
+<th>Audit Reference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>UAGC Application Step-by-Step Guide</td>
+<td>Tutorial Series</td>
+<td>Medium</td>
+<td>5K/month</td>
+<td>Conversion Focus</td>
+<td>Decision Tier 1 #1</td>
+</tr>
+<tr>
+<td>Financial Aid Navigator Tool</td>
+<td>Interactive Calculator</td>
+<td>High</td>
+<td>12K/month</td>
+<td>Barrier Removal</td>
+<td>Decision Tier 1 #3</td>
+</tr>
+<tr>
+<td>Start Dates &amp; Deadlines Hub</td>
+<td>Landing Page</td>
+<td>Low</td>
+<td>8K/month</td>
+<td>Urgency Creation</td>
+<td>Decision Tier 1 #2</td>
+</tr>
+<tr>
+<td>Student Success Stories Collection</td>
+<td>Video Series</td>
+<td>Medium</td>
+<td>4K/month</td>
+<td>Social Proof</td>
+<td>Decision Tier 2 #6</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Total Sprint 3 Impact</strong>: Conversion optimization + Lead nurturing  </p>
+<blockquote>
+<p>📋 <strong>Implementation Details</strong>: See <a href="seo-cro-audit-uagc.html">seo-cro-audit-uagc.html</a> Decision &amp; Conversion section for complete specifications</p>
+</blockquote>
+<hr />
+<h2 id="content-assets-library">📊 Content Assets Library</h2>
+<blockquote>
+<p><strong>📋 Complete Content Library</strong>: This section organizes the 23 detailed content recommendations from <a href="seo-cro-audit-uagc.html">seo-cro-audit-uagc.html</a>. For full specifications including keywords, search volumes, target audiences, implementation formats, and strategic values, reference the source audit.</p>
+</blockquote>
+<h3 id="content-organization-overview">Content Organization Overview</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Total Pieces</th>
+<th>Combined Search Volume</th>
+<th>Priority Focus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>🔍 Discovery &amp; Awareness</strong></td>
+<td>8 pieces</td>
+<td>160K+/month</td>
+<td>Brand building, authority establishment</td>
+</tr>
+<tr>
+<td><strong>📚 Research &amp; Consideration</strong></td>
+<td>9 pieces</td>
+<td>75K+/month</td>
+<td>Competitive differentiation, program validation</td>
+</tr>
+<tr>
+<td><strong>✅ Decision &amp; Conversion</strong></td>
+<td>6 pieces</td>
+<td>38K+/month</td>
+<td>Application conversion, enrollment</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="discovery-awareness-content">🔍 Discovery &amp; Awareness Content</h3>
+<p><strong>Tier 1: Authority Builders (High Effort, High Impact)</strong>
+1. Future of Work Skills 2030 Research Study (34K searches/month)
+2. Online vs Traditional Education Employer Study (42K searches/month)<br />
+3. Online College Rankings 2025 Analysis (45K searches/month)</p>
+<p><strong>Tier 2: Brand Positioning (Medium Effort)</strong>
+4. University of Arizona System Explainer (17K searches/month)
+5. Adult Learner Success Analysis (21K searches/month)
+6. 6-Week Intensive Courses Research (9K searches/month)</p>
+<p><strong>Tier 3: Value Proposition (Medium Effort)</strong>
+7. True Cost of Online College Analysis (15K searches/month)
+8. Military Education Benefits Guide (26K searches/month)</p>
+<h3 id="research-consideration-content">📚 Research &amp; Consideration Content</h3>
+<p><strong>Tier 1: Competitive Differentiation (High Priority)</strong>
+1. UAGC vs SNHU vs WGU Comparison (10K searches/month)
+2. IACBE vs AACSB Accreditation Reality Check (6K searches/month)
+3. Online vs On-Campus MBA Employer Study (20K searches/month)</p>
+<p><strong>Tier 2: Program Deep Dives</strong>
+4. IACBE Accredited Business Programs Guide (3.5K searches/month)
+5. No GRE Required Graduate Admission Advantage (19K searches/month)
+6. Transfer Credit Maximization Strategy (13K searches/month)</p>
+<p><strong>Tier 3: Outcome Validation</strong>
+7. UAGC Graduate Outcomes 5-Year Study (6K searches/month)
+8. Employer Perspective: UAGC Graduate Hiring Survey (2.3K searches/month)
+9. ROI Calculator: UAGC Degree Investment Analysis (6K searches/month)</p>
+<h3 id="decision-conversion-content">✅ Decision &amp; Conversion Content</h3>
+<p><strong>Tier 1: Enrollment Conversion (Critical Path)</strong>
+1. How to Apply to UAGC: Step-by-Step Guide (5K searches/month)
+2. UAGC Start Dates &amp; Enrollment Deadlines (8K searches/month)
+3. Financial Aid Navigator Tool (12K searches/month)</p>
+<p><strong>Tier 2: Conversion Optimization</strong>
+4. UAGC Admissions FAQ Hub (6K searches/month)
+5. Talk to a UAGC Advisor Scheduler (3K searches/month)
+6. Student Success Stories Collection (4K searches/month)</p>
+<blockquote>
+<p><strong>🔗 Implementation Reference</strong>: Each content piece includes detailed specifications in the <a href="seo-cro-audit-uagc.html">source audit</a>:
+- Complete keyword research and search volumes
+- Target audience profiles and personas
+- Implementation formats (primary, secondary, supporting)
+- Success metrics and KPI definitions
+- Strategic value propositions
+- Repurposing and distribution strategies</p>
+</blockquote>
+<hr />
+<h2 id="content-repurposing-matrix">🔄 Content Repurposing Matrix</h2>
+<h3 id="one-research-study-multiple-assets-strategy">One Research Study → Multiple Assets Strategy</h3>
+<p><strong>Example: "Future of Work Skills 2030" Research Study</strong></p>
+<p><strong>Primary Asset</strong>: 4,000-word research report
+<strong>Derivative Assets</strong>:
+1. <strong>Blog Series</strong>: 8 individual blog posts (500 words each)
+2. <strong>Infographic Series</strong>: 5 visual summaries
+3. <strong>Video Content</strong>: 10 short explainer videos (2-3 minutes)
+4. <strong>Social Media</strong>: 50+ social posts across platforms
+5. <strong>Podcast Episodes</strong>: 6 interview-style discussions
+6. <strong>Email Newsletter</strong>: 12-part series
+7. <strong>Webinar Series</strong>: 4 deep-dive presentations
+8. <strong>Press Releases</strong>: 3 newsworthy angles
+9. <strong>Industry Presentations</strong>: Conference and speaking opportunities
+10. <strong>Landing Pages</strong>: 5 skill-specific pages</p>
+<p><strong>Total Content Output</strong>: 1 research study → 100+ content pieces</p>
+<h3 id="content-multiplication-framework">Content Multiplication Framework</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Primary Content Type</th>
+<th>Number of Derivative Assets</th>
+<th>Distribution Channels</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Research Study</td>
+<td>8-12 pieces</td>
+<td>Blog, social, email, PR</td>
+</tr>
+<tr>
+<td>White Paper</td>
+<td>6-8 pieces</td>
+<td>Downloads, gates, nurture</td>
+</tr>
+<tr>
+<td>Comparison Guide</td>
+<td>10-15 pieces</td>
+<td>Landing pages, ads, social</td>
+</tr>
+<tr>
+<td>Interactive Tool</td>
+<td>5-7 pieces</td>
+<td>Email, social, partnerships</td>
+</tr>
+<tr>
+<td>Video Series</td>
+<td>12-20 pieces</td>
+<td>YouTube, social, website</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="success-measurement-framework">📈 Success Measurement Framework</h2>
+<h3 id="primary-kpis-by-content-type">Primary KPIs by Content Type</h3>
+<h4 id="discovery-content-success-metrics">Discovery Content Success Metrics</h4>
+<ul>
+<li><strong>Traffic Growth</strong>: Month-over-month organic traffic increase</li>
+<li><strong>Brand Awareness</strong>: Search volume growth for UAGC-related terms</li>
+<li><strong>Authority Building</strong>: Backlinks, domain authority improvement, media mentions</li>
+<li><strong>Social Engagement</strong>: Shares, comments, mentions across platforms</li>
+<li><strong>Search Performance</strong>: Keyword ranking improvements, featured snippets</li>
+</ul>
+<h4 id="research-content-success-metrics">Research Content Success Metrics</h4>
+<ul>
+<li><strong>Comparison Traffic</strong>: Traffic to competitor comparison pages</li>
+<li><strong>Program Interest</strong>: Program-specific page views and engagement</li>
+<li><strong>Lead Quality</strong>: Time on page, pages per session, return visitors</li>
+<li><strong>Conversion Assistance</strong>: Multi-touch attribution to enrollment</li>
+<li><strong>Content Depth</strong>: Reading completion rates, scroll depth</li>
+</ul>
+<h4 id="decision-content-success-metrics">Decision Content Success Metrics</h4>
+<ul>
+<li><strong>Application Starts</strong>: Form initiation rates</li>
+<li><strong>Application Completions</strong>: Form completion rates</li>
+<li><strong>Information Requests</strong>: RFI submissions</li>
+<li><strong>Consultation Bookings</strong>: Advisor meeting requests</li>
+<li><strong>Enrollment Conversions</strong>: Direct attribution to enrollment</li>
+</ul>
+<h3 id="monthly-performance-targets">Monthly Performance Targets</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>30 Days</th>
+<th>60 Days</th>
+<th>90 Days</th>
+<th>12 Months</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Overall CTR</td>
+<td class="num">0.2%</td>
+<td class="num">0.4%</td>
+<td class="num">0.6%</td>
+<td>1.5-2%</td>
+</tr>
+<tr>
+<td>Monthly Clicks</td>
+<td class="num">+3K</td>
+<td class="num">+6K</td>
+<td class="num">+10K</td>
+<td class="num">+20K</td>
+</tr>
+<tr>
+<td>RFI Submissions</td>
+<td class="num">+30</td>
+<td class="num">+80</td>
+<td class="num">+150</td>
+<td class="num">+500</td>
+</tr>
+<tr>
+<td>Enrollments</td>
+<td class="num">+2</td>
+<td class="num">+5</td>
+<td class="num">+10</td>
+<td class="num">+20</td>
+</tr>
+<tr>
+<td>Content Pieces</td>
+<td class="num">4</td>
+<td class="num">12</td>
+<td class="num">25</td>
+<td>100+</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="content-production-workflows">🎬 Content Production Workflows</h2>
+<h3 id="sprint-planning-process">Sprint Planning Process</h3>
+<h4 id="week-1-content-planning-research">Week 1: Content Planning &amp; Research</h4>
+<ul>
+<li><strong>Day 1-2</strong>: Content brief creation, keyword research, competitive analysis</li>
+<li><strong>Day 3-4</strong>: Subject matter expert interviews, data gathering</li>
+<li><strong>Day 5</strong>: Content outline approval, resource allocation</li>
+</ul>
+<h4 id="week-2-3-content-creation">Week 2-3: Content Creation</h4>
+<ul>
+<li><strong>Week 2</strong>: First draft creation, internal review, SME validation</li>
+<li><strong>Week 3</strong>: Content refinement, SEO optimization, visual creation</li>
+</ul>
+<h4 id="week-4-launch-optimization">Week 4: Launch &amp; Optimization</h4>
+<ul>
+<li><strong>Day 1-2</strong>: Final review, technical implementation, QA testing</li>
+<li><strong>Day 3</strong>: Content launch, distribution execution</li>
+<li><strong>Day 4-5</strong>: Performance monitoring, initial optimizations</li>
+</ul>
+<h3 id="role-responsibility-matrix">Role &amp; Responsibility Matrix</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Discovery Content</th>
+<th>Research Content</th>
+<th>Decision Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Content Strategist</strong></td>
+<td>Strategy, planning, performance</td>
+<td>Competitive analysis, positioning</td>
+<td>Conversion optimization, funnel</td>
+</tr>
+<tr>
+<td><strong>SEO Specialist</strong></td>
+<td>Keyword research, technical SEO</td>
+<td>Content optimization, ranking</td>
+<td>Local SEO, conversion tracking</td>
+</tr>
+<tr>
+<td><strong>Subject Matter Expert</strong></td>
+<td>Industry trends, thought leadership</td>
+<td>Program expertise, credibility</td>
+<td>Student experience, outcomes</td>
+</tr>
+<tr>
+<td><strong>Content Creator</strong></td>
+<td>Research, writing, formatting</td>
+<td>In-depth analysis, comparisons</td>
+<td>Conversion copy, CTAs</td>
+</tr>
+<tr>
+<td><strong>Designer</strong></td>
+<td>Infographics, visuals, branding</td>
+<td>Charts, comparisons, tools</td>
+<td>Landing pages, forms, UX</td>
+</tr>
+<tr>
+<td><strong>Developer</strong></td>
+<td>Basic implementations</td>
+<td>Interactive tools, calculators</td>
+<td>Forms, tracking, optimization</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="quality-assurance-checklist">Quality Assurance Checklist</h3>
+<h4 id="content-quality-standards">Content Quality Standards</h4>
+<ul>
+<li>[ ] <strong>SEO Optimized</strong>: Target keywords naturally integrated</li>
+<li>[ ] <strong>Value-Driven</strong>: Provides genuine insight and utility</li>
+<li>[ ] <strong>Data-Backed</strong>: Statistics and claims properly sourced</li>
+<li>[ ] <strong>Brand Aligned</strong>: Consistent with UAGC voice and values</li>
+<li>[ ] <strong>Conversion Focused</strong>: Clear CTAs and next steps</li>
+<li>[ ] <strong>Mobile Optimized</strong>: Responsive design and fast loading</li>
+<li>[ ] <strong>Accessible</strong>: ADA compliant, inclusive design</li>
+</ul>
+<h4 id="launch-requirements">Launch Requirements</h4>
+<ul>
+<li>[ ] <strong>Technical Testing</strong>: All links, forms, and tools function properly</li>
+<li>[ ] <strong>Analytics Setup</strong>: Proper tracking and measurement configured</li>
+<li>[ ] <strong>Distribution Ready</strong>: Social media, email, and promotion planned</li>
+<li>[ ] <strong>Internal Training</strong>: Teams understand content and how to use it</li>
+<li>[ ] <strong>Performance Baseline</strong>: Starting metrics recorded for comparison</li>
+</ul>
+<hr />
+<h2 id="next-steps-implementation">🚀 Next Steps &amp; Implementation</h2>
+<h3 id="immediate-actions-next-7-days">Immediate Actions (Next 7 Days)</h3>
+<ol>
+<li><strong>Assemble Content Team</strong>: Assign roles and responsibilities</li>
+<li><strong>Set Up Infrastructure</strong>: Analytics, project management, content tools</li>
+<li><strong>Begin Sprint 1</strong>: Start with University of Arizona brand explainer</li>
+<li><strong>Stakeholder Alignment</strong>: Get buy-in on strategy and resources</li>
+</ol>
+<h3 id="30-day-implementation-plan">30-Day Implementation Plan</h3>
+<ol>
+<li><strong>Week 1</strong>: Team setup, tool configuration, first content brief</li>
+<li><strong>Week 2</strong>: Content creation begins, SME interviews conducted</li>
+<li><strong>Week 3</strong>: First content pieces in production, review processes established</li>
+<li><strong>Week 4</strong>: First content launches, performance monitoring begins</li>
+</ol>
+<h3 id="success-checkpoints">Success Checkpoints</h3>
+<ul>
+<li><strong>30 Days</strong>: First 4 content pieces live, initial performance data</li>
+<li><strong>60 Days</strong>: Sprint 2 launch, optimization based on early results</li>
+<li><strong>90 Days</strong>: Complete funnel content live, conversion tracking active</li>
+<li><strong>6 Months</strong>: Authority content establishing thought leadership</li>
+<li><strong>12 Months</strong>: Content machine fully operational, target metrics achieved</li>
+</ul>
+<hr />
+<h2 id="strategic-considerations">💡 Strategic Considerations</h2>
+<h3 id="resource-investment-priorities">Resource Investment Priorities</h3>
+<ol>
+<li><strong>High-Impact, Low-Effort</strong>: University brand content, FAQ updates</li>
+<li><strong>High-Impact, High-Effort</strong>: Research studies, interactive tools</li>
+<li><strong>Foundation Building</strong>: Comparison content, program differentiators</li>
+<li><strong>Long-term Authority</strong>: Thought leadership, industry positioning</li>
+</ol>
+<h3 id="risk-mitigation">Risk Mitigation</h3>
+<ul>
+<li><strong>Content Overlap</strong>: Ensure no cannibalization between content pieces</li>
+<li><strong>Resource Constraints</strong>: Phase implementation based on available capacity</li>
+<li><strong>Performance Variability</strong>: Have backup content ready for underperformers</li>
+<li><strong>Competitive Response</strong>: Monitor competitor content and adjust strategy</li>
+</ul>
+<h3 id="competitive-advantages">Competitive Advantages</h3>
+<ul>
+<li><strong>University of Arizona Brand</strong>: Leverage R1 research university credibility</li>
+<li><strong>IACBE Accreditation</strong>: Highlight business program quality</li>
+<li><strong>No GRE/GMAT Requirements</strong>: Emphasize accessibility advantage</li>
+<li><strong>6-Week Format</strong>: Promote accelerated completion timeline</li>
+<li><strong>Adult Learner Focus</strong>: Target working professionals specifically</li>
+</ul>
+<hr />
+<p><strong>Last Updated</strong>: December 2024<br />
+<strong>Next Review</strong>: January 2025<br />
+<strong>Owner</strong>: Content Strategy Team<br />
+<strong>Version</strong>: 1.0 </p>
+  </article>
+</div>
+<footer class="doc-footer">
+  Source: <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/Strategic-Content-Roadmap-2025.md">Strategic-Content-Roadmap-2025.md</a> (the markdown is the source of truth) · As of December 8, 2026 · Built with scripts/build_plan_pages.py · <a href="index.html">Back to the hub</a>
+</footer>
+</body>
+</html>

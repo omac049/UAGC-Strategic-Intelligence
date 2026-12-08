@@ -12,16 +12,16 @@ This repository holds the UAGC digital and content strategy, the research behind
 
 | Document | What it covers | Updated |
 |---|---|---|
-| [UAGC-Strategy-2027.md](UAGC-Strategy-2027.md) | **The current strategy.** What changed since 2025, five pillars (migration first), the content plan for all 57 programs, the quarterly 2027 roadmap, measurement and open questions. Replaces the three 2025–26 strategy docs listed under Archive. | Dec 8, 2026 |
-| [UAGC-Domain-Migration-SEO-Plan.md](UAGC-Domain-Migration-SEO-Plan.md) | How to move uagc.edu under the University of Arizona brand without losing search visibility: recommended arizona.edu subdomain, 1:1 moves with one-hop 301s, dual-brand bridge, launch checklist, monitoring and rollback. | Dec 8, 2026 |
+| [UAGC-Strategy-2027.md](UAGC-Strategy-2027.md) ([web page](UAGC-Strategy-2027.html)) | **The current strategy.** What changed since 2025, five pillars (migration first), the content plan for all 57 programs, the quarterly 2027 roadmap, measurement and open questions. Replaces the three 2025–26 strategy docs listed under Archive. | Dec 8, 2026 |
+| [UAGC-Domain-Migration-SEO-Plan.md](UAGC-Domain-Migration-SEO-Plan.md) ([web page](UAGC-Domain-Migration-SEO-Plan.html)) | How to move uagc.edu under the University of Arizona brand without losing search visibility: recommended arizona.edu subdomain, 1:1 moves with one-hop 301s, dual-brand bridge, launch checklist, monitoring and rollback. | Dec 8, 2026 |
 
 ### Research (December 2026)
 
 | File | What it is |
 |---|---|
-| [research/2026-12/growth-check-2025-vs-2026.md](research/2026-12/growth-check-2025-vs-2026.md) | Scores the 2025 report goals against Dec 2026 (Semrush, Contentsquare). Explains why the 2025 CTR baseline was retired. |
-| [research/2026-12/degree-gap-list.md](research/2026-12/degree-gap-list.md) | Live 57-program catalog, renames and retirements since 2025, broken program URLs, and the content each program needs. |
-| [research/2026-12/weblayout-project-map.md](research/2026-12/weblayout-project-map.md) | What the 2025 roadmap became: Project Groundwork ([brainstorming-weblayout](https://github.com/omac049/brainstorming-weblayout)), and how it maps to the old plan. |
+| [research/2026-12/growth-check-2025-vs-2026.md](research/2026-12/growth-check-2025-vs-2026.md) ([web page](research/2026-12/growth-check-2025-vs-2026.html)) | Scores the 2025 report goals against Dec 2026 (Semrush, Contentsquare). Explains why the 2025 CTR baseline was retired. |
+| [research/2026-12/degree-gap-list.md](research/2026-12/degree-gap-list.md) ([web page](research/2026-12/degree-gap-list.html)) | Live 57-program catalog, renames and retirements since 2025, broken program URLs, and the content each program needs. |
+| [research/2026-12/weblayout-project-map.md](research/2026-12/weblayout-project-map.md) ([web page](research/2026-12/weblayout-project-map.html)) | What the 2025 roadmap became: Project Groundwork ([brainstorming-weblayout](https://github.com/omac049/brainstorming-weblayout)), and how it maps to the old plan. |
 
 ---
 
@@ -55,7 +55,7 @@ These fed the 2027 strategy. Each page now carries a banner saying how current i
 
 ## Archive (superseded, kept for history)
 
-- [Strategic-Content-Roadmap-2025.md](Strategic-Content-Roadmap-2025.md): replaced by the 2027 strategy.
+- [Strategic-Content-Roadmap-2025.md](Strategic-Content-Roadmap-2025.md) ([web page](Strategic-Content-Roadmap-2025.html)): replaced by the 2027 strategy.
 - [UAGC-Content-Strategy-Priority-List.md](UAGC-Content-Strategy-Priority-List.md) and [.html](UAGC-Content-Strategy-Priority-List.html): replaced by the 2027 strategy, sections 4 and 5.
 - [Content-Strategy_2026_Roadmap.pdf](Content-Strategy_2026_Roadmap.pdf): replaced; the status of each of its programs is in the 2027 strategy, section 4.1.
 - [seo-audit-readable.md](seo-audit-readable.md): text summary of the July 2025 audit.
@@ -80,6 +80,15 @@ These fed the 2027 strategy. Each page now carries a banner saying how current i
 ## Styling
 
 All pages follow the UAGC brand for internal reports: Proxima Nova (with Helvetica/Arial fallback), the 2026 reskin palette (Arizona Red `#AB0520`, Arizona Blue `#0C234B`, Sky `#81D3EB`, Blue `#0076A8`, River `#007D8A`), Arizona Blue table headers, underlined Arizona Red links, and KPI tiles with a red top border. Shared tokens live in [assets/uagc-brand.css](assets/uagc-brand.css), which every report loads last. Use University of Arizona Global Campus on first mention, then UAGC; dates as Month DD, YYYY; Oxford comma.
+
+## Plan web pages
+
+Each plan and research doc has a branded HTML page next to its markdown (same name, `.html`), linked from the hub. The markdown stays the source of truth. After editing one, rebuild the pages:
+
+```bash
+pip install markdown
+python3 scripts/build_plan_pages.py
+```
 
 ## Updating this hub
 

@@ -5,111 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unified Digital and Content Strategy 2027 | UAGC Strategic Intelligence</title>
 <meta name="description" content="Unified Digital and Content Strategy 2027: University of Arizona Global Campus strategic intelligence, as of December 8, 2026.">
-<style>
-  body { margin: 0; background: var(--white); font-size: 16px; line-height: 24px; }
-  .skip { position: absolute; left: -9999px; }
-  .skip:focus { left: 16px; top: 16px; background: var(--white); padding: 8px; z-index: 10; }
-  .doc-nav { background: var(--arizona-blue-dark); color: var(--white); padding: 12px 32px; font-size: 14px; line-height: 18px; }
-  .doc-nav a { color: var(--white); text-decoration: none; font-weight: 600; }
-  .doc-nav a:hover { color: var(--sky); text-decoration: underline; }
-  .doc-nav span { color: var(--silver); margin: 0 8px; }
-  .doc-header { background: var(--arizona-blue); color: var(--white); padding: 32px; }
-  .doc-header .eyebrow { margin: 0; font-size: 12px; line-height: 16px; letter-spacing: .5px; text-transform: uppercase; font-weight: 600; }
-  .doc-header h1 { margin: 8px 0 0; font-size: 32px; line-height: 40px; font-weight: 700; color: var(--white); }
-  .doc-header .meta { margin: 8px 0 0; color: var(--sky); }
-  .pill { display: inline-block; margin-left: 8px; padding: 0 8px; border-radius: 8px; font-size: 12px; line-height: 20px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; vertical-align: middle; }
-  .pill.current { background: var(--white); color: var(--arizona-blue); }
-  .pill.research { background: var(--blue); color: var(--white); }
-  .pill.superseded { background: var(--orange); color: var(--black); }
-  .layout { max-width: 1280px; margin: 0 auto; padding: 32px; display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 48px; }
-  .toc { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow: auto; font-size: 14px; line-height: 18px; border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; background: var(--light-gray-30); }
-  .toc h2 { font-size: 12px; line-height: 16px; text-transform: uppercase; letter-spacing: .5px; color: var(--dark-gray); margin: 0 0 8px; }
-  .toc ul { list-style: none; margin: 0; padding-left: 0; }
-  .toc ul ul { padding-left: 16px; }
-  .toc li { margin: 4px 0; }
-  aside.toc li a { color: var(--arizona-blue); text-decoration: none; }
-  aside.toc li a:hover { color: var(--arizona-red); text-decoration: underline; }
-  .toc .toc { border: 0; padding: 0; background: none; position: static; max-height: none; }
-  article { min-width: 0; color: var(--black); }
-  article h2 { color: var(--arizona-blue); font-size: 28px; line-height: 40px; font-weight: 600; margin: 48px 0 16px; padding-top: 16px; border-top: 4px solid var(--arizona-red); }
-  article h3 { color: var(--arizona-blue); font-size: 22px; line-height: 32px; font-weight: 600; margin: 32px 0 8px; }
-  article h4 { color: var(--arizona-blue); font-size: 18px; line-height: 24px; font-weight: 600; margin: 24px 0 8px; }
-  article p, article li { max-width: 80ch; }
-  article a { color: var(--arizona-red); text-decoration: underline; }
-  article a:hover, article a:active { color: var(--arizona-red-dark); }
-  article a:visited { color: var(--purple); }
-  article blockquote { margin: 16px 0; padding: 16px 24px; background: var(--light-gray-30); border-left: 4px solid var(--arizona-red); border-radius: 8px; }
-  article blockquote p { margin: 0 0 8px; }
-  article blockquote p:last-child { margin: 0; }
-  article code { font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 14px; background: var(--light-gray-30); padding: 0 4px; border-radius: 4px; }
-  article pre { background: var(--light-gray-30); border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; overflow: auto; }
-  article pre code { background: none; padding: 0; }
-  article hr { border: 0; border-top: 1px solid var(--light-gray); margin: 32px 0; }
-  .table-wrap { overflow-x: auto; margin: 16px 0 24px; border: 1px solid var(--light-gray); border-radius: 8px; }
-  article table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 20px; }
-  article th, article td { padding: 8px 12px; border: 1px solid var(--light-gray); text-align: left; vertical-align: top; }
-  article thead th { position: sticky; top: 0; }
-  article td.num, article th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
-  .doc-footer { border-top: 1px solid var(--light-gray); background: var(--light-gray-30); color: var(--dark-gray); font-size: 14px; line-height: 18px; padding: 24px 32px; }
-  .doc-footer a { color: var(--arizona-red); }
-  @media (max-width: 960px) {
-    .layout { grid-template-columns: 1fr; padding: 24px 16px; gap: 24px; }
-    .toc { position: static; max-height: none; }
-    .doc-header h1 { font-size: 24px; line-height: 32px; }
-    article h2 { font-size: 24px; line-height: 32px; }
-  }
-  @media print {
-    @page { size: letter; margin: 0.5in; }
-    .doc-nav, .toc, .skip { display: none; }
-    .layout { display: block; padding: 0; }
-    .doc-header { padding: 16px; }
-    .table-wrap { overflow: visible; }
-    article h2 { break-after: avoid; }
-    article table { break-inside: auto; }
-  }
-</style>
 <link rel="stylesheet" href="assets/uagc-brand.css">
+<link rel="stylesheet" href="assets/uagc-plan.css">
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 <a class="skip" href="#content">Skip to content</a>
-<nav class="doc-nav" aria-label="Breadcrumb"><a href="index.html">Strategic Intelligence Hub</a><span aria-hidden="true">›</span>Unified Digital and Content Strategy 2027</nav>
+<nav class="doc-nav" aria-label="Breadcrumb">
+  <span class="crumbs"><a href="index.html">Strategic Intelligence Hub</a><span class="sep" aria-hidden="true">›</span>Unified Digital and Content Strategy 2027</span>
+  <button class="nav-btn" type="button" data-print>Print or save PDF</button>
+</nav>
 <header class="doc-header">
-  <p class="eyebrow">University of Arizona Global Campus</p>
-  <h1>Unified Digital and Content Strategy 2027 <span class="pill current">Current</span></h1>
-  <p class="meta">As of December 8, 2026 · Internal working document</p>
+  <div class="doc-header-inner">
+    <p class="eyebrow">University of Arizona Global Campus</p>
+    <h1>Unified Digital and Content Strategy 2027</h1>
+    <p class="meta"><span class="pill current">Current</span><span>As of December 8, 2026</span><span>Internal working document</span></p>
+  </div>
 </header>
+<div class="kpi-strip" role="list"><div role="listitem" class="kpi kpi-default"><span class="kpi-value">57</span><span class="kpi-label">Live degree programs</span><span class="kpi-note">December 2026</span></div><div role="listitem" class="kpi kpi-down"><span class="kpi-value"><span class="kpi-arrow" aria-hidden="true">▼</span>−52%</span><span class="kpi-label">Non-brand search clicks</span><span class="kpi-note">Aug–Nov 2026 vs. 2025</span></div><div role="listitem" class="kpi kpi-default"><span class="kpi-value">0 of 36</span><span class="kpi-label">AI answers naming UAGC</span><span class="kpi-note">December 7, 2026</span></div><div role="listitem" class="kpi kpi-default"><span class="kpi-value">Q3 2027</span><span class="kpi-label">Target migration window</span><span class="kpi-note">If the decision lands in Q1</span></div></div>
 <div class="layout">
-  <aside class="toc" aria-label="Contents"><h2>Contents</h2><div class="toc">
+  <aside class="toc" aria-label="Contents"><details open><summary>Contents</summary><div class="toc">
 <ul>
 <li><a href="#1-executive-summary">1. Executive summary</a></li>
-<li><a href="#2-what-changed-since-2025">2. What changed since 2025</a><ul>
-<li><a href="#21-scorecard-2025-plan-vs-what-happened">2.1 Scorecard: 2025 plan vs. what happened</a></li>
-<li><a href="#211-search-console-baseline-pulled-december-8-2026">2.1.1 Search Console baseline (pulled December 8, 2026)</a></li>
-<li><a href="#22-what-the-2025-roadmap-turned-into-project-groundwork">2.2 What the 2025 roadmap turned into: Project Groundwork</a></li>
-<li><a href="#221-facts-to-correct-before-any-copy-ships">2.2.1 Facts to correct before any copy ships</a></li>
-<li><a href="#23-degree-portfolio-changes">2.3 Degree portfolio changes</a></li>
-<li><a href="#24-brand-and-domain-migration-uagcedu-to-the-arizona-brand">2.4 Brand and domain migration: uagc.edu to the Arizona brand</a></li>
-</ul>
-</li>
+<li><a href="#2-what-changed-since-2025">2. What changed since 2025</a></li>
 <li><a href="#3-strategic-pillars">3. Strategic pillars</a></li>
-<li><a href="#4-content-portfolio-and-status">4. Content portfolio and status</a><ul>
-<li><a href="#41-2026-pdf-programs-status">4.1 2026 PDF programs: status</a></li>
-<li><a href="#42-degree-program-content-plan">4.2 Degree program content plan</a></li>
-</ul>
-</li>
+<li><a href="#4-content-portfolio-and-status">4. Content portfolio and status</a></li>
 <li><a href="#5-2027-roadmap">5. 2027 roadmap</a></li>
-<li><a href="#6-measurement">6. Measurement</a><ul>
-<li><a href="#61-targets">6.1 Targets</a></li>
-<li><a href="#62-tooling-seo-intelligence-platform-and-its-brand-system">6.2 Tooling: SEO Intelligence Platform and its brand system</a></li>
-</ul>
-</li>
+<li><a href="#6-measurement">6. Measurement</a></li>
 <li><a href="#7-operating-model">7. Operating model</a></li>
 <li><a href="#8-open-questions">8. Open questions</a></li>
 </ul>
 </div>
-</aside>
+</details></aside>
   <article id="content">
-<blockquote>
+<section class="takeaways" aria-label="At a glance"><h2 class="takeaways-title">At a glance</h2><ul><li>Brand search is steady; non-brand discovery fell by about half in a year.</li><li>Program pages held up best, but they earn only about 300 non-brand clicks a month.</li><li>AI answers name competitors in 22–61% of buyer questions and UAGC in none.</li><li>The move to the Arizona brand sets the shape of 2027: fix in Q1, build in Q2, migrate in Q3, and recover in Q4.</li></ul></section><blockquote>
 <p><strong>Status:</strong> Current (December 8, 2026). Consolidates and replaces three earlier documents:
 <a href="Strategic-Content-Roadmap-2025.html">Strategic-Content-Roadmap-2025.md</a>,
 <a href="UAGC-Content-Strategy-Priority-List.html">UAGC-Content-Strategy-Priority-List.md</a>, and
@@ -117,18 +46,20 @@
 2027 targets are set in 6.1 from a Search Console baseline pulled December 8, 2026 (see 2.1.1).</p>
 </blockquote>
 <hr />
-<h2 id="1-executive-summary">1. Executive summary</h2>
+<h2 id="1-executive-summary"><span class="sec-num" aria-hidden="true">1</span><span>Executive summary</span><a class="anchor" href="#1-executive-summary" aria-label="Link to this section">#</a></h2>
 <p>The 2025 plan aimed to turn huge search visibility into clicks with about 23 new SEO content pieces. That plan largely became <strong>Project Groundwork</strong>, a conversion redesign (7 templates, 49 modules, A/B test live since Dec 1, 2026) that turned many planned articles into page modules. On-site conversion improved, but <strong>organic search shrank</strong>: estimated traffic is down 54% and ranking keywords down 72% since July 2025, and undergrad leads fell 45%. The degree catalog changed substantially (57 programs, several renames and removals), and <strong>uagc.edu is moving to the University of Arizona brand</strong>. The 2027 strategy is therefore about protecting and rebuilding search visibility through the migration, filling the editorial gaps Groundwork left (expert content, content hub, research), and setting honest, measurable baselines.</p>
 <p><strong>2025 baseline (SEO/CRO audit, July 2025):</strong> 45.7M impressions, 25.8K clicks, 0.056% CTR; goal +15–25K clicks/mo and 1.5–2% CTR. This baseline doesn't match its own GSC export (28.3M impressions, 56.2K clicks, 0.20% CTR), so it is retired. See 2.1.1.</p>
 <p><strong>Current state (Dec 2026):</strong> ~156K organic visits/mo (Semrush est.), 40K ranking keywords, 93% of them showing an AI Overview; program pages holding at ~6.9K visits/mo; 7.2% of visits reach the RFI thank-you page.</p>
-<p><strong>2027 goals:</strong>
-1. <strong>Migrate without losing the business:</strong> move uagc.edu to the Arizona brand with clean redirects and recover non-brand organic traffic to the pre-migration level by month 6 after cutover.
-2. <strong>Stop the organic decline:</strong> get the program pages and new degrees ranking, starting with the P1 and P2 programs in 4.2.
-3. <strong>Fill the editorial gap:</strong> stand up the content hub, SME bylines and AI-answer visibility work that Groundwork did not cover.
-4. <strong>Measure honestly:</strong> score everything against the December 2026 Search Console baseline (2.1.1). Headline targets (6.1): stop the non-brand decline at 85–90K www clicks for the year, grow non-brand program-page clicks 30%, hold brand clicks through the migration, and get UAGC into at least 4 of 36 AI answers.</p>
+<p><strong>2027 goals:</strong></p>
+<ol>
+<li><strong>Migrate without losing the business:</strong> move uagc.edu to the Arizona brand with clean redirects and recover non-brand organic traffic to the pre-migration level by month 6 after cutover.</li>
+<li><strong>Stop the organic decline:</strong> get the program pages and new degrees ranking, starting with the P1 and P2 programs in 4.2.</li>
+<li><strong>Fill the editorial gap:</strong> stand up the content hub, SME bylines and AI-answer visibility work that Groundwork did not cover.</li>
+<li><strong>Measure honestly:</strong> score everything against the December 2026 Search Console baseline (2.1.1). Headline targets (6.1): stop the non-brand decline at 85–90K www clicks for the year, grow non-brand program-page clicks 30%, hold brand clicks through the migration, and get UAGC into at least 4 of 36 AI answers.</li>
+</ol>
 <hr />
-<h2 id="2-what-changed-since-2025">2. What changed since 2025</h2>
-<h3 id="21-scorecard-2025-plan-vs-what-happened">2.1 Scorecard: 2025 plan vs. what happened</h3>
+<h2 id="2-what-changed-since-2025"><span class="sec-num" aria-hidden="true">2</span><span>What changed since 2025</span><a class="anchor" href="#2-what-changed-since-2025" aria-label="Link to this section">#</a></h2>
+<h3 id="21-scorecard-2025-plan-vs-what-happened">2.1 Scorecard: 2025 plan vs. what happened<a class="anchor" href="#21-scorecard-2025-plan-vs-what-happened" aria-label="Link to this section">#</a></h3>
 <p>Source: growth check, Dec 8, 2026 (<a href="research/2026-12/growth-check-2025-vs-2026.html">research/2026-12/growth-check-2025-vs-2026.md</a>): Semrush US monthly, Contentsquare Sep 7–Dec 7 2026, and GSC/lead data from Groundwork (through Apr 2026).</p>
 <p><strong>Headline: organic search shrank, it didn't grow.</strong></p>
 <div class="table-wrap"><table>
@@ -145,25 +76,25 @@
 <td>Organic traffic (est./mo)</td>
 <td class="num">335K</td>
 <td class="num">156K</td>
-<td class="num">−54%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−54%</span></td>
 </tr>
 <tr>
 <td>Ranking keywords</td>
 <td class="num">140K</td>
 <td class="num">40K</td>
-<td class="num">−72%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−72%</span></td>
 </tr>
 <tr>
 <td>Keywords in positions 1–3</td>
 <td class="num">4,968</td>
 <td class="num">2,314</td>
-<td class="num">−53%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−53%</span></td>
 </tr>
 <tr>
 <td>Keywords in positions 4–10</td>
 <td class="num">10,395</td>
 <td class="num">4,256</td>
-<td class="num">−59%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−59%</span></td>
 </tr>
 <tr>
 <td>Share of keywords with an AI Overview</td>
@@ -242,8 +173,10 @@
 </table></div>
 <p><strong>The 2025 baseline was wrong.</strong> The report's 45.7M impressions / 25.8K clicks / 0.056% CTR doesn't match its own GSC export (Dates.csv, /online-degrees/, Jul 2024–Jul 2025: <strong>28.3M impressions, 56.2K clicks, 0.20% CTR</strong>). The goal didn't add up either: 1.5–2% CTR on 3.8M impressions/mo would be 57–76K clicks, not 15–25K. The whole-site GSC figure (1.04% CTR, Apr 2025–Apr 2026) includes the portal and is not comparable. <strong>Do not present 0.056% → 1.04% as growth.</strong></p>
 <p><strong>Gap closed (December 8, 2026):</strong> see 2.1.1 for the new Search Console baseline.</p>
-<h3 id="211-search-console-baseline-pulled-december-8-2026">2.1.1 Search Console baseline (pulled December 8, 2026)</h3>
+<h3 id="211-search-console-baseline-pulled-december-8-2026">2.1.1 Search Console baseline (pulled December 8, 2026)<a class="anchor" href="#211-search-console-baseline-pulled-december-8-2026" aria-label="Link to this section">#</a></h3>
 <p>Source: Google Search Console, <code>sc-domain:uagc.edu</code> (all subdomains), via the SEO Intelligence Platform. Search Console keeps 16 months, so data starts August 1, 2025 and calendar 2025 can't be rebuilt. "Brand" = queries matching uagc, ashford, global campus, arizona global, u of a global, ua global, or myuagc. Brand and non-brand add up to less than "All" because Google hides rare queries.</p>
+<figure class="figure chart"><p class="figure-title">Brand clicks hold; non-brand clicks fall by about half</p><p class="figure-sub">Monthly Search Console clicks, whole domain, August 2025 to November 2026</p><p class="legend"><span class="legend-item"><span class="swatch" style="background:#AB0520"></span>Brand</span><span class="legend-item"><span class="swatch" style="background:#0076A8"></span>Non-brand</span></p><div class="chart-scroll"><svg class="chart-svg" viewBox="0 0 720 300" role="img" aria-label="Brand clicks hold; non-brand clicks fall by about half"><line x1="56" x2="630" y1="264.0" y2="264.0" stroke="#D0D0CE" stroke-width="1"/><text x="48" y="268.0" text-anchor="end" class="ax">0</text><line x1="56" x2="630" y1="202.0" y2="202.0" stroke="#D0D0CE" stroke-width="1"/><text x="48" y="206.0" text-anchor="end" class="ax">20K</text><line x1="56" x2="630" y1="140.0" y2="140.0" stroke="#D0D0CE" stroke-width="1"/><text x="48" y="144.0" text-anchor="end" class="ax">40K</text><line x1="56" x2="630" y1="78.0" y2="78.0" stroke="#D0D0CE" stroke-width="1"/><text x="48" y="82.0" text-anchor="end" class="ax">60K</text><line x1="56" x2="630" y1="16.0" y2="16.0" stroke="#D0D0CE" stroke-width="1"/><text x="48" y="20.0" text-anchor="end" class="ax">80K</text><text x="56.0" y="288" text-anchor="middle" class="ax">Aug 2025</text><text x="170.8" y="288" text-anchor="middle" class="ax">Nov 2025</text><text x="285.6" y="288" text-anchor="middle" class="ax">Feb 2026</text><text x="400.4" y="288" text-anchor="middle" class="ax">May 2026</text><text x="515.2" y="288" text-anchor="middle" class="ax">Aug 2026</text><text x="630.0" y="288" text-anchor="middle" class="ax">Nov 2026</text><polyline points="56.0,49.4 94.3,55.3 132.5,60.1 170.8,94.9 209.1,97.0 247.3,60.3 285.6,83.6 323.9,71.0 362.1,83.6 400.4,64.8 438.7,89.1 476.9,78.1 515.2,74.3 553.5,85.6 591.7,88.3 630.0,97.7" fill="none" stroke="#AB0520" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><g class="mark"><title>Brand, Aug 2025: 69,224</title><circle cx="56.0" cy="49.4" r="10" fill="transparent"/><circle cx="56.0" cy="49.4" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Brand, Sep 2025: 67,331</title><circle cx="94.3" cy="55.3" r="10" fill="transparent"/><circle cx="94.3" cy="55.3" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Brand, Oct 2025: 65,762</title><circle cx="132.5" cy="60.1" r="10" fill="transparent"/><circle cx="132.5" cy="60.1" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Brand, Nov 2025: 54,543</title><circle cx="170.8" cy="94.9" r="10" fill="transparent"/><circle cx="170.8" cy="94.9" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Brand, Dec 2025: 53,857</title><circle cx="209.1" cy="97.0" r="10" fill="transparent"/><circle cx="209.1" cy="97.0" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Brand, Jan 2026: 65,698</title><circle cx="247.3" cy="60.3" r="10" fill="transparent"/><circle cx="247.3" cy="60.3" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Brand, Feb 2026: 58,208</title><circle cx="285.6" cy="83.6" r="10" fill="transparent"/><circle cx="285.6" cy="83.6" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Brand, Mar 2026: 62,265</title><circle cx="323.9" cy="71.0" r="10" fill="transparent"/><circle cx="323.9" cy="71.0" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Brand, Apr 2026: 58,192</title><circle cx="362.1" cy="83.6" r="10" fill="transparent"/><circle cx="362.1" cy="83.6" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Brand, May 2026: 64,253</title><circle cx="400.4" cy="64.8" r="10" fill="transparent"/><circle cx="400.4" cy="64.8" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Brand, Jun 2026: 56,407</title><circle cx="438.7" cy="89.1" r="10" fill="transparent"/><circle cx="438.7" cy="89.1" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Brand, Jul 2026: 59,959</title><circle cx="476.9" cy="78.1" r="10" fill="transparent"/><circle cx="476.9" cy="78.1" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Brand, Aug 2026: 61,184</title><circle cx="515.2" cy="74.3" r="10" fill="transparent"/><circle cx="515.2" cy="74.3" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Brand, Sep 2026: 57,545</title><circle cx="553.5" cy="85.6" r="10" fill="transparent"/><circle cx="553.5" cy="85.6" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Brand, Oct 2026: 56,683</title><circle cx="591.7" cy="88.3" r="10" fill="transparent"/><circle cx="591.7" cy="88.3" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Brand, Nov 2026: 53,659</title><circle cx="630.0" cy="97.7" r="10" fill="transparent"/><circle cx="630.0" cy="97.7" r="4" fill="#AB0520" stroke="#fff" stroke-width="2" class="dot"/></g><text x="640.0" y="101.7" class="val">Brand 54K</text><polyline points="56.0,169.1 94.3,106.5 132.5,167.9 170.8,156.5 209.1,177.2 247.3,186.5 285.6,183.8 323.9,166.5 362.1,159.4 400.4,187.2 438.7,211.3 476.9,214.4 515.2,225.6 553.5,200.9 591.7,203.8 630.0,206.1" fill="none" stroke="#0076A8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><g class="mark"><title>Non-brand, Aug 2025: 30,611</title><circle cx="56.0" cy="169.1" r="10" fill="transparent"/><circle cx="56.0" cy="169.1" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Non-brand, Sep 2025: 50,805</title><circle cx="94.3" cy="106.5" r="10" fill="transparent"/><circle cx="94.3" cy="106.5" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Non-brand, Oct 2025: 31,013</title><circle cx="132.5" cy="167.9" r="10" fill="transparent"/><circle cx="132.5" cy="167.9" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Non-brand, Nov 2025: 34,665</title><circle cx="170.8" cy="156.5" r="10" fill="transparent"/><circle cx="170.8" cy="156.5" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Non-brand, Dec 2025: 27,998</title><circle cx="209.1" cy="177.2" r="10" fill="transparent"/><circle cx="209.1" cy="177.2" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Non-brand, Jan 2026: 24,999</title><circle cx="247.3" cy="186.5" r="10" fill="transparent"/><circle cx="247.3" cy="186.5" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Non-brand, Feb 2026: 25,860</title><circle cx="285.6" cy="183.8" r="10" fill="transparent"/><circle cx="285.6" cy="183.8" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Non-brand, Mar 2026: 31,464</title><circle cx="323.9" cy="166.5" r="10" fill="transparent"/><circle cx="323.9" cy="166.5" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Non-brand, Apr 2026: 33,746</title><circle cx="362.1" cy="159.4" r="10" fill="transparent"/><circle cx="362.1" cy="159.4" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Non-brand, May 2026: 24,761</title><circle cx="400.4" cy="187.2" r="10" fill="transparent"/><circle cx="400.4" cy="187.2" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Non-brand, Jun 2026: 16,989</title><circle cx="438.7" cy="211.3" r="10" fill="transparent"/><circle cx="438.7" cy="211.3" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Non-brand, Jul 2026: 15,984</title><circle cx="476.9" cy="214.4" r="10" fill="transparent"/><circle cx="476.9" cy="214.4" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Non-brand, Aug 2026: 12,387</title><circle cx="515.2" cy="225.6" r="10" fill="transparent"/><circle cx="515.2" cy="225.6" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Non-brand, Sep 2026: 20,358</title><circle cx="553.5" cy="200.9" r="10" fill="transparent"/><circle cx="553.5" cy="200.9" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Non-brand, Oct 2026: 19,415</title><circle cx="591.7" cy="203.8" r="10" fill="transparent"/><circle cx="591.7" cy="203.8" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><g class="mark"><title>Non-brand, Nov 2026: 18,673</title><circle cx="630.0" cy="206.1" r="10" fill="transparent"/><circle cx="630.0" cy="206.1" r="4" fill="#0076A8" stroke="#fff" stroke-width="2" class="dot"/></g><text x="640.0" y="210.1" class="val">Non-brand 19K</text></svg></div><figcaption class="figure-source">Source: Google Search Console (sc-domain:uagc.edu) · As of December 8, 2026 · Grain: monthly</figcaption><details class="data-view"><summary>Show data</summary><div class="table-wrap"><table><caption>Brand clicks hold; non-brand clicks fall by about half</caption><thead><tr><th>Month</th><th>Brand</th><th>Non-brand</th></tr></thead><tbody><tr><td>Aug 2025</td><td class="num">69,224</td><td class="num">30,611</td></tr><tr><td>Sep 2025</td><td class="num">67,331</td><td class="num">50,805</td></tr><tr><td>Oct 2025</td><td class="num">65,762</td><td class="num">31,013</td></tr><tr><td>Nov 2025</td><td class="num">54,543</td><td class="num">34,665</td></tr><tr><td>Dec 2025</td><td class="num">53,857</td><td class="num">27,998</td></tr><tr><td>Jan 2026</td><td class="num">65,698</td><td class="num">24,999</td></tr><tr><td>Feb 2026</td><td class="num">58,208</td><td class="num">25,860</td></tr><tr><td>Mar 2026</td><td class="num">62,265</td><td class="num">31,464</td></tr><tr><td>Apr 2026</td><td class="num">58,192</td><td class="num">33,746</td></tr><tr><td>May 2026</td><td class="num">64,253</td><td class="num">24,761</td></tr><tr><td>Jun 2026</td><td class="num">56,407</td><td class="num">16,989</td></tr><tr><td>Jul 2026</td><td class="num">59,959</td><td class="num">15,984</td></tr><tr><td>Aug 2026</td><td class="num">61,184</td><td class="num">12,387</td></tr><tr><td>Sep 2026</td><td class="num">57,545</td><td class="num">20,358</td></tr><tr><td>Oct 2026</td><td class="num">56,683</td><td class="num">19,415</td></tr><tr><td>Nov 2026</td><td class="num">53,659</td><td class="num">18,673</td></tr></tbody></table></div></details></figure><figure class="figure chart"><p class="figure-title">Every click measure fell; program pages fell least</p><p class="figure-sub">Change in Search Console clicks, Aug–Nov 2026 vs. Aug–Nov 2025 (impressions are not comparable)</p><div class="chart-scroll"><svg class="chart-svg" viewBox="0 0 720 224" role="img" aria-label="Every click measure fell; program pages fell least"><line x1="650.0" y1="0" x2="650.0" y2="220" stroke="#D0D0CE" stroke-width="1"/><g class="mark"><title>/online-degrees/ clicks: ▼ −17.2%</title><rect x="0" y="0" width="720" height="36" fill="transparent"/><text x="198" y="23.0" text-anchor="end" class="ax">/online-degrees/ clicks</text><path d="M650.0,8.0 h-142.1 q-4,0 -4,4 v12 q0,4 4,4 h142.1 z" fill="#AB0520"/><text x="658.0" y="23.0" text-anchor="start" class="val">▼ −17.2%</text></g><g class="mark"><title>All clicks: ▼ −28.6%</title><rect x="0" y="36" width="720" height="36" fill="transparent"/><text x="198" y="59.0" text-anchor="end" class="ax">All clicks</text><path d="M650.0,44.0 h-238.9 q-4,0 -4,4 v12 q0,4 4,4 h238.9 z" fill="#AB0520"/><text x="658.0" y="59.0" text-anchor="start" class="val">▼ −28.6%</text></g><g class="mark"><title>/online-degrees/ non-brand: ▼ −31.0%</title><rect x="0" y="72" width="720" height="36" fill="transparent"/><text x="198" y="95.0" text-anchor="end" class="ax">/online-degrees/ non-brand</text><path d="M650.0,80.0 h-259.3 q-4,0 -4,4 v12 q0,4 4,4 h259.3 z" fill="#AB0520"/><text x="658.0" y="95.0" text-anchor="start" class="val">▼ −31.0%</text></g><g class="mark"><title>/blog/ clicks: ▼ −38.1%</title><rect x="0" y="108" width="720" height="36" fill="transparent"/><text x="198" y="131.0" text-anchor="end" class="ax">/blog/ clicks</text><path d="M650.0,116.0 h-319.6 q-4,0 -4,4 v12 q0,4 4,4 h319.6 z" fill="#AB0520"/><text x="658.0" y="131.0" text-anchor="start" class="val">▼ −38.1%</text></g><g class="mark"><title>www non-brand clicks: ▼ −40.5%</title><rect x="0" y="144" width="720" height="36" fill="transparent"/><text x="198" y="167.0" text-anchor="end" class="ax">www non-brand clicks</text><path d="M650.0,152.0 h-340.0 q-4,0 -4,4 v12 q0,4 4,4 h340.0 z" fill="#AB0520"/><text x="658.0" y="167.0" text-anchor="start" class="val">▼ −40.5%</text></g><g class="mark"><title>Non-brand clicks: ▼ −51.8%</title><rect x="0" y="180" width="720" height="36" fill="transparent"/><text x="198" y="203.0" text-anchor="end" class="ax">Non-brand clicks</text><path d="M650.0,188.0 h-436.0 q-4,0 -4,4 v12 q0,4 4,4 h436.0 z" fill="#AB0520"/><text x="658.0" y="203.0" text-anchor="start" class="val">▼ −51.8%</text></g></svg></div><figcaption class="figure-source">Source: Google Search Console (sc-domain:uagc.edu) · As of December 8, 2026 · Grain: four-month totals</figcaption><details class="data-view"><summary>Show data</summary><div class="table-wrap"><table><caption>Every click measure fell; program pages fell least</caption><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>/online-degrees/ clicks</td><td class="num">−17.2%</td></tr><tr><td>All clicks</td><td class="num">−28.6%</td></tr><tr><td>/online-degrees/ non-brand</td><td class="num">−31.0%</td></tr><tr><td>/blog/ clicks</td><td class="num">−38.1%</td></tr><tr><td>www non-brand clicks</td><td class="num">−40.5%</td></tr><tr><td>Non-brand clicks</td><td class="num">−51.8%</td></tr></tbody></table></div></details></figure><figure class="figure chart"><p class="figure-title">AI answers name six competitors, never UAGC</p><p class="figure-sub">Share of 36 AI answers (12 unbranded buyer questions, three models) that name each school</p><div class="chart-scroll"><svg class="chart-svg" viewBox="0 0 720 260" role="img" aria-label="AI answers name six competitors, never UAGC"><line x1="210.0" y1="0" x2="210.0" y2="256" stroke="#D0D0CE" stroke-width="1"/><g class="mark"><title>WGU: 61%</title><rect x="0" y="0" width="720" height="36" fill="transparent"/><text x="198" y="23.0" text-anchor="end" class="ax">WGU</text><path d="M210.0,8.0 h436.0 q4,0 4,4 v12 q0,4 -4,4 h-436.0 z" fill="#0076A8"/><text x="658.0" y="23.0" text-anchor="start" class="val">61%</text></g><g class="mark"><title>ASU: 58%</title><rect x="0" y="36" width="720" height="36" fill="transparent"/><text x="198" y="59.0" text-anchor="end" class="ax">ASU</text><path d="M210.0,44.0 h414.4 q4,0 4,4 v12 q0,4 -4,4 h-414.4 z" fill="#0076A8"/><text x="636.4" y="59.0" text-anchor="start" class="val">58%</text></g><g class="mark"><title>SNHU: 44%</title><rect x="0" y="72" width="720" height="36" fill="transparent"/><text x="198" y="95.0" text-anchor="end" class="ax">SNHU</text><path d="M210.0,80.0 h313.4 q4,0 4,4 v12 q0,4 -4,4 h-313.4 z" fill="#0076A8"/><text x="535.4" y="95.0" text-anchor="start" class="val">44%</text></g><g class="mark"><title>Penn State World Campus: 42%</title><rect x="0" y="108" width="720" height="36" fill="transparent"/><text x="198" y="131.0" text-anchor="end" class="ax">Penn State World Campus</text><path d="M210.0,116.0 h299.0 q4,0 4,4 v12 q0,4 -4,4 h-299.0 z" fill="#0076A8"/><text x="521.0" y="131.0" text-anchor="start" class="val">42%</text></g><g class="mark"><title>UMGC: 33%</title><rect x="0" y="144" width="720" height="36" fill="transparent"/><text x="198" y="167.0" text-anchor="end" class="ax">UMGC</text><path d="M210.0,152.0 h234.0 q4,0 4,4 v12 q0,4 -4,4 h-234.0 z" fill="#0076A8"/><text x="456.0" y="167.0" text-anchor="start" class="val">33%</text></g><g class="mark"><title>Purdue Global: 22%</title><rect x="0" y="180" width="720" height="36" fill="transparent"/><text x="198" y="203.0" text-anchor="end" class="ax">Purdue Global</text><path d="M210.0,188.0 h154.7 q4,0 4,4 v12 q0,4 -4,4 h-154.7 z" fill="#0076A8"/><text x="376.7" y="203.0" text-anchor="start" class="val">22%</text></g><g class="mark"><title>UAGC: 0%</title><rect x="0" y="216" width="720" height="36" fill="transparent"/><text x="198" y="239.0" text-anchor="end" class="ax">UAGC</text><text x="220.0" y="239.0" text-anchor="start" class="val">0%</text></g></svg></div><figcaption class="figure-source">Source: SEO Intelligence Platform · As of December 7, 2026 · Grain: weekly 36-answer set</figcaption><details class="data-view"><summary>Show data</summary><div class="table-wrap"><table><caption>AI answers name six competitors, never UAGC</caption><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>WGU</td><td class="num">61%</td></tr><tr><td>ASU</td><td class="num">58%</td></tr><tr><td>SNHU</td><td class="num">44%</td></tr><tr><td>Penn State World Campus</td><td class="num">42%</td></tr><tr><td>UMGC</td><td class="num">33%</td></tr><tr><td>Purdue Global</td><td class="num">22%</td></tr><tr><td>UAGC</td><td class="num">0%</td></tr></tbody></table></div></details></figure>
+
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -258,66 +191,70 @@
 <td>All clicks (whole domain)</td>
 <td class="num">595,815</td>
 <td class="num">425,460</td>
-<td class="num">−28.6%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−28.6%</span></td>
 </tr>
 <tr>
 <td>All impressions</td>
 <td class="num">53.4M</td>
 <td class="num">21.7M</td>
-<td class="num">−59.4%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−59.4%</span></td>
 </tr>
 <tr>
 <td>Brand clicks</td>
 <td class="num">256,860</td>
 <td class="num">229,071</td>
-<td class="num">−10.8%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−10.8%</span></td>
 </tr>
 <tr>
 <td>Non-brand clicks (whole domain)</td>
 <td class="num">147,094</td>
 <td class="num">70,833</td>
-<td class="num">−51.8%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−51.8%</span></td>
 </tr>
 <tr>
 <td>www.uagc.edu non-brand clicks</td>
 <td class="num">47,811</td>
 <td class="num">28,438</td>
-<td class="num">−40.5%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−40.5%</span></td>
 </tr>
 <tr>
 <td>/blog/ clicks</td>
 <td class="num">89,352</td>
 <td class="num">55,284</td>
-<td class="num">−38.1%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−38.1%</span></td>
 </tr>
 <tr>
 <td>/online-degrees/ clicks</td>
 <td class="num">15,921</td>
 <td class="num">13,186</td>
-<td class="num">−17.2%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−17.2%</span></td>
 </tr>
 <tr>
 <td>/online-degrees/ non-brand clicks</td>
 <td class="num">1,631</td>
 <td class="num">1,125</td>
-<td class="num">−31.0%</td>
+<td class="num"><span class="delta delta-down"><span aria-hidden="true">▼ </span>−31.0%</span></td>
 </tr>
 </tbody>
 </table></div>
 <p>Source: Google Search Console · As of December 8, 2026 · Grain: four-month totals</p>
 <p><strong>Trailing 12 months (Dec 2025–Nov 2026):</strong> whole domain 1.41M clicks, 113.2M impressions, 1.25% CTR. www.uagc.edu non-brand: 108K clicks, 50.5M impressions, 0.21% CTR. /online-degrees/: 45.3K clicks, 6.30M impressions, 0.72% CTR (non-brand about 3.8K clicks).</p>
-<p>What it means:
-- <strong>Brand demand is steady</strong> (about 48–52% CTR at position ~2). <strong>Non-brand discovery is what is shrinking</strong>, mostly writing-center and blog "how to" pages, not program pages.
-- <strong>Program pages held up best.</strong> /online-degrees/ CTR rose from 0.33% to 0.95% as low-quality, deep-position impressions fell away, but non-brand program clicks are only about 300 a month.
-- <strong>Why the 2025 numbers can't be reproduced:</strong> no uagc.edu scope matches 45.7M / 25.8K / 0.056%. The repo's export (0.20% CTR) matches the shape of www.uagc.edu non-brand traffic (0.19–0.21% CTR), so that is the 2027 baseline scope.
-- <strong>Impressions before mid-September 2025 aren't comparable</strong> (Google removed the 100-results-per-page option, which cut counted impressions for everyone). Compare clicks.</p>
-<p><strong>What explains the two drops:</strong>
-- <strong>December 2025:</strong> mostly not a ranking loss. Holiday seasonality plus the student login moving from login.uagc.edu to myuagc.uagc.edu (branded traffic shifted, it didn't disappear).
-- <strong>April 20, 2026 onward (the "May" drop):</strong> impressions halved in a week, almost all on writingcenter.uagc.edu (the thesis generator alone lost 2.0M impressions). Likely a Google core update; third-party trackers report updates in March and May 2026, not confirmed officially. A second step on July 15, 2026 hit the business-plan blog post and more writing-center pages.</p>
+<p>What it means:</p>
+<ul>
+<li><strong>Brand demand is steady</strong> (about 48–52% CTR at position ~2). <strong>Non-brand discovery is what is shrinking</strong>, mostly writing-center and blog "how to" pages, not program pages.</li>
+<li><strong>Program pages held up best.</strong> /online-degrees/ CTR rose from 0.33% to 0.95% as low-quality, deep-position impressions fell away, but non-brand program clicks are only about 300 a month.</li>
+<li><strong>Why the 2025 numbers can't be reproduced:</strong> no uagc.edu scope matches 45.7M / 25.8K / 0.056%. The repo's export (0.20% CTR) matches the shape of www.uagc.edu non-brand traffic (0.19–0.21% CTR), so that is the 2027 baseline scope.</li>
+<li><strong>Impressions before mid-September 2025 aren't comparable</strong> (Google removed the 100-results-per-page option, which cut counted impressions for everyone). Compare clicks.</li>
+</ul>
+<p><strong>What explains the two drops:</strong></p>
+<ul>
+<li><strong>December 2025:</strong> mostly not a ranking loss. Holiday seasonality plus the student login moving from login.uagc.edu to myuagc.uagc.edu (branded traffic shifted, it didn't disappear).</li>
+<li><strong>April 20, 2026 onward (the "May" drop):</strong> impressions halved in a week, almost all on writingcenter.uagc.edu (the thesis generator alone lost 2.0M impressions). Likely a Google core update; third-party trackers report updates in March and May 2026, not confirmed officially. A second step on July 15, 2026 hit the business-plan blog post and more writing-center pages.</li>
+</ul>
 <p><strong>GA4 caveat:</strong> GA4 organic sessions on www.uagc.edu halved overnight on June 25, 2026 while Search Console clicks didn't move. That is a tracking change (tag, consent, or attribution), not lost traffic. RFI event naming also changed in April–September 2026 (double counting). Use Search Console for traffic goals, and use GA4 RFI trends only as indexed ratios until the June 2026 change is explained.</p>
 <p><strong>AI visibility (SEO Intelligence Platform, December 7, 2026):</strong> UAGC appeared in 0 of 36 answers (12 unbranded buyer questions across three AI models) and 0 of 557 citations. Best result so far: 4.3% (October 2, 2026). WGU appears in 61% of answers, ASU 58%, SNHU 44%, Penn State World Campus 42%, UMGC 33%, and Purdue Global 22%. Most-cited sites: wgu.edu, usnews.com, research.com, Wikipedia, poetsandquants.com, and learn.org.</p>
 <p><strong>Crawl (December 7, 2026, 2,246 URLs):</strong> 13 return 403 and one returns 404. /masters/public-health returns 403, still has seven internal links, and has 0 impressions in December so far (it is dropping out of Google). /bachelors/sociology 301s to a 403 page and has eight internal links. Also open: 44 pages with a noindex directive, 39 program pages missing Course structured data, 63 pages missing an H1, and 59 missing meta descriptions.</p>
-<h3 id="22-what-the-2025-roadmap-turned-into-project-groundwork">2.2 What the 2025 roadmap turned into: Project Groundwork</h3>
+<h3 id="22-what-the-2025-roadmap-turned-into-project-groundwork">2.2 What the 2025 roadmap turned into: Project Groundwork<a class="anchor" href="#22-what-the-2025-roadmap-turned-into-project-groundwork" aria-label="Link to this section">#</a></h3>
 <p>Source: <a href="https://github.com/omac049/brainstorming-weblayout">brainstorming-weblayout</a> ("Project Groundwork"), commit bb6fb64, Dec 8, 2026. Full map: <a href="research/2026-12/weblayout-project-map.html">research/2026-12/weblayout-project-map.md</a>.</p>
 <p>The 2025 plan was an SEO content machine (about 23 standalone articles, studies and tools). The 2026 PDF was a set of editorial programs. Groundwork went a third way: a <strong>conversion and landing-page redesign</strong> built on analytics.</p>
 <ul>
@@ -327,7 +264,7 @@
 <li><strong>Live A/B test</strong> (Optimizely 50/50, started Dec 1, 2026, about 28 days): content-rich "optimized" pages vs. current pages. KPI: inquiry to app start and 14-day decision rate. Scorecard due early Jan 2027.</li>
 </ul>
 <p><strong>What this means for the strategy:</strong> many old roadmap items now exist as <strong>page modules</strong> rather than articles (see section 4). The editorial work the 2026 PDF planned (SME articles, research, webinars, alumni stories, content hub, partnerships) has not started, and it is now the main content gap.</p>
-<h3 id="221-facts-to-correct-before-any-copy-ships">2.2.1 Facts to correct before any copy ships</h3>
+<h3 id="221-facts-to-correct-before-any-copy-ships">2.2.1 Facts to correct before any copy ships<a class="anchor" href="#221-facts-to-correct-before-any-copy-ships" aria-label="Link to this section">#</a></h3>
 <ul>
 <li><strong>Tuition:</strong> copy docs (verified Jul 2026) say $460 per undergrad credit and grad "from $600". Back-end spec says $485 / $625, and the cost estimator hard-codes $295 / $485. Pick one canonical source.</li>
 <li><strong>Aid:</strong> "86% receive financial aid" should be "94% receive grant/scholarship aid" (2023–24 IPEDS).</li>
@@ -336,7 +273,7 @@
 <li><strong>"95,000+ alumni"</strong> needs a source. <strong>"Around the clock" support</strong> conflicts with listed hours.</li>
 <li><strong>"50+ programs"</strong>: catalog now has 57.</li>
 </ul>
-<h3 id="23-degree-portfolio-changes">2.3 Degree portfolio changes</h3>
+<h3 id="23-degree-portfolio-changes">2.3 Degree portfolio changes<a class="anchor" href="#23-degree-portfolio-changes" aria-label="Link to this section">#</a></h3>
 <p>Catalog synced Nov 25, 2026 (<code>prototypes/src/lib/program-data.ts</code> in Groundwork): <strong>57 programs</strong> (4 associate, 33 bachelor's, 19 master's, 1 doctoral). By area: Business 21, Education 12, Health Care 8, Social &amp; Behavioral Science 5, Criminal Justice 4, IT 4, Liberal Arts 3.</p>
 <p><strong>Approved changes (Nov 24, 2026):</strong></p>
 <div class="table-wrap"><table>
@@ -378,36 +315,44 @@
 </tbody>
 </table></div>
 <p>The sync also shows about 24 programs added and 21 dropped versus the earlier prototype catalog (for example: added MS Finance, MS Health Informatics and Analytics, BS Cyber &amp; Data Security Technology, DPS Organizational Leadership; dropped BS Cybersecurity, MS Accounting, MBA Healthcare Management, PhD Organizational Leadership). <strong>Confirm against the live catalog</strong> before treating these as real launches and retirements.</p>
-<p><strong>Known content gaps from the degree changes:</strong>
-- Renamed programs still link to old URLs (for example BA Leadership → /bachelors/business-leadership). Needs a redirect map (ties into section 2.4).
-- AA Military Studies, AA Organizational Management and BA Applied Psychology have no career or salary data.
-- Lightcast data and the hub's integrative-learning list use retired names; no Lightcast embeds for new names.
-- The blog's doctoral list still shows EdD and PhD; only the DPS exists.
-- Content-hub posts ("What can I do with an X degree", "X vs Y") for retired or renamed degrees need redirects or rewrites, and new programs need new hub posts. Blog URL inventory still to do.</p>
-<p><strong>Confirmed against live uagc.edu (Dec 8, 2026):</strong> the live catalog matches these 57 programs, plus the Post-Bacc Teaching Certificate. Full list: <a href="research/2026-12/degree-gap-list.html">research/2026-12/degree-gap-list.md</a>.
-- <strong>None of the 57 programs has a content plan</strong> in the old strategy docs, including the 10 launched or renamed since summer 2025.
-- <strong>Doctoral is now DPS only</strong> (four specializations, next start Jan 12, 2027). Every PhD and the PsyD is gone, but the top blog page ("PhD vs doctorate", 5K clicks, 714K impressions) still points to PhD programs.
-- <strong>Broken live URLs:</strong> /masters/public-health (MPH) and /bachelors/sociology both return 403. They need 301s to Community Health and Applied Social Science.
-- <strong>Stale counts on uagc.edu:</strong> listing pages say "29" bachelor's and "17" master's programs.
-- <strong>Top new or renamed programs by leads (Oct 2025–Mar 2026), largest first:</strong> BA Applied Psychology, BA Leadership, BA Health and Wellness, BA Applied Liberal Arts. BA Supply Chain Management has the best lead-to-enrollment conversion of the relaunches. BA Sociology is retired but still draws leads.</p>
-<h3 id="24-brand-and-domain-migration-uagcedu-to-the-arizona-brand">2.4 Brand and domain migration: uagc.edu to the Arizona brand</h3>
+<p><strong>Known content gaps from the degree changes:</strong></p>
+<ul>
+<li>Renamed programs still link to old URLs (for example BA Leadership → /bachelors/business-leadership). Needs a redirect map (ties into section 2.4).</li>
+<li>AA Military Studies, AA Organizational Management and BA Applied Psychology have no career or salary data.</li>
+<li>Lightcast data and the hub's integrative-learning list use retired names; no Lightcast embeds for new names.</li>
+<li>The blog's doctoral list still shows EdD and PhD; only the DPS exists.</li>
+<li>Content-hub posts ("What can I do with an X degree", "X vs Y") for retired or renamed degrees need redirects or rewrites, and new programs need new hub posts. Blog URL inventory still to do.</li>
+</ul>
+<p><strong>Confirmed against live uagc.edu (Dec 8, 2026):</strong> the live catalog matches these 57 programs, plus the Post-Bacc Teaching Certificate. Full list: <a href="research/2026-12/degree-gap-list.html">research/2026-12/degree-gap-list.md</a>.</p>
+<ul>
+<li><strong>None of the 57 programs has a content plan</strong> in the old strategy docs, including the 10 launched or renamed since summer 2025.</li>
+<li><strong>Doctoral is now DPS only</strong> (four specializations, next start Jan 12, 2027). Every PhD and the PsyD is gone, but the top blog page ("PhD vs doctorate", 5K clicks, 714K impressions) still points to PhD programs.</li>
+<li><strong>Broken live URLs:</strong> /masters/public-health (MPH) and /bachelors/sociology both return 403. They need 301s to Community Health and Applied Social Science.</li>
+<li><strong>Stale counts on uagc.edu:</strong> listing pages say "29" bachelor's and "17" master's programs.</li>
+<li><strong>Top new or renamed programs by leads (Oct 2025–Mar 2026), largest first:</strong> BA Applied Psychology, BA Leadership, BA Health and Wellness, BA Applied Liberal Arts. BA Supply Chain Management has the best lead-to-enrollment conversion of the relaunches. BA Sociology is retired but still draws leads.</li>
+</ul>
+<h3 id="24-brand-and-domain-migration-uagcedu-to-the-arizona-brand">2.4 Brand and domain migration: uagc.edu to the Arizona brand<a class="anchor" href="#24-brand-and-domain-migration-uagcedu-to-the-arizona-brand" aria-label="Link to this section">#</a></h3>
 <p>UAGC is being retired as a brand and relaunched under the University of Arizona brand, with uagc.edu content moving to an Arizona domain or subdomain. This reshapes the whole strategy: brand-confusion content from 2025 (for example the "University of Arizona vs. UAGC" explainer) becomes migration messaging, and every content and SEO target below has to survive the move.</p>
 <p>Full plan: <a href="UAGC-Domain-Migration-SEO-Plan.html">UAGC-Domain-Migration-SEO-Plan.md</a> (<a href="https://github.com/omac049/UAGC-Strategic-Intelligence/pull/3">PR 3</a>). The destination is not confirmed yet. The plan assumes a dedicated arizona.edu subdomain with a 1:1 move, and covers merging into online.arizona.edu or a www.arizona.edu subfolder as alternatives.</p>
 <p>uagc.edu is not just a website move, it is a <strong>domain change plus a brand retirement</strong>, which is the riskiest kind of migration. Redirects can carry rankings for non-brand pages, but they cannot carry demand for a name people stop searching for.</p>
-<p><strong>What is at stake (Semrush US, Nov 2026):</strong>
-- ~40,000 ranking keywords and ~156,000 estimated monthly organic visits across uagc.edu and its subdomains.
-- 6,162 referring domains and ~109,000 backlinks (Authority Score 57), including Wikipedia, Forbes, US News, NIH, Britannica, Healthline and wikiHow.
-- About 62% of Search Console clicks in the top 1,000 queries are branded ("uagc", "university of arizona global campus", "ashford") (GSC export, Jul 2024 to Jul 2025).</p>
-<p><strong>Non-negotiables:</strong>
-1. One-hop 301 redirects for every URL that has traffic, links or is indexed, page-to-equivalent-page, on every uagc.edu subdomain (and on the legacy ashford.edu chain), kept for <strong>at least 3 years</strong>, ideally permanently.
-2. Change of Address in Search Console for <strong>every</strong> uagc.edu variant (www, apex and each subdomain), as Google's guidance now requires.
-3. Move content 1:1 first, redesign and consolidate later. Never change domain, templates, URL structure and brand on the same day if it can be avoided.
-4. A dual-brand bridge period ("UAGC is now [new name], part of the University of Arizona") on page, in titles and in structured data, so search engines and AI answer engines connect the old and new entity.
-5. Benchmarks captured before launch and a monitored, staged cutover with a rollback plan.</p>
+<p><strong>What is at stake (Semrush US, Nov 2026):</strong></p>
+<ul>
+<li>~40,000 ranking keywords and ~156,000 estimated monthly organic visits across uagc.edu and its subdomains.</li>
+<li>6,162 referring domains and ~109,000 backlinks (Authority Score 57), including Wikipedia, Forbes, US News, NIH, Britannica, Healthline and wikiHow.</li>
+<li>About 62% of Search Console clicks in the top 1,000 queries are branded ("uagc", "university of arizona global campus", "ashford") (GSC export, Jul 2024 to Jul 2025).</li>
+</ul>
+<p><strong>Non-negotiables:</strong></p>
+<ol>
+<li>One-hop 301 redirects for every URL that has traffic, links or is indexed, page-to-equivalent-page, on every uagc.edu subdomain (and on the legacy ashford.edu chain), kept for <strong>at least 3 years</strong>, ideally permanently.</li>
+<li>Change of Address in Search Console for <strong>every</strong> uagc.edu variant (www, apex and each subdomain), as Google's guidance now requires.</li>
+<li>Move content 1:1 first, redesign and consolidate later. Never change domain, templates, URL structure and brand on the same day if it can be avoided.</li>
+<li>A dual-brand bridge period ("UAGC is now [new name], part of the University of Arizona") on page, in titles and in structured data, so search engines and AI answer engines connect the old and new entity.</li>
+<li>Benchmarks captured before launch and a monitored, staged cutover with a rollback plan.</li>
+</ol>
 <p><strong>Expected impact:</strong> plan for a 10% to 30% dip in non-brand organic traffic for 2 to 4 months after cutover, recovering by month 6 if redirects are clean. Branded "uagc" traffic will decline permanently as the name fades; the goal is to have the new brand capture that intent, not to keep it.</p>
 <p><strong>Timeline:</strong> ~6 months from decision to cutover, plus 12 months of post-move monitoring (section 12 of the migration plan).</p>
 <hr />
-<h2 id="3-strategic-pillars">3. Strategic pillars</h2>
+<h2 id="3-strategic-pillars"><span class="sec-num" aria-hidden="true">3</span><span>Strategic pillars</span><a class="anchor" href="#3-strategic-pillars" aria-label="Link to this section">#</a></h2>
 <p>Carried forward from the 2026 proposal, with the 2025 funnel model mapped onto them.</p>
 <div class="table-wrap"><table>
 <thead>
@@ -476,7 +421,7 @@
 </tbody>
 </table></div>
 <hr />
-<h2 id="4-content-portfolio-and-status">4. Content portfolio and status</h2>
+<h2 id="4-content-portfolio-and-status"><span class="sec-num" aria-hidden="true">4</span><span>Content portfolio and status</span><a class="anchor" href="#4-content-portfolio-and-status" aria-label="Link to this section">#</a></h2>
 <p>The 23 audit recommendations, now with a status column.</p>
 <p>Status from the Groundwork map (Dec 8, 2026). "Module" means the idea now lives as a reusable page section, not a standalone page.</p>
 <div class="table-wrap"><table>
@@ -677,7 +622,7 @@
 </tr>
 </tbody>
 </table></div>
-<h3 id="41-2026-pdf-programs-status">4.1 2026 PDF programs: status</h3>
+<h3 id="41-2026-pdf-programs-status">4.1 2026 PDF programs: status<a class="anchor" href="#41-2026-pdf-programs-status" aria-label="Link to this section">#</a></h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -736,7 +681,7 @@
 </tr>
 </tbody>
 </table></div>
-<h3 id="42-degree-program-content-plan">4.2 Degree program content plan</h3>
+<h3 id="42-degree-program-content-plan">4.2 Degree program content plan<a class="anchor" href="#42-degree-program-content-plan" aria-label="Link to this section">#</a></h3>
 <p>Priority by lead volume, organic traffic at risk, and how new the program is.</p>
 <div class="table-wrap"><table>
 <thead>
@@ -748,67 +693,67 @@
 </thead>
 <tbody>
 <tr>
-<td><strong>P1</strong></td>
+<td><span class="chip chip-red">P1</span></td>
 <td>MPS Community Health (replaces MPH)</td>
 <td>301 from MPH URL; "MPH vs MPS in Community Health"; "What can you do with a community health master's"</td>
 </tr>
 <tr>
-<td><strong>P1</strong></td>
+<td><span class="chip chip-red">P1</span></td>
 <td>BA Applied Psychology</td>
 <td>"Applied psychology vs psychology degree"; "What can you do with an applied psychology degree"; path to MA Psychology; add career/salary data; update title/meta</td>
 </tr>
 <tr>
-<td><strong>P1</strong></td>
+<td><span class="chip chip-red">P1</span></td>
 <td>DPS Organizational Leadership</td>
 <td>Refresh "PhD vs doctorate" to lead to the DPS; "DPS vs PhD vs EdD"; "What is a Doctor of Professional Studies"; one page per specialization; fix blog doctoral list</td>
 </tr>
 <tr>
-<td><strong>P1</strong></td>
+<td><span class="chip chip-red">P1</span></td>
 <td>BA Sociology (retired)</td>
 <td>301 to Applied Social Science; redirect or rewrite sociology hub posts</td>
 </tr>
 <tr>
-<td><strong>P2</strong></td>
+<td><span class="chip chip-blue">P2</span></td>
 <td>MPS Leadership</td>
 <td>"MPS vs MBA vs MA Org Management" (AI-ready leadership angle)</td>
 </tr>
 <tr>
-<td><strong>P2</strong></td>
+<td><span class="chip chip-blue">P2</span></td>
 <td>BA Leadership</td>
 <td>"Leadership vs business administration degree"; explain the rename</td>
 </tr>
 <tr>
-<td><strong>P2</strong></td>
+<td><span class="chip chip-blue">P2</span></td>
 <td>BA Supply Chain Management</td>
 <td>"What can you do with a supply chain degree"; "Supply chain vs operations management"</td>
 </tr>
 <tr>
-<td><strong>P2</strong></td>
+<td><span class="chip chip-blue">P2</span></td>
 <td>BA Health and Wellness</td>
 <td>"Health and wellness degree careers"; "Health and wellness vs health care administration"</td>
 </tr>
 <tr>
-<td><strong>P2</strong></td>
+<td><span class="chip chip-blue">P2</span></td>
 <td>BA Business Economics, BA Communication Studies</td>
 <td>One "What can you do with…" each; "Economics vs finance degree"</td>
 </tr>
 <tr>
-<td><strong>P2</strong></td>
+<td><span class="chip chip-blue">P2</span></td>
 <td>MA Teaching and Learning with Technology</td>
 <td>"MATLT vs MS Instructional Design &amp; Technology"</td>
 </tr>
 <tr>
-<td><strong>P2</strong></td>
+<td><span class="chip chip-blue">P2</span></td>
 <td>BA Applied Liberal Arts, BA Applied Social Science</td>
 <td>What "applied" means; degree-completion angle for transfer students</td>
 </tr>
 <tr>
-<td><strong>P3</strong></td>
+<td><span class="chip chip-neutral">P3</span></td>
 <td>BA Business Admin, BA Health Care Admin, BA Social &amp; Criminal Justice, BA Homeland Security, BS Cyber, AA Business, AA Early Childhood Ed, MA Health Care Admin, MS Criminal Justice</td>
 <td>High leads, weak organic (avg. position 45–60): one "What can you do with…" and one "X vs Y" piece each</td>
 </tr>
 <tr>
-<td><strong>P3</strong></td>
+<td><span class="chip chip-neutral">P3</span></td>
 <td>Associate programs (now 60 credits)</td>
 <td>Refresh "how long is an associate degree" content</td>
 </tr>
@@ -817,8 +762,10 @@
 <p><strong>Data fixes in Groundwork before launch:</strong> 7 wrong program links in <code>program-data.ts</code> (BS Nursing, BA Homeland Security, MBA, MISM, MPS Community Health, Master of Accountancy, BA Social &amp; Criminal Justice); "Master of Public Health" still in the RFI form; "Business Leadership" still in hub data; Lightcast embeds missing for 7 new or renamed programs and still listing retired ones; Post-Bacc Teaching Certificate missing from the explorer (it has one of the best program CTRs, 1.35%).</p>
 <p><strong>Still to verify:</strong> blog URLs for retired degrees (needs a fresh blog sitemap crawl); credits and length for MPS Community Health and MPS Leadership.</p>
 <hr />
-<h2 id="5-2027-roadmap">5. 2027 roadmap</h2>
+<h2 id="5-2027-roadmap"><span class="sec-num" aria-hidden="true">5</span><span>2027 roadmap</span><a class="anchor" href="#5-2027-roadmap" aria-label="Link to this section">#</a></h2>
 <p>Keep the 30-day sprint cadence inside each quarter. The migration timeline (about 6 months from decision to cutover) sets the shape of the year; if the cutover date moves, shift Q3 and Q4 with it.</p>
+<figure class="figure"><p class="figure-title">2027 at a glance</p><ol class="stepper"><li class="step"><span class="step-dot" aria-hidden="true">1</span><div class="step-body"><p class="step-head"><strong>Fix, measure, decide</strong> <span class="chip chip-navy">Q1 2027</span></p><p class="step-text">Adopt the Search Console baseline, fix P1 programs and broken URLs, and confirm the migration destination.</p></div></li><li class="step"><span class="step-dot" aria-hidden="true">2</span><div class="step-body"><p class="step-head"><strong>Build for the new brand</strong> <span class="chip chip-navy">Q2 2027</span></p><p class="step-text">Ship P2 program content, launch SME bylines, and ready the redirect map and new-domain tracking.</p></div></li><li class="step"><span class="step-dot" aria-hidden="true">3</span><div class="step-body"><p class="step-head"><strong>Migrate</strong> <span class="chip chip-navy">Q3 2027</span></p><p class="step-text">Run a staged 1:1 cutover with one-hop 301s, Change of Address, and daily monitoring.</p></div></li><li class="step"><span class="step-dot" aria-hidden="true">4</span><div class="step-body"><p class="step-head"><strong>Recover and grow</strong> <span class="chip chip-navy">Q4 2027</span></p><p class="step-text">Fix post-migration issues, publish P3 hub content, and pilot research and webinars.</p></div></li></ol></figure>
+
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -851,9 +798,9 @@
 </tbody>
 </table></div>
 <hr />
-<h2 id="6-measurement">6. Measurement</h2>
+<h2 id="6-measurement"><span class="sec-num" aria-hidden="true">6</span><span>Measurement</span><a class="anchor" href="#6-measurement" aria-label="Link to this section">#</a></h2>
 <p>KPIs by funnel stage (carried from the 2025 roadmap): discovery (organic traffic, branded search, backlinks, rankings), research (comparison and program page traffic, engagement, assisted conversions), decision (application starts and completions, RFIs, advisor bookings, enrollments).</p>
-<h3 id="61-targets">6.1 Targets</h3>
+<h3 id="61-targets">6.1 Targets<a class="anchor" href="#61-targets" aria-label="Link to this section">#</a></h3>
 <p>Baseline: Search Console, <code>sc-domain:uagc.edu</code>, pulled December 8, 2026 (2.1.1). Score every target against the same scope, every quarter. Traffic goals use Search Console clicks, not GA4 sessions (GA4 broke on June 25, 2026).</p>
 <div class="table-wrap"><table>
 <thead>
@@ -925,20 +872,24 @@
 </tbody>
 </table></div>
 <p>Source: Google Search Console, GA4, SEO Intelligence Platform · As of December 8, 2026 · Grain: monthly unless noted</p>
-<p>Constraints the targets must respect:
-- <strong>Migration dip:</strong> allow a 10–30% non-brand organic dip for 2–4 months after cutover, recovering by month 6. Targets 2–4 are measured old + new property combined.
-- <strong>Brand decline:</strong> about 62% of top-query clicks are branded ("uagc", "university of arizona global campus", "ashford"). That demand will fall as the name retires. From cutover, track new-brand capture of that intent, not "uagc" traffic.
-- <strong>Measure from the new property:</strong> set up Search Console and analytics for the new domain before cutover and report old + new combined through the transition.
-- <strong>A/B test:</strong> use the Groundwork test scorecard (early January 2027) to set inquiry-to-app-start and 14-day decision-rate targets.
-- <strong>Investigate first (Q1):</strong> what shipped on the site around June 24–25, 2026 (GA4 break), and whether the April 20, 2026 writing-center loss is recoverable.</p>
-<h3 id="62-tooling-seo-intelligence-platform-and-its-brand-system">6.2 Tooling: SEO Intelligence Platform and its brand system</h3>
-<p>Brand monitoring and AI-answer visibility (brand facts, wrong-facts tracking, AI visibility prompts) are tracked in the SEO Intelligence Platform. Its <code>brand-system</code> skill sets how reports are branded:
-- <strong>Client brand only where the client is the subject.</strong> Report headers, PDF covers, emails and Excel exports carry the client's brand from <code>config/clients.yaml</code>, with the platform mark as a "generated by" footer. Platform chrome stays in the product brand (ink <code>#14343C</code>, signal <code>#2FB98C</code>, DM Sans).
-- <strong>Migration impact:</strong> UAGC's brand in the platform (seed <code>#AB0520</code> red, <code>#0C234B</code> blue, <code>#001C48</code> navy, UAGC logo) lives in one <code>clients.yaml</code> entry. When the Arizona brand goes live, update that entry once, and every UAGC report, PDF and email follows. Never hardcode UAGC colours anywhere.
-- <strong>Status words in reports:</strong> use exactly three, "Connected", "Needs attention" and "Not set — optional", so stakeholders read status the same way everywhere.
-- <strong>Brand-fact tracking through the migration:</strong> add the new Arizona brand name and the bridge wording ("UAGC is now …") to the platform's brand facts and AI-visibility prompts before cutover. That way AI answers that still describe UAGC, or describe it wrongly, show up in monitoring.</p>
+<p>Constraints the targets must respect:</p>
+<ul>
+<li><strong>Migration dip:</strong> allow a 10–30% non-brand organic dip for 2–4 months after cutover, recovering by month 6. Targets 2–4 are measured old + new property combined.</li>
+<li><strong>Brand decline:</strong> about 62% of top-query clicks are branded ("uagc", "university of arizona global campus", "ashford"). That demand will fall as the name retires. From cutover, track new-brand capture of that intent, not "uagc" traffic.</li>
+<li><strong>Measure from the new property:</strong> set up Search Console and analytics for the new domain before cutover and report old + new combined through the transition.</li>
+<li><strong>A/B test:</strong> use the Groundwork test scorecard (early January 2027) to set inquiry-to-app-start and 14-day decision-rate targets.</li>
+<li><strong>Investigate first (Q1):</strong> what shipped on the site around June 24–25, 2026 (GA4 break), and whether the April 20, 2026 writing-center loss is recoverable.</li>
+</ul>
+<h3 id="62-tooling-seo-intelligence-platform-and-its-brand-system">6.2 Tooling: SEO Intelligence Platform and its brand system<a class="anchor" href="#62-tooling-seo-intelligence-platform-and-its-brand-system" aria-label="Link to this section">#</a></h3>
+<p>Brand monitoring and AI-answer visibility (brand facts, wrong-facts tracking, AI visibility prompts) are tracked in the SEO Intelligence Platform. Its <code>brand-system</code> skill sets how reports are branded:</p>
+<ul>
+<li><strong>Client brand only where the client is the subject.</strong> Report headers, PDF covers, emails and Excel exports carry the client's brand from <code>config/clients.yaml</code>, with the platform mark as a "generated by" footer. Platform chrome stays in the product brand (ink <code>#14343C</code>, signal <code>#2FB98C</code>, DM Sans).</li>
+<li><strong>Migration impact:</strong> UAGC's brand in the platform (seed <code>#AB0520</code> red, <code>#0C234B</code> blue, <code>#001C48</code> navy, UAGC logo) lives in one <code>clients.yaml</code> entry. When the Arizona brand goes live, update that entry once, and every UAGC report, PDF and email follows. Never hardcode UAGC colours anywhere.</li>
+<li><strong>Status words in reports:</strong> use exactly three, "Connected", "Needs attention" and "Not set — optional", so stakeholders read status the same way everywhere.</li>
+<li><strong>Brand-fact tracking through the migration:</strong> add the new Arizona brand name and the bridge wording ("UAGC is now …") to the platform's brand facts and AI-visibility prompts before cutover. That way AI answers that still describe UAGC, or describe it wrongly, show up in monitoring.</li>
+</ul>
 <hr />
-<h2 id="7-operating-model">7. Operating model</h2>
+<h2 id="7-operating-model"><span class="sec-num" aria-hidden="true">7</span><span>Operating model</span><a class="anchor" href="#7-operating-model" aria-label="Link to this section">#</a></h2>
 <ul>
 <li><strong>Cadence:</strong> 30-day sprints (plan, create, launch and measure)</li>
 <li><strong>Workflow:</strong> topic ideation, editorial calendar 2 to 3 months ahead, draft, review (editor, SEO, MAC, legal when needed), publish, distribute</li>
@@ -946,7 +897,7 @@
 <li><strong>Recurring:</strong> quarterly SEO refresh list, annual compliance review</li>
 </ul>
 <hr />
-<h2 id="8-open-questions">8. Open questions</h2>
+<h2 id="8-open-questions"><span class="sec-num" aria-hidden="true">8</span><span>Open questions</span><a class="anchor" href="#8-open-questions" aria-label="Link to this section">#</a></h2>
 <ul>
 <li>Referral/syndication partners: do we have any? (open since the 2026 proposal)</li>
 <li>Blog redesign: status of the Dentsu tactical plan</li>
@@ -958,5 +909,25 @@
 <footer class="doc-footer">
   Source: <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Strategy-2027.md">UAGC-Strategy-2027.md</a> (the markdown is the source of truth) · As of December 8, 2026 · Built with scripts/build_plan_pages.py · <a href="index.html">Back to the hub</a>
 </footer>
+<button class="to-top" type="button" aria-label="Back to top">↑</button>
+<script>
+(function(){
+  var bar=document.querySelector('.progress'), top=document.querySelector('.to-top');
+  var links=[].slice.call(document.querySelectorAll('aside.toc a[href^="#"]'));
+  var heads=links.map(function(a){return document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));});
+  function onScroll(){
+    var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+    if(bar) bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+    if(top) top.classList.toggle('show', h.scrollTop>600);
+    var cur=-1; for(var i=0;i<heads.length;i++){ if(heads[i] && heads[i].getBoundingClientRect().top<120) cur=i; }
+    links.forEach(function(a,i){a.classList.toggle('active', i===cur);});
+  }
+  document.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  if(top) top.addEventListener('click', function(){window.scrollTo({top:0});});
+  var pb=document.querySelector('[data-print]'); if(pb) pb.addEventListener('click', function(){
+    document.querySelectorAll('details.data-view').forEach(function(d){d.open=true;}); window.print();});
+  var toc=document.querySelector('.toc details'); if(toc && window.matchMedia('(max-width: 960px)').matches) toc.open=false;
+})();
+</script>
 </body>
 </html>

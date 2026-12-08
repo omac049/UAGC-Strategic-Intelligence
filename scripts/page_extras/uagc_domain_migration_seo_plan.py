@@ -1,0 +1,54 @@
+import plan_components as pc
+
+KPIS = [
+    {"value": "~156K", "label": "Est. monthly organic visits", "note": "Semrush US, November 2026"},
+    {"value": "6,162", "label": "Referring domains", "note": "Semrush US, November 2026"},
+    {"value": "62%", "label": "Top-query clicks that are branded", "note": "GSC, July 2024–July 2025"},
+    {"value": "−10 to −30%", "label": "Expected non-brand dip", "note": "For 2–4 months after cutover", "tone": "down"},
+]
+
+TAKEAWAYS = [
+    "This is a domain change plus a brand retirement, the riskiest kind of migration.",
+    "Recommended destination is a dedicated University of Arizona subdomain with a 1:1 URL move.",
+    "Half of organic traffic sits off www (portals, Writing Center, and PDFs), so every host is in scope.",
+    "Plan about 6 months to cutover, keep 301s permanently, and monitor for 12 months after launch.",
+]
+
+_SUBDOMAIN_CHART = pc.hbar_chart(
+    "Half of organic traffic lives outside www",
+    [
+        ("www.uagc.edu", 78133),
+        ("myuagc.uagc.edu", 46341),
+        ("writingcenter.uagc.edu", 15338),
+        ("equella.uagc.edu", 9019),
+        ("student.uagc.edu", 8030),
+        ("apply.uagc.edu", 825),
+    ],
+    "Source: Semrush US Organic Research · As of November 2026 · Grain: est. monthly visits by host",
+    subtitle="Estimated monthly organic visits by uagc.edu host",
+    highlight="www.uagc.edu",
+)
+
+_OPTIONS = pc.card_grid([
+    {"title": "A. Dedicated subdomain", "body": "global.arizona.edu (placeholder). Clean 1:1 paths, easiest rollback, and no overlap with Arizona Online.", "tag": "Chosen", "tone": "red"},
+    {"title": "B. Merge into online.arizona.edu", "body": "One online brand, but program overlap forces many-to-one redirects and a deeper, longer dip.", "tag": "Alternative", "tone": "neutral"},
+    {"title": "C. Subfolder on www.arizona.edu", "body": "Strongest authority inheritance, but tied to the main site's CMS, governance, and release calendar.", "tag": "Alternative", "tone": "neutral"},
+])
+
+_TIMELINE = pc.stepper([
+    {"label": "Decide", "when": "T-26 to T-24", "body": "Lock the destination, final name, hostnames, owners, and launch window."},
+    {"label": "Inventory and benchmark", "when": "T-24 to T-16", "body": "Crawl every host, build the URL inventory, and freeze benchmarks."},
+    {"label": "Fix and map", "when": "T-16 to T-8", "body": "Fix chains and 404s, flatten Ashford redirects, and build redirect maps per host."},
+    {"label": "Build and test", "when": "T-8 to T-2", "body": "Stand up staging and test redirects until 100% of P1 and P2 URLs pass."},
+    {"label": "Pre-launch", "when": "T-2 to T-0", "body": "Freeze content, verify Search Console and Bing, and ready press and outreach."},
+    {"label": "Launch", "when": "T-0", "body": "Run the launch sequence with a 72-hour war room."},
+    {"label": "Stabilize", "when": "T+1 to T+12 weeks", "body": "Monitor daily then weekly, fix 404s, and update entity listings."},
+    {"label": "Consolidate (if option B)", "when": "T+8 to T+20 weeks", "body": "Merge overlapping program and blog content in a second redirect wave."},
+    {"label": "Transition brand", "when": "T+6 to T+12 months", "body": "Drop \"formerly UAGC\" as old-name demand fades; keep redirects permanently."},
+], start=0)
+
+INSERT_AFTER = {
+    "12-where-the-traffic-lives-by-subdomain!": _SUBDOMAIN_CHART,
+    "3-destination-dedicated-subdomain-chosen-with-two-alternatives": _OPTIONS,
+    "12-timeline!": _TIMELINE,
+}

@@ -71,7 +71,7 @@ Most of UAGC's remaining organic traffic is the student portal (myuagc), the wri
 | Pages per session | 2.9 (GA4) | 3.8 | 3.68 | Directional only |
 | Avg session duration | 3.1 min (GA4) | 4.2 min | 5.3 min | Directional only |
 | Bounce rate | — | — | 32.0% | New baseline |
-| RFI conversion | 4.8% (baseline report) or 6.2% (success-metrics doc) | 6.5–8.5% | 7.2% of visits viewed the RFI thank-you page (66.5K) | Directional only: page views, not unique leads |
+| RFI conversion | 4.8% (baseline report) or 6.2% (success-metrics doc) | 6.5–8.5% | 7.2% of visits viewed the RFI thank-you page | Directional only: page views, not unique leads |
 | Mobile share of traffic | 85% | — | 55% (mobile 510K, desktop 391K) | Directional only |
 | Device conversion | Desktop converted 17.6% better | — | Mobile 10.9% vs desktop 2.5% | Reversed. Desktop probably includes student and portal visits |
 

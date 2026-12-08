@@ -5,163 +5,74 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Domain Migration SEO Plan | UAGC Strategic Intelligence</title>
 <meta name="description" content="Domain Migration SEO Plan: University of Arizona Global Campus strategic intelligence, as of December 8, 2026.">
-<style>
-  body { margin: 0; background: var(--white); font-size: 16px; line-height: 24px; }
-  .skip { position: absolute; left: -9999px; }
-  .skip:focus { left: 16px; top: 16px; background: var(--white); padding: 8px; z-index: 10; }
-  .doc-nav { background: var(--arizona-blue-dark); color: var(--white); padding: 12px 32px; font-size: 14px; line-height: 18px; }
-  .doc-nav a { color: var(--white); text-decoration: none; font-weight: 600; }
-  .doc-nav a:hover { color: var(--sky); text-decoration: underline; }
-  .doc-nav span { color: var(--silver); margin: 0 8px; }
-  .doc-header { background: var(--arizona-blue); color: var(--white); padding: 32px; }
-  .doc-header .eyebrow { margin: 0; font-size: 12px; line-height: 16px; letter-spacing: .5px; text-transform: uppercase; font-weight: 600; }
-  .doc-header h1 { margin: 8px 0 0; font-size: 32px; line-height: 40px; font-weight: 700; color: var(--white); }
-  .doc-header .meta { margin: 8px 0 0; color: var(--sky); }
-  .pill { display: inline-block; margin-left: 8px; padding: 0 8px; border-radius: 8px; font-size: 12px; line-height: 20px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; vertical-align: middle; }
-  .pill.current { background: var(--white); color: var(--arizona-blue); }
-  .pill.research { background: var(--blue); color: var(--white); }
-  .pill.superseded { background: var(--orange); color: var(--black); }
-  .layout { max-width: 1280px; margin: 0 auto; padding: 32px; display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 48px; }
-  .toc { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow: auto; font-size: 14px; line-height: 18px; border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; background: var(--light-gray-30); }
-  .toc h2 { font-size: 12px; line-height: 16px; text-transform: uppercase; letter-spacing: .5px; color: var(--dark-gray); margin: 0 0 8px; }
-  .toc ul { list-style: none; margin: 0; padding-left: 0; }
-  .toc ul ul { padding-left: 16px; }
-  .toc li { margin: 4px 0; }
-  aside.toc li a { color: var(--arizona-blue); text-decoration: none; }
-  aside.toc li a:hover { color: var(--arizona-red); text-decoration: underline; }
-  .toc .toc { border: 0; padding: 0; background: none; position: static; max-height: none; }
-  article { min-width: 0; color: var(--black); }
-  article h2 { color: var(--arizona-blue); font-size: 28px; line-height: 40px; font-weight: 600; margin: 48px 0 16px; padding-top: 16px; border-top: 4px solid var(--arizona-red); }
-  article h3 { color: var(--arizona-blue); font-size: 22px; line-height: 32px; font-weight: 600; margin: 32px 0 8px; }
-  article h4 { color: var(--arizona-blue); font-size: 18px; line-height: 24px; font-weight: 600; margin: 24px 0 8px; }
-  article p, article li { max-width: 80ch; }
-  article a { color: var(--arizona-red); text-decoration: underline; }
-  article a:hover, article a:active { color: var(--arizona-red-dark); }
-  article a:visited { color: var(--purple); }
-  article blockquote { margin: 16px 0; padding: 16px 24px; background: var(--light-gray-30); border-left: 4px solid var(--arizona-red); border-radius: 8px; }
-  article blockquote p { margin: 0 0 8px; }
-  article blockquote p:last-child { margin: 0; }
-  article code { font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 14px; background: var(--light-gray-30); padding: 0 4px; border-radius: 4px; }
-  article pre { background: var(--light-gray-30); border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; overflow: auto; }
-  article pre code { background: none; padding: 0; }
-  article hr { border: 0; border-top: 1px solid var(--light-gray); margin: 32px 0; }
-  .table-wrap { overflow-x: auto; margin: 16px 0 24px; border: 1px solid var(--light-gray); border-radius: 8px; }
-  article table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 20px; }
-  article th, article td { padding: 8px 12px; border: 1px solid var(--light-gray); text-align: left; vertical-align: top; }
-  article thead th { position: sticky; top: 0; }
-  article td.num, article th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
-  .doc-footer { border-top: 1px solid var(--light-gray); background: var(--light-gray-30); color: var(--dark-gray); font-size: 14px; line-height: 18px; padding: 24px 32px; }
-  .doc-footer a { color: var(--arizona-red); }
-  @media (max-width: 960px) {
-    .layout { grid-template-columns: 1fr; padding: 24px 16px; gap: 24px; }
-    .toc { position: static; max-height: none; }
-    .doc-header h1 { font-size: 24px; line-height: 32px; }
-    article h2 { font-size: 24px; line-height: 32px; }
-  }
-  @media print {
-    @page { size: letter; margin: 0.5in; }
-    .doc-nav, .toc, .skip { display: none; }
-    .layout { display: block; padding: 0; }
-    .doc-header { padding: 16px; }
-    .table-wrap { overflow: visible; }
-    article h2 { break-after: avoid; }
-    article table { break-inside: auto; }
-  }
-</style>
 <link rel="stylesheet" href="assets/uagc-brand.css">
+<link rel="stylesheet" href="assets/uagc-plan.css">
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 <a class="skip" href="#content">Skip to content</a>
-<nav class="doc-nav" aria-label="Breadcrumb"><a href="index.html">Strategic Intelligence Hub</a><span aria-hidden="true">›</span>Domain Migration SEO Plan</nav>
+<nav class="doc-nav" aria-label="Breadcrumb">
+  <span class="crumbs"><a href="index.html">Strategic Intelligence Hub</a><span class="sep" aria-hidden="true">›</span>Domain Migration SEO Plan</span>
+  <button class="nav-btn" type="button" data-print>Print or save PDF</button>
+</nav>
 <header class="doc-header">
-  <p class="eyebrow">University of Arizona Global Campus</p>
-  <h1>Domain Migration SEO Plan <span class="pill current">Current</span></h1>
-  <p class="meta">As of December 8, 2026 · Internal working document</p>
+  <div class="doc-header-inner">
+    <p class="eyebrow">University of Arizona Global Campus</p>
+    <h1>Domain Migration SEO Plan</h1>
+    <p class="meta"><span class="pill current">Current</span><span>As of December 8, 2026</span><span>Internal working document</span></p>
+  </div>
 </header>
+<div class="kpi-strip" role="list"><div role="listitem" class="kpi kpi-default"><span class="kpi-value">~156K</span><span class="kpi-label">Est. monthly organic visits</span><span class="kpi-note">Semrush US, November 2026</span></div><div role="listitem" class="kpi kpi-default"><span class="kpi-value">6,162</span><span class="kpi-label">Referring domains</span><span class="kpi-note">Semrush US, November 2026</span></div><div role="listitem" class="kpi kpi-default"><span class="kpi-value">62%</span><span class="kpi-label">Top-query clicks that are branded</span><span class="kpi-note">GSC, July 2024–July 2025</span></div><div role="listitem" class="kpi kpi-down"><span class="kpi-value"><span class="kpi-arrow" aria-hidden="true">▼</span>−10 to −30%</span><span class="kpi-label">Expected non-brand dip</span><span class="kpi-note">For 2–4 months after cutover</span></div></div>
 <div class="layout">
-  <aside class="toc" aria-label="Contents"><h2>Contents</h2><div class="toc">
+  <aside class="toc" aria-label="Contents"><details open><summary>Contents</summary><div class="toc">
 <ul>
 <li><a href="#0-summary-for-the-2027-strategy">0. Summary for the 2027 strategy</a></li>
-<li><a href="#1-baseline-what-uagcedu-has-today">1. Baseline: what uagc.edu has today</a><ul>
-<li><a href="#11-organic-visibility-trend-semrush-us-database">1.1 Organic visibility trend (Semrush US database)</a></li>
-<li><a href="#12-where-the-traffic-lives-by-subdomain">1.2 Where the traffic lives (by subdomain)</a></li>
-<li><a href="#13-top-organic-pages-semrush-us-by-est-traffic">1.3 Top organic pages (Semrush US, by est. traffic)</a></li>
-<li><a href="#14-backlink-profile">1.4 Backlink profile</a></li>
-<li><a href="#15-brand-dependence">1.5 Brand dependence</a></li>
-<li><a href="#16-things-already-in-place">1.6 Things already in place</a></li>
-</ul>
-</li>
+<li><a href="#1-baseline-what-uagcedu-has-today">1. Baseline: what uagc.edu has today</a></li>
 <li><a href="#2-roles-and-owners">2. Roles and owners</a></li>
 <li><a href="#3-destination-dedicated-subdomain-chosen-with-two-alternatives">3. Destination: dedicated subdomain (chosen), with two alternatives</a></li>
-<li><a href="#4-pre-migration-inventory-and-benchmarking-t-24-to-t-12-weeks">4. Pre-migration inventory and benchmarking (T-24 to T-12 weeks)</a><ul>
-<li><a href="#41-build-the-complete-url-inventory">4.1 Build the complete URL inventory</a></li>
-<li><a href="#42-tag-each-url">4.2 Tag each URL</a></li>
-<li><a href="#43-capture-benchmarks-freeze-a-snapshot">4.3 Capture benchmarks (freeze a snapshot)</a></li>
-<li><a href="#44-fix-before-you-move">4.4 Fix before you move</a></li>
-<li><a href="#45-flatten-the-ashford-chain">4.5 Flatten the Ashford chain</a></li>
-</ul>
-</li>
-<li><a href="#5-url-mapping-and-301-redirect-strategy">5. URL mapping and 301 redirect strategy</a><ul>
-<li><a href="#51-rules">5.1 Rules</a></li>
-<li><a href="#52-redirect-map-format">5.2 Redirect map format</a></li>
-<li><a href="#53-testing">5.3 Testing</a></li>
-<li><a href="#54-how-long-to-keep-redirects">5.4 How long to keep redirects</a></li>
-</ul>
-</li>
+<li><a href="#4-pre-migration-inventory-and-benchmarking-t-24-to-t-12-weeks">4. Pre-migration inventory and benchmarking (T-24 to T-12 weeks)</a></li>
+<li><a href="#5-url-mapping-and-301-redirect-strategy">5. URL mapping and 301 redirect strategy</a></li>
 <li><a href="#6-content-consolidation-only-if-needed">6. Content consolidation (only if needed)</a></li>
 <li><a href="#7-on-site-technical-checklist-for-the-new-property">7. On-site technical checklist for the new property</a></li>
-<li><a href="#8-brand-and-entity-transition">8. Brand and entity transition</a><ul>
-<li><a href="#81-on-site-messaging-bridge-period-6-to-12-months">8.1 On-site messaging (bridge period, 6 to 12 months)</a></li>
-<li><a href="#82-knowledge-graph-and-entity-sources">8.2 Knowledge Graph and entity sources</a></li>
-<li><a href="#83-google-business-profile-and-local-listings">8.3 Google Business Profile and local listings</a></li>
-<li><a href="#84-education-directories-and-data-sources">8.4 Education directories and data sources</a></li>
-<li><a href="#85-ai-answer-engines-chatgpt-google-ai-overviews-and-ai-mode-gemini-perplexity-copilot">8.5 AI answer engines (ChatGPT, Google AI Overviews and AI Mode, Gemini, Perplexity, Copilot)</a></li>
-<li><a href="#86-paid-search-during-the-bridge">8.6 Paid search during the bridge</a></li>
-</ul>
-</li>
+<li><a href="#8-brand-and-entity-transition">8. Brand and entity transition</a></li>
 <li><a href="#9-backlink-reclamation-and-outreach">9. Backlink reclamation and outreach</a></li>
-<li><a href="#10-launch-day-and-the-12-months-after">10. Launch day and the 12 months after</a><ul>
-<li><a href="#101-launch-sequence-choose-a-low-traffic-window-avoid-enrollment-start-date-peaks-and-term-starts">10.1 Launch sequence (choose a low-traffic window; avoid enrollment start-date peaks and term starts)</a></li>
-<li><a href="#102-change-of-address-what-it-does-and-its-limits">10.2 Change of Address: what it does and its limits</a></li>
-<li><a href="#103-keep-the-old-domain-forever">10.3 Keep the old domain forever</a></li>
-</ul>
-</li>
-<li><a href="#11-monitoring-and-rollback">11. Monitoring and rollback</a><ul>
-<li><a href="#111-daily-for-2-weeks-weekly-for-3-months-monthly-to-month-12">11.1 Daily for 2 weeks, weekly for 3 months, monthly to month 12</a></li>
-<li><a href="#112-rollback">11.2 Rollback</a></li>
-</ul>
-</li>
+<li><a href="#10-launch-day-and-the-12-months-after">10. Launch day and the 12 months after</a></li>
+<li><a href="#11-monitoring-and-rollback">11. Monitoring and rollback</a></li>
 <li><a href="#12-timeline">12. Timeline</a></li>
 <li><a href="#13-risk-register">13. Risk register</a></li>
 <li><a href="#14-open-questions-for-omar-and-leadership">14. Open questions for Omar and leadership</a></li>
 <li><a href="#sources">Sources</a></li>
 </ul>
 </div>
-</aside>
+</details></aside>
   <article id="content">
-<blockquote>
+<section class="takeaways" aria-label="At a glance"><h2 class="takeaways-title">At a glance</h2><ul><li>This is a domain change plus a brand retirement, the riskiest kind of migration.</li><li>Recommended destination is a dedicated University of Arizona subdomain with a 1:1 URL move.</li><li>Half of organic traffic sits off www (portals, Writing Center, and PDFs), so every host is in scope.</li><li>Plan about 6 months to cutover, keep 301s permanently, and monitor for 12 months after launch.</li></ul></section><blockquote>
 <p><strong>Status:</strong> DRAFT v1 (Dec 8, 2026). Companion to <a href="UAGC-Strategy-2027.html">UAGC-Strategy-2027.md</a>; section 0 is written so it can be pulled into that document as its own section.
 <strong>Scope:</strong> retiring the uagc.edu domain and brand and moving its search equity, content and entity signals to a University of Arizona property.
 <strong>Chosen path:</strong> the University hasn't confirmed the destination, so this plan is built on the option that is best for SEO: <strong>a dedicated University of Arizona subdomain</strong> (shown as <code>global.arizona.edu</code>, a placeholder name) with a 1:1 URL move. Merging into online.arizona.edu and a subfolder on www.arizona.edu are covered as alternatives in section 3, with what changes if one of them is chosen.</p>
 </blockquote>
 <hr />
-<h2 id="0-summary-for-the-2027-strategy">0. Summary for the 2027 strategy</h2>
+<h2 id="0-summary-for-the-2027-strategy"><span class="sec-num" aria-hidden="true">0</span><span>Summary for the 2027 strategy</span><a class="anchor" href="#0-summary-for-the-2027-strategy" aria-label="Link to this section">#</a></h2>
 <p>uagc.edu is not just a website move, it is a <strong>domain change plus a brand retirement</strong>, which is the riskiest kind of migration. Redirects can carry rankings for non-brand pages, but they cannot carry demand for a name people stop searching for.</p>
-<p><strong>What is at stake (Semrush US, Nov 2026):</strong>
-- ~40,000 ranking keywords and ~156,000 estimated monthly organic visits across uagc.edu and its subdomains.
-- 6,162 referring domains and ~109,000 backlinks (Authority Score 57), including Wikipedia, Forbes, US News, NIH, Britannica, Healthline and wikiHow.
-- About 62% of Search Console clicks in the top 1,000 queries are branded ("uagc", "university of arizona global campus", "ashford") (GSC export, Jul 2024 to Jul 2025).</p>
-<p><strong>Non-negotiables:</strong>
-1. One-hop 301 redirects for every URL that has traffic, links or is indexed, page-to-equivalent-page, on every uagc.edu subdomain (and on the legacy ashford.edu chain), kept for <strong>at least 3 years</strong>, ideally permanently.
-2. Change of Address in Search Console for <strong>every</strong> uagc.edu variant (www, apex and each subdomain), as Google's guidance now requires.
-3. Move content 1:1 first, redesign and consolidate later. Never change domain, templates, URL structure and brand on the same day if it can be avoided.
-4. A dual-brand bridge period ("UAGC is now [new name], part of the University of Arizona") on page, in titles and in structured data, so search engines and AI answer engines connect the old and new entity.
-5. Benchmarks captured before launch and a monitored, staged cutover with a rollback plan.</p>
+<p><strong>What is at stake (Semrush US, Nov 2026):</strong></p>
+<ul>
+<li>~40,000 ranking keywords and ~156,000 estimated monthly organic visits across uagc.edu and its subdomains.</li>
+<li>6,162 referring domains and ~109,000 backlinks (Authority Score 57), including Wikipedia, Forbes, US News, NIH, Britannica, Healthline and wikiHow.</li>
+<li>About 62% of Search Console clicks in the top 1,000 queries are branded ("uagc", "university of arizona global campus", "ashford") (GSC export, Jul 2024 to Jul 2025).</li>
+</ul>
+<p><strong>Non-negotiables:</strong></p>
+<ol>
+<li>One-hop 301 redirects for every URL that has traffic, links or is indexed, page-to-equivalent-page, on every uagc.edu subdomain (and on the legacy ashford.edu chain), kept for <strong>at least 3 years</strong>, ideally permanently.</li>
+<li>Change of Address in Search Console for <strong>every</strong> uagc.edu variant (www, apex and each subdomain), as Google's guidance now requires.</li>
+<li>Move content 1:1 first, redesign and consolidate later. Never change domain, templates, URL structure and brand on the same day if it can be avoided.</li>
+<li>A dual-brand bridge period ("UAGC is now [new name], part of the University of Arizona") on page, in titles and in structured data, so search engines and AI answer engines connect the old and new entity.</li>
+<li>Benchmarks captured before launch and a monitored, staged cutover with a rollback plan.</li>
+</ol>
 <p><strong>Expected impact:</strong> plan for a 10% to 30% dip in non-brand organic traffic for 2 to 4 months after cutover, recovering by month 6 if redirects are clean. Branded "uagc" traffic will decline permanently as the name fades; the goal is to have the new brand capture that intent, not to keep it.</p>
 <p><strong>Timeline:</strong> ~6 months from decision to cutover, plus 12 months of post-move monitoring (section 12).</p>
 <hr />
-<h2 id="1-baseline-what-uagcedu-has-today">1. Baseline: what uagc.edu has today</h2>
-<h3 id="11-organic-visibility-trend-semrush-us-database">1.1 Organic visibility trend (Semrush US database)</h3>
+<h2 id="1-baseline-what-uagcedu-has-today"><span class="sec-num" aria-hidden="true">1</span><span>Baseline: what uagc.edu has today</span><a class="anchor" href="#1-baseline-what-uagcedu-has-today" aria-label="Link to this section">#</a></h2>
+<h3 id="11-organic-visibility-trend-semrush-us-database">1.1 Organic visibility trend (Semrush US database)<a class="anchor" href="#11-organic-visibility-trend-semrush-us-database" aria-label="Link to this section">#</a></h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -209,7 +120,9 @@
 </tbody>
 </table></div>
 <p>The domain has already lost 54% of its estimated traffic and 72% of its ranking keywords since July 2025, with the sharpest drops in Dec 2025 and May 2026. 93% of the keywords it still ranks for now show an AI Overview. The /online-degrees/ program pages are the exception: steady at about 6,900 visits a month even though their keyword count halved (source: the Dec 2026 growth check, <a href="research/2026-12/growth-check-2025-vs-2026.html">research/2026-12/growth-check-2025-vs-2026.md</a>). That matters for the migration in two ways: (a) post-move dips must be measured against this downward trend, not against a flat line, or the migration will be blamed for decline it didn't cause; and (b) a migration is a chance to fix the causes (thin and duplicate pages, CTR problems from the 2025 audit) as long as those fixes are staged, not done on cutover day.</p>
-<h3 id="12-where-the-traffic-lives-by-subdomain">1.2 Where the traffic lives (by subdomain)</h3>
+<h3 id="12-where-the-traffic-lives-by-subdomain">1.2 Where the traffic lives (by subdomain)<a class="anchor" href="#12-where-the-traffic-lives-by-subdomain" aria-label="Link to this section">#</a></h3>
+<figure class="figure chart"><p class="figure-title">Half of organic traffic lives outside www</p><p class="figure-sub">Estimated monthly organic visits by uagc.edu host</p><div class="chart-scroll"><svg class="chart-svg" viewBox="0 0 720 224" role="img" aria-label="Half of organic traffic lives outside www"><line x1="210.0" y1="0" x2="210.0" y2="220" stroke="#D0D0CE" stroke-width="1"/><g class="mark"><title>www.uagc.edu: 78K</title><rect x="0" y="0" width="720" height="36" fill="transparent"/><text x="198" y="23.0" text-anchor="end" class="ax">www.uagc.edu</text><path d="M210.0,8.0 h436.0 q4,0 4,4 v12 q0,4 -4,4 h-436.0 z" fill="#AB0520"/><text x="658.0" y="23.0" text-anchor="start" class="val">78K</text></g><g class="mark"><title>myuagc.uagc.edu: 46K</title><rect x="0" y="36" width="720" height="36" fill="transparent"/><text x="198" y="59.0" text-anchor="end" class="ax">myuagc.uagc.edu</text><path d="M210.0,44.0 h257.0 q4,0 4,4 v12 q0,4 -4,4 h-257.0 z" fill="#0076A8"/><text x="479.0" y="59.0" text-anchor="start" class="val">46K</text></g><g class="mark"><title>writingcenter.uagc.edu: 15K</title><rect x="0" y="72" width="720" height="36" fill="transparent"/><text x="198" y="95.0" text-anchor="end" class="ax">writingcenter.uagc.edu</text><path d="M210.0,80.0 h82.4 q4,0 4,4 v12 q0,4 -4,4 h-82.4 z" fill="#0076A8"/><text x="304.4" y="95.0" text-anchor="start" class="val">15K</text></g><g class="mark"><title>equella.uagc.edu: 9,019</title><rect x="0" y="108" width="720" height="36" fill="transparent"/><text x="198" y="131.0" text-anchor="end" class="ax">equella.uagc.edu</text><path d="M210.0,116.0 h46.8 q4,0 4,4 v12 q0,4 -4,4 h-46.8 z" fill="#0076A8"/><text x="268.8" y="131.0" text-anchor="start" class="val">9,019</text></g><g class="mark"><title>student.uagc.edu: 8,030</title><rect x="0" y="144" width="720" height="36" fill="transparent"/><text x="198" y="167.0" text-anchor="end" class="ax">student.uagc.edu</text><path d="M210.0,152.0 h41.2 q4,0 4,4 v12 q0,4 -4,4 h-41.2 z" fill="#0076A8"/><text x="263.2" y="167.0" text-anchor="start" class="val">8,030</text></g><g class="mark"><title>apply.uagc.edu: 825</title><rect x="0" y="180" width="720" height="36" fill="transparent"/><text x="198" y="203.0" text-anchor="end" class="ax">apply.uagc.edu</text><path d="M210.0,188.0 h0.6 q4,0 4,4 v12 q0,4 -4,4 h-0.6 z" fill="#0076A8"/><text x="222.6" y="203.0" text-anchor="start" class="val">825</text></g></svg></div><figcaption class="figure-source">Source: Semrush US Organic Research · As of November 2026 · Grain: est. monthly visits by host</figcaption><details class="data-view"><summary>Show data</summary><div class="table-wrap"><table><caption>Half of organic traffic lives outside www</caption><thead><tr><th>Item</th><th>Value</th></tr></thead><tbody><tr><td>www.uagc.edu</td><td class="num">78K</td></tr><tr><td>myuagc.uagc.edu</td><td class="num">46K</td></tr><tr><td>writingcenter.uagc.edu</td><td class="num">15K</td></tr><tr><td>equella.uagc.edu</td><td class="num">9,019</td></tr><tr><td>student.uagc.edu</td><td class="num">8,030</td></tr><tr><td>apply.uagc.edu</td><td class="num">825</td></tr></tbody></table></div></details></figure>
+
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -273,7 +186,7 @@
 </tbody>
 </table></div>
 <p><strong>Implication:</strong> half of the organic traffic is not on www. The Writing Center, Equella PDFs and student portals are often owned by different teams and platforms and are the hosts most often forgotten in a migration. They must be in scope.</p>
-<h3 id="13-top-organic-pages-semrush-us-by-est-traffic">1.3 Top organic pages (Semrush US, by est. traffic)</h3>
+<h3 id="13-top-organic-pages-semrush-us-by-est-traffic">1.3 Top organic pages (Semrush US, by est. traffic)<a class="anchor" href="#13-top-organic-pages-semrush-us-by-est-traffic" aria-label="Link to this section">#</a></h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -351,7 +264,7 @@
 </tbody>
 </table></div>
 <p>The informational blog and Writing Center content is a large non-brand asset that survives a brand change well, as long as every URL is redirected to its exact equivalent. Program pages (from the GSC <code>Pages.csv</code> export) are the revenue pages: /online-degrees/masters, /masters/business-administration, /bachelors, /masters/psychology lead clicks.</p>
-<h3 id="14-backlink-profile">1.4 Backlink profile</h3>
+<h3 id="14-backlink-profile">1.4 Backlink profile<a class="anchor" href="#14-backlink-profile" aria-label="Link to this section">#</a></h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -384,16 +297,16 @@
 </tbody>
 </table></div>
 <p>Highest-authority referring domains to uagc.edu include wikipedia.org (17 links), forbes.com (283), yahoo.com (293), wikihow.com (111), bing.com, nih.gov, britannica.com, usnews.com, healthline.com, medicalnewstoday.com, cornell.edu and springer.com. These are the outreach priority list (section 9).</p>
-<h3 id="15-brand-dependence">1.5 Brand dependence</h3>
+<h3 id="15-brand-dependence">1.5 Brand dependence<a class="anchor" href="#15-brand-dependence" aria-label="Link to this section">#</a></h3>
 <p>From the GSC query export (top 1,000 queries, Jul 2024 to Jul 2025), 203 queries containing "uagc", "global campus", "arizona" or "ashford" produced 7,281 of 11,831 clicks (62%). Top examples: "uagc masters programs", "university of arizona global campus degrees", "uagc mba", "uagc". Redirects will pass equity for these pages, but search volume for the old name will shrink after the rebrand. Section 8 covers how to capture it.</p>
-<h3 id="16-things-already-in-place">1.6 Things already in place</h3>
+<h3 id="16-things-already-in-place">1.6 Things already in place<a class="anchor" href="#16-things-already-in-place" aria-label="Link to this section">#</a></h3>
 <ul>
 <li>UAGC media is already served from <code>uagcmedia.static.arizona.edu</code> (e.g., the 2026-2027 Academic Catalog PDF), so the asset CDN is already on arizona.edu.</li>
 <li><code>www.arizona.edu/uagc</code> exists as the university's explainer page; it should become the bridge page during the transition.</li>
 <li>Ashford University was renamed to UAGC in 2020; ashford.edu URLs already redirect to uagc.edu. That chain must be flattened (section 4.5).</li>
 </ul>
 <hr />
-<h2 id="2-roles-and-owners">2. Roles and owners</h2>
+<h2 id="2-roles-and-owners"><span class="sec-num" aria-hidden="true">2</span><span>Roles and owners</span><a class="anchor" href="#2-roles-and-owners" aria-label="Link to this section">#</a></h2>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -451,8 +364,10 @@
 </tbody>
 </table></div>
 <hr />
-<h2 id="3-destination-dedicated-subdomain-chosen-with-two-alternatives">3. Destination: dedicated subdomain (chosen), with two alternatives</h2>
+<h2 id="3-destination-dedicated-subdomain-chosen-with-two-alternatives"><span class="sec-num" aria-hidden="true">3</span><span>Destination: dedicated subdomain (chosen), with two alternatives</span><a class="anchor" href="#3-destination-dedicated-subdomain-chosen-with-two-alternatives" aria-label="Link to this section">#</a></h2>
 <p>UAGC is still described by the University as a separately accredited institution and business unit (arizona.edu/uagc). Arizona Online already exists at <strong>online.arizona.edu</strong> (~23,000 keywords, ~261,000 est. monthly visits) and targets many of the same "online bachelor's / master's in X" terms.</p>
+<div class="card-grid"><div class="mini-card"><p class="mini-card-title"><span class="chip chip-red">Chosen</span> A. Dedicated subdomain</p><p>global.arizona.edu (placeholder). Clean 1:1 paths, easiest rollback, and no overlap with Arizona Online.</p></div><div class="mini-card"><p class="mini-card-title"><span class="chip chip-neutral">Alternative</span> B. Merge into online.arizona.edu</p><p>One online brand, but program overlap forces many-to-one redirects and a deeper, longer dip.</p></div><div class="mini-card"><p class="mini-card-title"><span class="chip chip-neutral">Alternative</span> C. Subfolder on www.arizona.edu</p><p>Strongest authority inheritance, but tied to the main site&#x27;s CMS, governance, and release calendar.</p></div></div>
+
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -488,53 +403,65 @@
 </tbody>
 </table></div>
 <p><strong>Decision for this plan:</strong> Option A. Why it is the best SEO path: it allows a path-for-path 1:1 move (the single biggest predictor of a clean migration), Change of Address fully supports it, each host can be rolled back on its own, and it avoids competing with Arizona Online's ~261K monthly visits for the same program keywords. It still sits on arizona.edu, so it gains brand trust and internal links from the University. Revisit only if the University decides to fully merge UAGC into Arizona Online academically.</p>
-<p><strong>If the University picks an alternative:</strong>
-- <strong>B (merge into online.arizona.edu):</strong> everything in this plan still applies, but add the consolidation phase in section 6 <em>before</em> final redirect maps, expect a deeper and longer dip (many-to-one redirects), and treat rollback as harder. Section 6 covers the program-by-program keep/merge/retire decisions.
-- <strong>C (subfolder on www.arizona.edu):</strong> same redirect, entity and monitoring steps. Change of Address targets the www.arizona.edu domain property; paths become <code>/global/...</code>; the main site's CMS, robots.txt, sitemaps and release process govern the new section, so get the U of A web team's change calendar early.</p>
-<p>Whichever is chosen, also decide now:
-- Final brand name and how "Global Campus" appears (affects titles, schema, GBP, Wikipedia).
-- Hostnames for every uagc.edu subdomain in section 1.2 (e.g., myuagc → my.global.arizona.edu, writingcenter → writingcenter.global.arizona.edu, or into lib/writing resources on arizona.edu).
-- Whether <code>uagc.edu</code> stays registered permanently (it must; see section 10).</p>
+<p><strong>If the University picks an alternative:</strong></p>
+<ul>
+<li><strong>B (merge into online.arizona.edu):</strong> everything in this plan still applies, but add the consolidation phase in section 6 <em>before</em> final redirect maps, expect a deeper and longer dip (many-to-one redirects), and treat rollback as harder. Section 6 covers the program-by-program keep/merge/retire decisions.</li>
+<li><strong>C (subfolder on www.arizona.edu):</strong> same redirect, entity and monitoring steps. Change of Address targets the www.arizona.edu domain property; paths become <code>/global/...</code>; the main site's CMS, robots.txt, sitemaps and release process govern the new section, so get the U of A web team's change calendar early.</li>
+</ul>
+<p>Whichever is chosen, also decide now:</p>
+<ul>
+<li>Final brand name and how "Global Campus" appears (affects titles, schema, GBP, Wikipedia).</li>
+<li>Hostnames for every uagc.edu subdomain in section 1.2 (e.g., myuagc → my.global.arizona.edu, writingcenter → writingcenter.global.arizona.edu, or into lib/writing resources on arizona.edu).</li>
+<li>Whether <code>uagc.edu</code> stays registered permanently (it must; see section 10).</li>
+</ul>
 <hr />
-<h2 id="4-pre-migration-inventory-and-benchmarking-t-24-to-t-12-weeks">4. Pre-migration inventory and benchmarking (T-24 to T-12 weeks)</h2>
-<h3 id="41-build-the-complete-url-inventory">4.1 Build the complete URL inventory</h3>
-<p>Combine and dedupe every URL from:
-- Full crawl of every uagc.edu host (Screaming Frog, Sitebulb or Semrush Site Audit), including PDFs, images and JS-rendered URLs.
-- XML sitemaps (current blog sitemap alone lists 437 URLs).
-- Google Search Console Pages export for each property, 16 months, plus the Bing Webmaster Tools equivalent.
-- GA4 landing pages, 13+ months.
-- Semrush Organic Pages and Backlinks "Indexed pages" (any URL with a link, even 404s).
-- Server logs (last 90 days) to catch URLs bots and users still hit that crawlers miss.
-- Paid media final URLs, email templates, QR codes on print, partner and employer portals, social bios.
-- Legacy ashford.edu URLs that currently redirect to uagc.edu.</p>
-<h3 id="42-tag-each-url">4.2 Tag each URL</h3>
+<h2 id="4-pre-migration-inventory-and-benchmarking-t-24-to-t-12-weeks"><span class="sec-num" aria-hidden="true">4</span><span>Pre-migration inventory and benchmarking (T-24 to T-12 weeks)</span><a class="anchor" href="#4-pre-migration-inventory-and-benchmarking-t-24-to-t-12-weeks" aria-label="Link to this section">#</a></h2>
+<h3 id="41-build-the-complete-url-inventory">4.1 Build the complete URL inventory<a class="anchor" href="#41-build-the-complete-url-inventory" aria-label="Link to this section">#</a></h3>
+<p>Combine and dedupe every URL from:</p>
+<ul>
+<li>Full crawl of every uagc.edu host (Screaming Frog, Sitebulb or Semrush Site Audit), including PDFs, images and JS-rendered URLs.</li>
+<li>XML sitemaps (current blog sitemap alone lists 437 URLs).</li>
+<li>Google Search Console Pages export for each property, 16 months, plus the Bing Webmaster Tools equivalent.</li>
+<li>GA4 landing pages, 13+ months.</li>
+<li>Semrush Organic Pages and Backlinks "Indexed pages" (any URL with a link, even 404s).</li>
+<li>Server logs (last 90 days) to catch URLs bots and users still hit that crawlers miss.</li>
+<li>Paid media final URLs, email templates, QR codes on print, partner and employer portals, social bios.</li>
+<li>Legacy ashford.edu URLs that currently redirect to uagc.edu.</li>
+</ul>
+<h3 id="42-tag-each-url">4.2 Tag each URL<a class="anchor" href="#42-tag-each-url" aria-label="Link to this section">#</a></h3>
 <p>For each URL record: host, status code, indexability, canonical, organic clicks and impressions, sessions, conversions (RFI/apply), referring domains, top query, content type (program, blog, writing guide, PDF, utility, legal/disclosure) and owner.</p>
-<p>Priority tiers:
-- <strong>P1:</strong> has conversions, top 500 by clicks, or ≥5 referring domains. Hand-mapped and hand-tested.
-- <strong>P2:</strong> any organic traffic or any backlink. Mapped by rule, spot-tested.
-- <strong>P3:</strong> indexed, no traffic, no links. Mapped by rule or to closest parent.
-- <strong>Retire:</strong> no traffic, no links, no business need. Still redirect to the closest relevant parent; use 410 only for content that must legally disappear.</p>
-<h3 id="43-capture-benchmarks-freeze-a-snapshot">4.3 Capture benchmarks (freeze a snapshot)</h3>
-<p>Save to the repo or a shared drive, dated:
-- GSC: clicks, impressions, CTR and position by page and by query, per property, last 16 months.
-- GA4: organic sessions, RFIs, applications by landing page.
-- Semrush: Position Tracking project with ~500 keywords (brand, program, blog, Writing Center), set up on <strong>both</strong> the old domain and the new host <strong>before</strong> launch; Organic Research and Backlink exports.
-- Rendered HTML and screenshots of the top 100 pages (titles, metas, H1, schema, internal link counts).
-- Core Web Vitals (CrUX) for key templates.
-- Index coverage counts per property.
-- AI answer engine baseline: how ChatGPT, Google AI Overviews, Perplexity, Gemini and Copilot describe "UAGC" and "University of Arizona Global Campus" for ~25 prompts (Semrush AI prompt tracking can automate this).</p>
-<h3 id="44-fix-before-you-move">4.4 Fix before you move</h3>
-<p>Fix on uagc.edu first, so problems aren't carried over:
-- Existing redirect chains and loops; 4xx pages that have backlinks.
-- Duplicate content and canonical conflicts.
-- Orphaned pages that matter.
-- Mixed or missing structured data.</p>
+<p>Priority tiers:</p>
+<ul>
+<li><strong>P1:</strong> has conversions, top 500 by clicks, or ≥5 referring domains. Hand-mapped and hand-tested.</li>
+<li><strong>P2:</strong> any organic traffic or any backlink. Mapped by rule, spot-tested.</li>
+<li><strong>P3:</strong> indexed, no traffic, no links. Mapped by rule or to closest parent.</li>
+<li><strong>Retire:</strong> no traffic, no links, no business need. Still redirect to the closest relevant parent; use 410 only for content that must legally disappear.</li>
+</ul>
+<h3 id="43-capture-benchmarks-freeze-a-snapshot">4.3 Capture benchmarks (freeze a snapshot)<a class="anchor" href="#43-capture-benchmarks-freeze-a-snapshot" aria-label="Link to this section">#</a></h3>
+<p>Save to the repo or a shared drive, dated:</p>
+<ul>
+<li>GSC: clicks, impressions, CTR and position by page and by query, per property, last 16 months.</li>
+<li>GA4: organic sessions, RFIs, applications by landing page.</li>
+<li>Semrush: Position Tracking project with ~500 keywords (brand, program, blog, Writing Center), set up on <strong>both</strong> the old domain and the new host <strong>before</strong> launch; Organic Research and Backlink exports.</li>
+<li>Rendered HTML and screenshots of the top 100 pages (titles, metas, H1, schema, internal link counts).</li>
+<li>Core Web Vitals (CrUX) for key templates.</li>
+<li>Index coverage counts per property.</li>
+<li>AI answer engine baseline: how ChatGPT, Google AI Overviews, Perplexity, Gemini and Copilot describe "UAGC" and "University of Arizona Global Campus" for ~25 prompts (Semrush AI prompt tracking can automate this).</li>
+</ul>
+<h3 id="44-fix-before-you-move">4.4 Fix before you move<a class="anchor" href="#44-fix-before-you-move" aria-label="Link to this section">#</a></h3>
+<p>Fix on uagc.edu first, so problems aren't carried over:</p>
+<ul>
+<li>Existing redirect chains and loops; 4xx pages that have backlinks.</li>
+<li>Duplicate content and canonical conflicts.</li>
+<li>Orphaned pages that matter.</li>
+<li>Mixed or missing structured data.</li>
+</ul>
 <p>Don't do large rewrites, URL restructures or template redesigns in the same window as the domain change.</p>
-<h3 id="45-flatten-the-ashford-chain">4.5 Flatten the Ashford chain</h3>
+<h3 id="45-flatten-the-ashford-chain">4.5 Flatten the Ashford chain<a class="anchor" href="#45-flatten-the-ashford-chain" aria-label="Link to this section">#</a></h3>
 <p>Today: <code>ashford.edu/x → uagc.edu/x</code>. After the move, without changes, that becomes a two-hop chain <code>ashford.edu/x → uagc.edu/x → new/x</code>. Update ashford.edu rules to point straight at the final URL, and keep ashford.edu registered.</p>
 <hr />
-<h2 id="5-url-mapping-and-301-redirect-strategy">5. URL mapping and 301 redirect strategy</h2>
-<h3 id="51-rules">5.1 Rules</h3>
+<h2 id="5-url-mapping-and-301-redirect-strategy"><span class="sec-num" aria-hidden="true">5</span><span>URL mapping and 301 redirect strategy</span><a class="anchor" href="#5-url-mapping-and-301-redirect-strategy" aria-label="Link to this section">#</a></h2>
+<h3 id="51-rules">5.1 Rules<a class="anchor" href="#51-rules" aria-label="Link to this section">#</a></h3>
 <ul>
 <li><strong>301 (or 308), server-side or at the CDN edge.</strong> No JavaScript redirects, meta refresh or 302s for permanent moves.</li>
 <li><strong>One hop.</strong> Every old URL goes directly to its final destination. Check that the destination returns 200, is indexable and is self-canonical.</li>
@@ -546,19 +473,19 @@
 <li><strong>Login and app hosts</strong> (myuagc, student, apply, portal, connect): redirect hostname to hostname; coordinate with SSO/identity so logins and deep links keep working. Students bookmark these; they are 34% of current organic traffic.</li>
 <li><strong>Retired content:</strong> redirect to the closest relevant replacement (e.g., a retired program to its parent degree-level page with a short notice). Use 410 only when content must be removed.</li>
 </ul>
-<h3 id="52-redirect-map-format">5.2 Redirect map format</h3>
+<h3 id="52-redirect-map-format">5.2 Redirect map format<a class="anchor" href="#52-redirect-map-format" aria-label="Link to this section">#</a></h3>
 <p>One CSV per host, version-controlled:</p>
 <p><code>old_url, new_url, status (301), tier (P1/P2/P3), type (1:1 / merged / retired), owner, tested (Y/N), test_date</code></p>
-<h3 id="53-testing">5.3 Testing</h3>
+<h3 id="53-testing">5.3 Testing<a class="anchor" href="#53-testing" aria-label="Link to this section">#</a></h3>
 <ul>
 <li>Staging: crawl the full old-URL list against staging rules and confirm 100% of P1 and P2 return a single 301 to a 200.</li>
 <li>Launch day: run the same list against production within the first hour, then daily for the first week.</li>
 <li>Weekly for 3 months: crawl the old URL list; any 404, chain or loop is a P1 bug.</li>
 </ul>
-<h3 id="54-how-long-to-keep-redirects">5.4 How long to keep redirects</h3>
+<h3 id="54-how-long-to-keep-redirects">5.4 How long to keep redirects<a class="anchor" href="#54-how-long-to-keep-redirects" aria-label="Link to this section">#</a></h3>
 <p>Google's tool forwards signals for 180 days and asks to keep redirects at least that long, longer if old URLs still get search traffic. Google's general site-move guidance says at least a year. Because backlinks from Wikipedia, Forbes, news and partner sites will keep pointing at uagc.edu for years, <strong>keep the redirects permanently</strong> (the cost is a small redirect server or CDN rule set and the domain registration).</p>
 <hr />
-<h2 id="6-content-consolidation-only-if-needed">6. Content consolidation (only if needed)</h2>
+<h2 id="6-content-consolidation-only-if-needed"><span class="sec-num" aria-hidden="true">6</span><span>Content consolidation (only if needed)</span><a class="anchor" href="#6-content-consolidation-only-if-needed" aria-label="Link to this section">#</a></h2>
 <p>Required if option B (merge with Arizona Online) is chosen; optional otherwise.</p>
 <ol>
 <li>Build an overlap matrix: every UAGC program and Arizona Online program targeting the same degree/topic, with traffic, rankings, conversions and accreditation owner.</li>
@@ -568,7 +495,7 @@
 <li>Compliance review on any merged program page so disclosures and accreditation statements are correct.</li>
 </ol>
 <hr />
-<h2 id="7-on-site-technical-checklist-for-the-new-property">7. On-site technical checklist for the new property</h2>
+<h2 id="7-on-site-technical-checklist-for-the-new-property"><span class="sec-num" aria-hidden="true">7</span><span>On-site technical checklist for the new property</span><a class="anchor" href="#7-on-site-technical-checklist-for-the-new-property" aria-label="Link to this section">#</a></h2>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -636,40 +563,40 @@
 </tbody>
 </table></div>
 <hr />
-<h2 id="8-brand-and-entity-transition">8. Brand and entity transition</h2>
+<h2 id="8-brand-and-entity-transition"><span class="sec-num" aria-hidden="true">8</span><span>Brand and entity transition</span><a class="anchor" href="#8-brand-and-entity-transition" aria-label="Link to this section">#</a></h2>
 <p>Redirects move URLs. The <strong>entity</strong> (what Google, Bing and AI assistants believe UAGC is) has to be moved separately.</p>
-<h3 id="81-on-site-messaging-bridge-period-6-to-12-months">8.1 On-site messaging (bridge period, 6 to 12 months)</h3>
+<h3 id="81-on-site-messaging-bridge-period-6-to-12-months">8.1 On-site messaging (bridge period, 6 to 12 months)<a class="anchor" href="#81-on-site-messaging-bridge-period-6-to-12-months" aria-label="Link to this section">#</a></h3>
 <ul>
 <li>Global banner and homepage module: "University of Arizona Global Campus (UAGC) is now [New Name], part of the University of Arizona." Link to a permanent <strong>"About our name change"</strong> page on the new site.</li>
 <li>Dual-brand titles on brand and program pages, e.g. <code>Online MBA | [New Name] (formerly UAGC)</code>, then drop "formerly UAGC" after search volume for the old name falls.</li>
 <li>Keep "UAGC" and "University of Arizona Global Campus" in body copy and FAQs ("Is UAGC still accredited?", "What happened to UAGC?", "Is my UAGC degree still valid?") so the new pages rank for old-name queries.</li>
 <li>Update <code>www.arizona.edu/uagc</code> as the University-side bridge page, linking to the new home.</li>
 </ul>
-<h3 id="82-knowledge-graph-and-entity-sources">8.2 Knowledge Graph and entity sources</h3>
+<h3 id="82-knowledge-graph-and-entity-sources">8.2 Knowledge Graph and entity sources<a class="anchor" href="#82-knowledge-graph-and-entity-sources" aria-label="Link to this section">#</a></h3>
 <ul>
 <li><strong>Wikidata:</strong> update the item's official website, add the new name as a label/alias with start date, keep UAGC and Ashford as former names. Google draws heavily on Wikidata.</li>
 <li><strong>Wikipedia:</strong> the article "University of Arizona Global Campus" needs a renamed or updated article and corrected official website. Because of COI rules, the institution shouldn't edit directly: post a sourced edit request on the article's Talk page with the press release and official announcements.</li>
 <li><strong>Google Knowledge Panel:</strong> after the new site is live, claim/verify the panel through Google's process and suggest name, website and logo changes; it updates faster once Wikidata, Wikipedia and the site agree.</li>
 <li><strong>Press:</strong> a University of Arizona press release on news.arizona.edu announcing the name and URL change gives Google and news outlets a citable, authoritative source.</li>
 </ul>
-<h3 id="83-google-business-profile-and-local-listings">8.3 Google Business Profile and local listings</h3>
+<h3 id="83-google-business-profile-and-local-listings">8.3 Google Business Profile and local listings<a class="anchor" href="#83-google-business-profile-and-local-listings" aria-label="Link to this section">#</a></h3>
 <ul>
 <li>Update every UAGC Google Business Profile (name, website, categories, description). A name change may trigger re-verification; schedule it.</li>
 <li>Update Apple Business Connect, Bing Places, Yelp, BBB (bbb.org links to uagc.edu today), and LinkedIn, Facebook, Instagram, YouTube, X and TikTok names, handles (where allowed) and bio links.</li>
 </ul>
-<h3 id="84-education-directories-and-data-sources">8.4 Education directories and data sources</h3>
+<h3 id="84-education-directories-and-data-sources">8.4 Education directories and data sources<a class="anchor" href="#84-education-directories-and-data-sources" aria-label="Link to this section">#</a></h3>
 <p>Request updates for: IPEDS/College Navigator and College Scorecard (via the Department of Education reporting process), US News, Niche, College Board BigFuture, Peterson's, OnlineU, GI Bill Comparison Tool (VA), Military/DoD MOU listings, state authorization (SARA) listings, HLC listing, Common App or other application portals, and employer tuition-benefit partners. Many of these feed AI answer engines and knowledge panels.</p>
-<h3 id="85-ai-answer-engines-chatgpt-google-ai-overviews-and-ai-mode-gemini-perplexity-copilot">8.5 AI answer engines (ChatGPT, Google AI Overviews and AI Mode, Gemini, Perplexity, Copilot)</h3>
+<h3 id="85-ai-answer-engines-chatgpt-google-ai-overviews-and-ai-mode-gemini-perplexity-copilot">8.5 AI answer engines (ChatGPT, Google AI Overviews and AI Mode, Gemini, Perplexity, Copilot)<a class="anchor" href="#85-ai-answer-engines-chatgpt-google-ai-overviews-and-ai-mode-gemini-perplexity-copilot" aria-label="Link to this section">#</a></h3>
 <ul>
 <li>These models learn from Wikipedia/Wikidata, news, directories and crawlable pages; consistent naming across those sources is the main lever.</li>
 <li>Publish a clear, crawlable "About [New Name]" page with a short factual history (Ashford → UAGC 2020 → [New Name]), accreditation and parent institution, and the <code>alternateName</code> schema above.</li>
 <li>Make sure the new host doesn't block AI crawlers (GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended, Bingbot) in robots.txt unless that's a deliberate University policy.</li>
 <li>Track 25 to 50 prompts monthly (section 11) and expect a lag of several months before answers use the new name.</li>
 </ul>
-<h3 id="86-paid-search-during-the-bridge">8.6 Paid search during the bridge</h3>
+<h3 id="86-paid-search-during-the-bridge">8.6 Paid search during the bridge<a class="anchor" href="#86-paid-search-during-the-bridge" aria-label="Link to this section">#</a></h3>
 <p>Bid on "uagc" and "university of arizona global campus" terms pointing to the new site to hold the branded SERP while organic catches up; this also protects against competitors bidding on the retiring name.</p>
 <hr />
-<h2 id="9-backlink-reclamation-and-outreach">9. Backlink reclamation and outreach</h2>
+<h2 id="9-backlink-reclamation-and-outreach"><span class="sec-num" aria-hidden="true">9</span><span>Backlink reclamation and outreach</span><a class="anchor" href="#9-backlink-reclamation-and-outreach" aria-label="Link to this section">#</a></h2>
 <p>Redirects pass most equity, but updating links at the source is still better (faster recognition, no dependence on the old domain forever).</p>
 <ol>
 <li>Export all referring domains (6,162) with linked target URLs from Semrush, Ahrefs or GSC Links.</li>
@@ -679,8 +606,8 @@
 <li>Reclaim lost links: for any backlink pointing at a uagc.edu URL that 404s today, add a redirect.</li>
 </ol>
 <hr />
-<h2 id="10-launch-day-and-the-12-months-after">10. Launch day and the 12 months after</h2>
-<h3 id="101-launch-sequence-choose-a-low-traffic-window-avoid-enrollment-start-date-peaks-and-term-starts">10.1 Launch sequence (choose a low-traffic window; avoid enrollment start-date peaks and term starts)</h3>
+<h2 id="10-launch-day-and-the-12-months-after"><span class="sec-num" aria-hidden="true">10</span><span>Launch day and the 12 months after</span><a class="anchor" href="#10-launch-day-and-the-12-months-after" aria-label="Link to this section">#</a></h2>
+<h3 id="101-launch-sequence-choose-a-low-traffic-window-avoid-enrollment-start-date-peaks-and-term-starts">10.1 Launch sequence (choose a low-traffic window; avoid enrollment start-date peaks and term starts)<a class="anchor" href="#101-launch-sequence-choose-a-low-traffic-window-avoid-enrollment-start-date-peaks-and-term-starts" aria-label="Link to this section">#</a></h3>
 <ol>
 <li>Freeze content on uagc.edu 1 to 2 weeks before launch.</li>
 <li>Verify new and old properties in Search Console (all variants) and Bing Webmaster Tools under the same Google account.</li>
@@ -693,7 +620,7 @@
 <li>Publish press release and update the bridge page.</li>
 <li>War room for 72 hours: monitor 404s, 5xx, redirect errors, conversions and form submissions in real time.</li>
 </ol>
-<h3 id="102-change-of-address-what-it-does-and-its-limits">10.2 Change of Address: what it does and its limits</h3>
+<h3 id="102-change-of-address-what-it-does-and-its-limits">10.2 Change of Address: what it does and its limits<a class="anchor" href="#102-change-of-address-what-it-does-and-its-limits" aria-label="Link to this section">#</a></h3>
 <ul>
 <li>Supported: domain → domain, domain → subdomain of another domain (e.g., uagc.edu → global.arizona.edu) and domain → path on another domain (e.g., → www.arizona.edu/global/).</li>
 <li>The source must be a domain-level property; you must own both properties in the same Google account; the homepage and sampled pages must already 301.</li>
@@ -702,11 +629,11 @@
 <li>Not supported: path-only moves within one site, http → https, www ↔ non-www and hosting/CDN changes. A <strong>later</strong> reorganization of paths on the new host (e.g., restructuring after option B) gets no CoA help; that's another reason to move 1:1 first.</li>
 <li>Bing has its own Site Move tool in Bing Webmaster Tools; use it too (Bing powers Copilot and feeds other AI engines).</li>
 </ul>
-<h3 id="103-keep-the-old-domain-forever">10.3 Keep the old domain forever</h3>
+<h3 id="103-keep-the-old-domain-forever">10.3 Keep the old domain forever<a class="anchor" href="#103-keep-the-old-domain-forever" aria-label="Link to this section">#</a></h3>
 <p>Keep uagc.edu (and ashford.edu) registered and auto-renewed indefinitely with redirects running. A lapsed .edu domain could be re-registered, misused or lose the redirects that carry 6,000+ referring domains.</p>
 <hr />
-<h2 id="11-monitoring-and-rollback">11. Monitoring and rollback</h2>
-<h3 id="111-daily-for-2-weeks-weekly-for-3-months-monthly-to-month-12">11.1 Daily for 2 weeks, weekly for 3 months, monthly to month 12</h3>
+<h2 id="11-monitoring-and-rollback"><span class="sec-num" aria-hidden="true">11</span><span>Monitoring and rollback</span><a class="anchor" href="#11-monitoring-and-rollback" aria-label="Link to this section">#</a></h2>
+<h3 id="111-daily-for-2-weeks-weekly-for-3-months-monthly-to-month-12">11.1 Daily for 2 weeks, weekly for 3 months, monthly to month 12<a class="anchor" href="#111-daily-for-2-weeks-weekly-for-3-months-monthly-to-month-12" aria-label="Link to this section">#</a></h3>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -763,7 +690,7 @@
 </tr>
 </tbody>
 </table></div>
-<h3 id="112-rollback">11.2 Rollback</h3>
+<h3 id="112-rollback">11.2 Rollback<a class="anchor" href="#112-rollback" aria-label="Link to this section">#</a></h3>
 <ul>
 <li><strong>Before CoA submitted:</strong> remove redirects, restore uagc.edu; no lasting effect.</li>
 <li><strong>Within 180 days of CoA:</strong> Google allows cancelling. Remove old → new redirects, add new → old redirects, click "Cancel move" on the old property. Expect several weeks of turbulence.</li>
@@ -771,7 +698,9 @@
 <li>Define in advance who can trigger rollback and which thresholds (e.g., site down, conversions down &gt; 50% for 72 hours with redirect errors confirmed) qualify.</li>
 </ul>
 <hr />
-<h2 id="12-timeline">12. Timeline</h2>
+<h2 id="12-timeline"><span class="sec-num" aria-hidden="true">12</span><span>Timeline</span><a class="anchor" href="#12-timeline" aria-label="Link to this section">#</a></h2>
+<figure class="figure"><ol class="stepper"><li class="step"><span class="step-dot" aria-hidden="true">0</span><div class="step-body"><p class="step-head"><strong>Decide</strong> <span class="chip chip-navy">T-26 to T-24</span></p><p class="step-text">Lock the destination, final name, hostnames, owners, and launch window.</p></div></li><li class="step"><span class="step-dot" aria-hidden="true">1</span><div class="step-body"><p class="step-head"><strong>Inventory and benchmark</strong> <span class="chip chip-navy">T-24 to T-16</span></p><p class="step-text">Crawl every host, build the URL inventory, and freeze benchmarks.</p></div></li><li class="step"><span class="step-dot" aria-hidden="true">2</span><div class="step-body"><p class="step-head"><strong>Fix and map</strong> <span class="chip chip-navy">T-16 to T-8</span></p><p class="step-text">Fix chains and 404s, flatten Ashford redirects, and build redirect maps per host.</p></div></li><li class="step"><span class="step-dot" aria-hidden="true">3</span><div class="step-body"><p class="step-head"><strong>Build and test</strong> <span class="chip chip-navy">T-8 to T-2</span></p><p class="step-text">Stand up staging and test redirects until 100% of P1 and P2 URLs pass.</p></div></li><li class="step"><span class="step-dot" aria-hidden="true">4</span><div class="step-body"><p class="step-head"><strong>Pre-launch</strong> <span class="chip chip-navy">T-2 to T-0</span></p><p class="step-text">Freeze content, verify Search Console and Bing, and ready press and outreach.</p></div></li><li class="step"><span class="step-dot" aria-hidden="true">5</span><div class="step-body"><p class="step-head"><strong>Launch</strong> <span class="chip chip-navy">T-0</span></p><p class="step-text">Run the launch sequence with a 72-hour war room.</p></div></li><li class="step"><span class="step-dot" aria-hidden="true">6</span><div class="step-body"><p class="step-head"><strong>Stabilize</strong> <span class="chip chip-navy">T+1 to T+12 weeks</span></p><p class="step-text">Monitor daily then weekly, fix 404s, and update entity listings.</p></div></li><li class="step"><span class="step-dot" aria-hidden="true">7</span><div class="step-body"><p class="step-head"><strong>Consolidate (if option B)</strong> <span class="chip chip-navy">T+8 to T+20 weeks</span></p><p class="step-text">Merge overlapping program and blog content in a second redirect wave.</p></div></li><li class="step"><span class="step-dot" aria-hidden="true">8</span><div class="step-body"><p class="step-head"><strong>Transition brand</strong> <span class="chip chip-navy">T+6 to T+12 months</span></p><p class="step-text">Drop &quot;formerly UAGC&quot; as old-name demand fades; keep redirects permanently.</p></div></li></ol></figure>
+
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -829,7 +758,7 @@
 </tbody>
 </table></div>
 <hr />
-<h2 id="13-risk-register">13. Risk register</h2>
+<h2 id="13-risk-register"><span class="sec-num" aria-hidden="true">13</span><span>Risk register</span><a class="anchor" href="#13-risk-register" aria-label="Link to this section">#</a></h2>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -842,19 +771,19 @@
 <tbody>
 <tr>
 <td>Subdomains (myuagc, writingcenter, equella, student) left out of the redirect plan</td>
-<td>High</td>
+<td><span class="chip chip-red">High</span></td>
 <td>~50% of organic traffic lost</td>
 <td>Per-host owners and maps in section 4; CoA on every host</td>
 </tr>
 <tr>
 <td>Mass redirects to homepage</td>
-<td>Medium</td>
+<td><span class="chip chip-orange">Medium</span></td>
 <td>Lost rankings (soft 404s)</td>
 <td>1:1 mapping, tier P1 hand-checked</td>
 </tr>
 <tr>
 <td>Redirect chains through ashford.edu</td>
-<td>High</td>
+<td><span class="chip chip-red">High</span></td>
 <td>Slower equity transfer, crawl waste</td>
 <td>Flatten in section 4.5</td>
 </tr>
@@ -866,50 +795,50 @@
 </tr>
 <tr>
 <td>Brand demand for "UAGC" collapses before new name gains recognition</td>
-<td>High</td>
+<td><span class="chip chip-red">High</span></td>
 <td>Branded leads drop</td>
 <td>Dual-brand titles, name-change FAQ, paid brand coverage, PR</td>
 </tr>
 <tr>
 <td>Knowledge panel and AI answers keep old name or wrong URL</td>
-<td>High</td>
+<td><span class="chip chip-red">High</span></td>
 <td>Confusion, lost trust</td>
 <td>Wikidata/Wikipedia/GBP/directories updates, schema alternateName, monitoring</td>
 </tr>
 <tr>
 <td>Redirects removed or domain lapses later</td>
-<td>Low</td>
+<td><span class="chip chip-neutral">Low</span></td>
 <td>Permanent loss of link equity</td>
 <td>Keep uagc.edu and ashford.edu forever; document ownership</td>
 </tr>
 <tr>
 <td>Launch in enrollment peak</td>
-<td>Medium</td>
+<td><span class="chip chip-orange">Medium</span></td>
 <td>Revenue hit during the dip</td>
 <td>Choose a low-traffic window</td>
 </tr>
 <tr>
 <td>Migration blamed for pre-existing decline</td>
-<td>High</td>
+<td><span class="chip chip-red">High</span></td>
 <td>Wrong decisions</td>
 <td>Trend-adjusted baseline (section 1.1)</td>
 </tr>
 <tr>
 <td>SSO and student portal deep links break</td>
-<td>Medium</td>
+<td><span class="chip chip-orange">Medium</span></td>
 <td>Student support load</td>
 <td>Identity team in plan, hostname-level redirects tested</td>
 </tr>
 <tr>
 <td>Compliance disclosures wrong after rebrand</td>
-<td>Medium</td>
+<td><span class="chip chip-orange">Medium</span></td>
 <td>Regulatory risk</td>
 <td>Compliance sign-off on templates and program pages</td>
 </tr>
 </tbody>
 </table></div>
 <hr />
-<h2 id="14-open-questions-for-omar-and-leadership">14. Open questions for Omar and leadership</h2>
+<h2 id="14-open-questions-for-omar-and-leadership"><span class="sec-num" aria-hidden="true">14</span><span>Open questions for Omar and leadership</span><a class="anchor" href="#14-open-questions-for-omar-and-leadership" aria-label="Link to this section">#</a></h2>
 <ol>
 <li>Confirm the destination. This plan assumes a dedicated subdomain (section 3); a merge or subfolder changes sections 5, 6 and 10.</li>
 <li>Final brand name, and does "Global Campus" survive in any form?</li>
@@ -919,7 +848,7 @@
 <li>Who in U of A IT controls DNS and redirect infrastructure for arizona.edu subdomains?</li>
 </ol>
 <hr />
-<h2 id="sources">Sources</h2>
+<h2 id="sources">Sources<a class="anchor" href="#sources" aria-label="Link to this section">#</a></h2>
 <ul>
 <li>Semrush API (US database), pulled Dec 8, 2026: domain history, organic pages, subdomains, backlink overview and referring domains for uagc.edu and arizona.edu.</li>
 <li>Search Console exports in this repo: <code>Queries.csv</code>, <code>Pages.csv</code>, <code>Dates.csv</code> (Jul 2024 to Jul 2025).</li>
@@ -936,5 +865,25 @@
 <footer class="doc-footer">
   Source: <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Domain-Migration-SEO-Plan.md">UAGC-Domain-Migration-SEO-Plan.md</a> (the markdown is the source of truth) · As of December 8, 2026 · Built with scripts/build_plan_pages.py · <a href="index.html">Back to the hub</a>
 </footer>
+<button class="to-top" type="button" aria-label="Back to top">↑</button>
+<script>
+(function(){
+  var bar=document.querySelector('.progress'), top=document.querySelector('.to-top');
+  var links=[].slice.call(document.querySelectorAll('aside.toc a[href^="#"]'));
+  var heads=links.map(function(a){return document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));});
+  function onScroll(){
+    var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+    if(bar) bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+    if(top) top.classList.toggle('show', h.scrollTop>600);
+    var cur=-1; for(var i=0;i<heads.length;i++){ if(heads[i] && heads[i].getBoundingClientRect().top<120) cur=i; }
+    links.forEach(function(a,i){a.classList.toggle('active', i===cur);});
+  }
+  document.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  if(top) top.addEventListener('click', function(){window.scrollTo({top:0});});
+  var pb=document.querySelector('[data-print]'); if(pb) pb.addEventListener('click', function(){
+    document.querySelectorAll('details.data-view').forEach(function(d){d.open=true;}); window.print();});
+  var toc=document.querySelector('.toc details'); if(toc && window.matchMedia('(max-width: 960px)').matches) toc.open=false;
+})();
+</script>
 </body>
 </html>

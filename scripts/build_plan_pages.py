@@ -10,6 +10,7 @@ Each page is written next to its markdown file with the same name and an .html
 extension, styled with assets/uagc-brand.css (UAGC internal-report surface).
 """
 import html
+import importlib.util
 import os
 import re
 import sys
@@ -36,71 +37,12 @@ DOCS = [
 # Markdown files that already have a hand-built HTML twin.
 EXTRA_HTML = {"UAGC-Content-Strategy-Priority-List.md": "UAGC-Content-Strategy-Priority-List.html"}
 
+SCRIPTS = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, SCRIPTS)
+import plan_components as pc  # noqa: E402
+
 NUM_RE = re.compile(r"^\s*[~≈−\-+]?\s*[$]?\d[\d,.]*\s*(%|K|M|pp|/mo|x|×)?\s*$")
 
-PAGE_CSS = """
-  body { margin: 0; background: var(--white); font-size: 16px; line-height: 24px; }
-  .skip { position: absolute; left: -9999px; }
-  .skip:focus { left: 16px; top: 16px; background: var(--white); padding: 8px; z-index: 10; }
-  .doc-nav { background: var(--arizona-blue-dark); color: var(--white); padding: 12px 32px; font-size: 14px; line-height: 18px; }
-  .doc-nav a { color: var(--white); text-decoration: none; font-weight: 600; }
-  .doc-nav a:hover { color: var(--sky); text-decoration: underline; }
-  .doc-nav span { color: var(--silver); margin: 0 8px; }
-  .doc-header { background: var(--arizona-blue); color: var(--white); padding: 32px; }
-  .doc-header .eyebrow { margin: 0; font-size: 12px; line-height: 16px; letter-spacing: .5px; text-transform: uppercase; font-weight: 600; }
-  .doc-header h1 { margin: 8px 0 0; font-size: 32px; line-height: 40px; font-weight: 700; color: var(--white); }
-  .doc-header .meta { margin: 8px 0 0; color: var(--sky); }
-  .pill { display: inline-block; margin-left: 8px; padding: 0 8px; border-radius: 8px; font-size: 12px; line-height: 20px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; vertical-align: middle; }
-  .pill.current { background: var(--white); color: var(--arizona-blue); }
-  .pill.research { background: var(--blue); color: var(--white); }
-  .pill.superseded { background: var(--orange); color: var(--black); }
-  .layout { max-width: 1280px; margin: 0 auto; padding: 32px; display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 48px; }
-  .toc { position: sticky; top: 16px; align-self: start; max-height: calc(100vh - 32px); overflow: auto; font-size: 14px; line-height: 18px; border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; background: var(--light-gray-30); }
-  .toc h2 { font-size: 12px; line-height: 16px; text-transform: uppercase; letter-spacing: .5px; color: var(--dark-gray); margin: 0 0 8px; }
-  .toc ul { list-style: none; margin: 0; padding-left: 0; }
-  .toc ul ul { padding-left: 16px; }
-  .toc li { margin: 4px 0; }
-  aside.toc li a { color: var(--arizona-blue); text-decoration: none; }
-  aside.toc li a:hover { color: var(--arizona-red); text-decoration: underline; }
-  .toc .toc { border: 0; padding: 0; background: none; position: static; max-height: none; }
-  article { min-width: 0; color: var(--black); }
-  article h2 { color: var(--arizona-blue); font-size: 28px; line-height: 40px; font-weight: 600; margin: 48px 0 16px; padding-top: 16px; border-top: 4px solid var(--arizona-red); }
-  article h3 { color: var(--arizona-blue); font-size: 22px; line-height: 32px; font-weight: 600; margin: 32px 0 8px; }
-  article h4 { color: var(--arizona-blue); font-size: 18px; line-height: 24px; font-weight: 600; margin: 24px 0 8px; }
-  article p, article li { max-width: 80ch; }
-  article a { color: var(--arizona-red); text-decoration: underline; }
-  article a:hover, article a:active { color: var(--arizona-red-dark); }
-  article a:visited { color: var(--purple); }
-  article blockquote { margin: 16px 0; padding: 16px 24px; background: var(--light-gray-30); border-left: 4px solid var(--arizona-red); border-radius: 8px; }
-  article blockquote p { margin: 0 0 8px; }
-  article blockquote p:last-child { margin: 0; }
-  article code { font-family: 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 14px; background: var(--light-gray-30); padding: 0 4px; border-radius: 4px; }
-  article pre { background: var(--light-gray-30); border: 1px solid var(--light-gray); border-radius: 8px; padding: 16px; overflow: auto; }
-  article pre code { background: none; padding: 0; }
-  article hr { border: 0; border-top: 1px solid var(--light-gray); margin: 32px 0; }
-  .table-wrap { overflow-x: auto; margin: 16px 0 24px; border: 1px solid var(--light-gray); border-radius: 8px; }
-  article table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 20px; }
-  article th, article td { padding: 8px 12px; border: 1px solid var(--light-gray); text-align: left; vertical-align: top; }
-  article thead th { position: sticky; top: 0; }
-  article td.num, article th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
-  .doc-footer { border-top: 1px solid var(--light-gray); background: var(--light-gray-30); color: var(--dark-gray); font-size: 14px; line-height: 18px; padding: 24px 32px; }
-  .doc-footer a { color: var(--arizona-red); }
-  @media (max-width: 960px) {
-    .layout { grid-template-columns: 1fr; padding: 24px 16px; gap: 24px; }
-    .toc { position: static; max-height: none; }
-    .doc-header h1 { font-size: 24px; line-height: 32px; }
-    article h2 { font-size: 24px; line-height: 32px; }
-  }
-  @media print {
-    @page { size: letter; margin: 0.5in; }
-    .doc-nav, .toc, .skip { display: none; }
-    .layout { display: block; padding: 0; }
-    .doc-header { padding: 16px; }
-    .table-wrap { overflow: visible; }
-    article h2 { break-after: avoid; }
-    article table { break-inside: auto; }
-  }
-"""
 
 
 def rel(from_dir, target):
@@ -148,19 +90,116 @@ def polish_tables(body):
     return re.sub(r"<(td|th)((?:\s[^>]*)?)>(.*?)</\1>", cell, body, flags=re.S)
 
 
+def slug(md_path):
+    return os.path.basename(md_path)[:-3].lower()
+
+
+def load_extras(md_path):
+    """Optional per-page visuals: scripts/page_extras/<slug>.py with KPIS, TAKEAWAYS, INSERT_AFTER."""
+    path = os.path.join(SCRIPTS, "page_extras", slug(md_path).replace("-", "_") + ".py")
+    if not os.path.exists(path):
+        return {}
+    spec = importlib.util.spec_from_file_location("extras_" + slug(md_path).replace("-", "_"), path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return {k: getattr(mod, k) for k in ("KPIS", "TAKEAWAYS", "INSERT_AFTER") if hasattr(mod, k)}
+
+
+def enhance(body):
+    """Generic UX layer: section badges, heading anchors, callouts, delta and priority chips."""
+    def h2(m):
+        attrs, text = m.group(1), m.group(2)
+        mm = re.match(r"\s*(\d+)\.\s+(.*)", text, re.S)
+        if mm:
+            text = f'<span class="sec-num" aria-hidden="true">{mm.group(1)}</span><span>{mm.group(2)}</span>'
+        return f"<h2{attrs}>{text}</h2>"
+    body = re.sub(r"<h2([^>]*)>(.*?)</h2>", h2, body, flags=re.S)
+
+    def anchor(m):
+        tag, hid, inner = m.group(1), m.group(2), m.group(3)
+        return f'<{tag} id="{hid}">{inner}<a class="anchor" href="#{hid}" aria-label="Link to this section">#</a></{tag}>'
+    body = re.sub(r'<(h[23]) id="([^"]+)">(.*?)</\1>', anchor, body, flags=re.S)
+
+    body = re.sub(r"<blockquote>(\s*<p><strong>(?:Superseded|Archived)[^<]*</strong>)", r'<blockquote class="warning">\1', body)
+
+    def cell(m):
+        open_tag, inner = m.group(1), m.group(2)
+        txt = re.sub(r"<[^>]+>", "", inner).strip()
+        if re.fullmatch(r"[−\-–]\s?\d[\d.,]*\s?(%|pp)?", txt):
+            inner = f'<span class="delta delta-down"><span aria-hidden="true">▼ </span>{inner}</span>'
+        elif re.fullmatch(r"\+\s?\d[\d.,]*\s?(%|pp)?", txt):
+            inner = f'<span class="delta delta-up"><span aria-hidden="true">▲ </span>{inner}</span>'
+        elif re.fullmatch(r"P[0-3]", txt):
+            inner = pc.chip(txt, {"P0": "red", "P1": "red", "P2": "blue", "P3": "neutral"}[txt])
+        elif txt in ("High", "Medium", "Low"):
+            inner = pc.chip(txt, {"High": "red", "Medium": "orange", "Low": "neutral"}[txt])
+        return f"{open_tag}{inner}</td>"
+    body = re.sub(r"(<td[^>]*>)(.*?)</td>", cell, body, flags=re.S)
+    return body
+
+
+def insert_after(body, inserts):
+    """Insert HTML after the first block following a heading id (or right after the heading if key ends with '!')."""
+    for key, snippet in (inserts or {}).items():
+        snippet = "".join(snippet) if isinstance(snippet, (list, tuple)) else snippet
+        direct = key.endswith("!")
+        hid = key.rstrip("!")
+        m = re.search(r'<h[2-4] id="%s">.*?</h[2-4]>' % re.escape(hid), body, flags=re.S)
+        if not m:
+            print(f"  warning: heading id {hid!r} not found", file=sys.stderr)
+            continue
+        pos = m.end()
+        if not direct:
+            nxt = re.search(r"</(p|ul|ol|div|blockquote)>", body[pos:])
+            if nxt and not re.match(r"\s*<h[2-4]", body[pos:]):
+                pos += nxt.end()
+        body = body[:pos] + "\n" + snippet + "\n" + body[pos:]
+    return body
+
+
+PAGE_JS = """
+(function(){
+  var bar=document.querySelector('.progress'), top=document.querySelector('.to-top');
+  var links=[].slice.call(document.querySelectorAll('aside.toc a[href^="#"]'));
+  var heads=links.map(function(a){return document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));});
+  function onScroll(){
+    var h=document.documentElement, max=h.scrollHeight-h.clientHeight;
+    if(bar) bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';
+    if(top) top.classList.toggle('show', h.scrollTop>600);
+    var cur=-1; for(var i=0;i<heads.length;i++){ if(heads[i] && heads[i].getBoundingClientRect().top<120) cur=i; }
+    links.forEach(function(a,i){a.classList.toggle('active', i===cur);});
+  }
+  document.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  if(top) top.addEventListener('click', function(){window.scrollTo({top:0});});
+  var pb=document.querySelector('[data-print]'); if(pb) pb.addEventListener('click', function(){
+    document.querySelectorAll('details.data-view').forEach(function(d){d.open=true;}); window.print();});
+  var toc=document.querySelector('.toc details'); if(toc && window.matchMedia('(max-width: 960px)').matches) toc.open=false;
+})();
+"""
+
+
 def build(md_path, title, status, status_cls):
     src = open(os.path.join(ROOT, md_path), encoding="utf-8").read()
     src = re.sub(r"\A---\n.*?\n---\n", "", src, flags=re.S)  # drop YAML front matter
     src = re.sub(r"\A\s*#\s+[^\n]+\n", "", src)  # the header carries the title
+    # Python-Markdown needs a blank line before a list that follows a paragraph line.
+    src = re.sub(r"(?m)^((?![ \t]*(?:[-*+]|\d+\.)\s)(?![ \t]*[>|#])[^\n]*\S[^\n]*)\n(?=[ \t]{0,3}(?:[-*+]|\d+\.)\s)", r"\1\n\n", src)
     md = markdown.Markdown(
         extensions=["tables", "fenced_code", "sane_lists", "toc", "attr_list"],
-        extension_configs={"toc": {"toc_depth": "2-3", "permalink": False}},
+        extension_configs={"toc": {"toc_depth": "2", "permalink": False}},
     )
     body = md.convert(src)
     body = polish_tables(rewrite_links(body, md_path))
+    body = enhance(body)
+    extras = load_extras(md_path)
+    body = insert_after(body, extras.get("INSERT_AFTER"))
+    if extras.get("TAKEAWAYS"):
+        body = pc.takeaways(extras["TAKEAWAYS"]) + body
+    kpis = pc.kpi_strip(extras["KPIS"]) if extras.get("KPIS") else ""
     toc = md.toc
     here = os.path.dirname(md_path)
     css = rel(here, "assets/uagc-brand.css")
+    plan_css = rel(here, "assets/uagc-plan.css")
     hub = rel(here, "index.html")
     md_name = os.path.basename(md_path)
     page = f"""<!DOCTYPE html>
@@ -170,19 +209,26 @@ def build(md_path, title, status, status_cls):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)} | UAGC Strategic Intelligence</title>
 <meta name="description" content="{html.escape(title)}: University of Arizona Global Campus strategic intelligence, as of {AS_OF}.">
-<style>{PAGE_CSS}</style>
 <link rel="stylesheet" href="{css}">
+<link rel="stylesheet" href="{plan_css}">
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 <a class="skip" href="#content">Skip to content</a>
-<nav class="doc-nav" aria-label="Breadcrumb"><a href="{hub}">Strategic Intelligence Hub</a><span aria-hidden="true">›</span>{html.escape(title)}</nav>
+<nav class="doc-nav" aria-label="Breadcrumb">
+  <span class="crumbs"><a href="{hub}">Strategic Intelligence Hub</a><span class="sep" aria-hidden="true">›</span>{html.escape(title)}</span>
+  <button class="nav-btn" type="button" data-print>Print or save PDF</button>
+</nav>
 <header class="doc-header">
-  <p class="eyebrow">University of Arizona Global Campus</p>
-  <h1>{html.escape(title)} <span class="pill {status_cls}">{html.escape(status)}</span></h1>
-  <p class="meta">As of {AS_OF} · Internal working document</p>
+  <div class="doc-header-inner">
+    <p class="eyebrow">University of Arizona Global Campus</p>
+    <h1>{html.escape(title)}</h1>
+    <p class="meta"><span class="pill {status_cls}">{html.escape(status)}</span><span>As of {AS_OF}</span><span>Internal working document</span></p>
+  </div>
 </header>
+{kpis}
 <div class="layout">
-  <aside class="toc" aria-label="Contents"><h2>Contents</h2>{toc}</aside>
+  <aside class="toc" aria-label="Contents"><details open><summary>Contents</summary>{toc}</details></aside>
   <article id="content">
 {body}
   </article>
@@ -190,6 +236,8 @@ def build(md_path, title, status, status_cls):
 <footer class="doc-footer">
   Source: <a href="{REPO_BLOB}{md_path}">{html.escape(md_name)}</a> (the markdown is the source of truth) · As of {AS_OF} · Built with scripts/build_plan_pages.py · <a href="{hub}">Back to the hub</a>
 </footer>
+<button class="to-top" type="button" aria-label="Back to top">↑</button>
+<script>{PAGE_JS}</script>
 </body>
 </html>
 """
@@ -200,5 +248,9 @@ def build(md_path, title, status, status_cls):
 
 
 if __name__ == "__main__":
+    # Optional args: build only pages whose markdown name contains one of them.
+    wanted = sys.argv[1:]
     for doc in DOCS:
+        if wanted and not any(w.lower() in doc[0].lower() for w in wanted):
+            continue
         print("wrote", os.path.relpath(build(*doc), ROOT))

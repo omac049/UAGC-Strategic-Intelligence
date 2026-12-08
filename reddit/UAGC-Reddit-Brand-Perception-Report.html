@@ -8,21 +8,19 @@
     <title>UAGC Reddit Brand Perception Analysis</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" as="style">
     <style>
         :root {
-            --primary-color: #0066cc;
-            --primary-dark: #004499;
-            --primary-light: #3385d6;
-            --secondary-color: #f8f9fa;
-            --accent-color: #e74c3c;
-            --success-color: #27ae60;
-            --warning-color: #f39c12;
-            --info-color: #3498db;
-            --text-dark: #2c3e50;
-            --text-light: #6c757d;
-            --border-color: #e9ecef;
+            --primary-color: #0076A8;
+            --primary-dark: #05193C;
+            --primary-light: #0076A8;
+            --secondary-color: #F1F1F0;
+            --accent-color: #AB0520;
+            --success-color: #007D8A;
+            --warning-color: #EF9600;
+            --info-color: #0076A8;
+            --text-dark: #111111;
+            --text-light: #53565A;
+            --border-color: #D0D0CE;
             --shadow-light: rgba(0, 0, 0, 0.05);
             --shadow-medium: rgba(0, 0, 0, 0.08);
             --shadow-heavy: rgba(0, 0, 0, 0.12);
@@ -315,24 +313,24 @@
         .badge-positive {
             background: linear-gradient(135deg, var(--success-color), #2ecc71);
             color: white;
-            box-shadow: 0 2px 10px rgba(39, 174, 96, 0.3);
+            box-shadow: 0 2px 10px rgba(0,125,138, 0.3);
         }
 
         .badge-mixed {
             background: linear-gradient(135deg, var(--warning-color), #e67e22);
             color: white;
-            box-shadow: 0 2px 10px rgba(243, 156, 18, 0.3);
+            box-shadow: 0 2px 10px rgba(239,150,0, 0.3);
         }
 
         .badge-negative {
             background: linear-gradient(135deg, var(--accent-color), #c0392b);
             color: white;
-            box-shadow: 0 2px 10px rgba(231, 76, 60, 0.3);
+            box-shadow: 0 2px 10px rgba(171,5,32, 0.3);
         }
 
         /* Enhanced Recommendation Items */
         .recommendation-item {
-            background: linear-gradient(135deg, #f8f9fa, #ffffff);
+            background: linear-gradient(135deg, #F1F1F0, #ffffff);
             border-radius: var(--border-radius);
             padding: var(--spacing-lg);
             margin-bottom: var(--spacing-sm);
@@ -374,7 +372,7 @@
 
         /* Enhanced Quote Boxes */
         .quote-box {
-            background: linear-gradient(135deg, #f8f9fa, #ffffff);
+            background: linear-gradient(135deg, #F1F1F0, #ffffff);
             border-left: 4px solid var(--primary-color);
             padding: var(--spacing-sm);
             margin: var(--spacing-sm) 0;
@@ -404,7 +402,7 @@
             left: 0;
             z-index: 9999;
             transition: width var(--transition-medium);
-            box-shadow: 0 2px 10px rgba(0, 102, 204, 0.3);
+            box-shadow: 0 2px 10px rgba(0,118,168, 0.3);
         }
 
         /* Enhanced Sticky Navigation */
@@ -438,7 +436,7 @@
         }
 
         .insight-item:hover {
-            background-color: rgba(0, 102, 204, 0.05);
+            background-color: rgba(0,118,168, 0.05);
             transform: translateX(4px);
         }
 
@@ -501,7 +499,7 @@
 
         .wordcloud-tooltip {
             position: absolute;
-            background: rgba(33, 37, 41, 0.95);
+            background: rgba(17,17,17, 0.95);
             color: white;
             padding: 12px 16px;
             border-radius: 8px;
@@ -564,7 +562,7 @@
         }
 
         .wordcloud-tooltip .sentiment-positive { background-color: #51cf66; }
-        .wordcloud-tooltip .sentiment-negative { background-color: #ff6b6b; }
+        .wordcloud-tooltip .sentiment-negative { background-color: #AB0520; }
         .wordcloud-tooltip .sentiment-neutral { background-color: #868e96; }
 
         .wordcloud-tooltip .tooltip-trend {
@@ -576,7 +574,7 @@
         }
 
         .trend-up { color: #51cf66; }
-        .trend-down { color: #ff6b6b; }
+        .trend-down { color: #AB0520; }
         .trend-stable { color: #868e96; }
 
         /* Enhanced Button Styles */
@@ -651,7 +649,7 @@
 
         /* Enhanced Code Blocks */
         code {
-            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            background: linear-gradient(135deg, #F1F1F0, #D0D0CE);
             padding: 0.25rem 0.5rem;
             border-radius: 4px;
             font-family: 'Monaco', 'Menlo', 'Ubuntu Mono', monospace;
@@ -660,7 +658,7 @@
         }
 
         .code-block {
-            background: linear-gradient(135deg, #f8f9fa, #ffffff);
+            background: linear-gradient(135deg, #F1F1F0, #ffffff);
             padding: var(--spacing-sm);
             border-radius: var(--border-radius-small);
             border: 1px solid var(--border-color);
@@ -763,7 +761,7 @@
 
         /* Loading States */
         .loading-shimmer {
-            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background: linear-gradient(90deg, #F1F1F0 25%, #e0e0e0 50%, #F1F1F0 75%);
             background-size: 200% 100%;
             animation: shimmer 2s infinite;
         }
@@ -807,7 +805,7 @@
         /* High Contrast Mode Support */
         @media (prefers-contrast: high) {
             :root {
-                --primary-color: #0056b3;
+                --primary-color: #092E6C;
                 --text-dark: #000000;
                 --border-color: #666666;
             }
@@ -831,7 +829,7 @@
 
         /* Loading States */
         .loading-skeleton {
-            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background: linear-gradient(90deg, #F1F1F0 25%, #e0e0e0 50%, #F1F1F0 75%);
             background-size: 200% 100%;
             animation: loading-shimmer 1.5s infinite;
         }
@@ -865,8 +863,8 @@
         /* Error states */
         .error-state {
             color: var(--accent-color);
-            background: rgba(231, 76, 60, 0.1);
-            border: 1px solid rgba(231, 76, 60, 0.3);
+            background: rgba(171,5,32, 0.1);
+            border: 1px solid rgba(171,5,32, 0.3);
             border-radius: var(--border-radius-small);
             padding: var(--spacing-sm);
             text-align: center;
@@ -875,8 +873,8 @@
         /* Success states */
         .success-state {
             color: var(--success-color);
-            background: rgba(39, 174, 96, 0.1);
-            border: 1px solid rgba(39, 174, 96, 0.3);
+            background: rgba(0,125,138, 0.1);
+            border: 1px solid rgba(0,125,138, 0.3);
             border-radius: var(--border-radius-small);
             padding: var(--spacing-sm);
             text-align: center;
@@ -979,14 +977,17 @@
         }
 
         a[href^="#"]:not(.btn):not(.nav-link):not(.citation-link):hover {
-            background-color: rgba(26, 115, 232, 0.1);
+            background-color: rgba(0,118,168, 0.1);
             border-bottom-style: solid;
             padding: 0 2px;
             border-radius: 2px;
         }
     </style>
+    <link rel="stylesheet" href="../assets/uagc-brand.css">
 </head>
  <body>
+<div id="strategy-2027-banner" role="note" style="background:#F1F1F0;border-top:4px solid #AB0520;border-bottom:1px solid #D0D0CE;color:#111111;font:16px/24px 'Proxima Nova','Helvetica Neue',Helvetica,Arial,sans-serif;padding:16px 24px;position:relative;z-index:10000;"><strong>2025 reference (Dec 2026):</strong> This 2025 report is kept for reference. The UAGC brand is being retired in favor of the University of Arizona brand. Program names and numbers here are as of 2025; the catalog now has 57 programs (doctoral is DPS only; MPH is now MPS Community Health). See the <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Strategy-2027.md" style="color:#AB0520;font-weight:700;">2027 strategy</a>, the <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Domain-Migration-SEO-Plan.md" style="color:#AB0520;font-weight:700;">migration SEO plan</a>, or <a href="../index.html" style="color:#AB0520;font-weight:700;">the hub</a>.</div>
+
      <!-- Hub Navigation Breadcrumb -->
     <div style="background: #0C234B; color: white; padding: 0.75rem 2rem; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
         <div style="max-width: 1400px; margin: 0 auto; display: flex; align-items: center; gap: 1rem; font-size: 0.95rem;">
@@ -1261,71 +1262,71 @@
                                                 <div class="tooltip-trend"></div>
                                             </div>
                                             <div class="wordcloud-placeholder" style="max-width: 90%; text-align: center;">
-                                                <div class="wordcloud-demo" style="font-family: 'Inter', sans-serif; line-height: 1.3; color: #2c3e50; padding: 20px;">
+                                                <div class="wordcloud-demo" style="font-family: 'Inter', sans-serif; line-height: 1.3; color: #111111; padding: 20px;">
                                                     <!-- Tier 1: Most Prominent (UAGC Brand Core) -->
-                                                    <span class="wordcloud-term" data-frequency="127" data-positive="45" data-neutral="32" data-negative="23" data-trend="up" data-change="+15" style="font-size: 4.2rem; color: #1a73e8; font-weight: 700; margin: 0 20px;">UAGC</span>
-                                                    <span class="wordcloud-term" data-frequency="89" data-positive="68" data-neutral="24" data-negative="8" data-trend="up" data-change="+22" style="font-size: 3.2rem; color: #34a853; font-weight: 600; margin: 0 15px;">flexible</span>
-                                                    <span class="wordcloud-term" data-frequency="76" data-positive="12" data-neutral="25" data-negative="63" data-trend="down" data-change="-8" style="font-size: 2.8rem; color: #ea4335; font-weight: 500; margin: 0 12px;">ashford</span>
-                                                    <span class="wordcloud-term" data-frequency="94" data-positive="58" data-neutral="35" data-negative="7" data-trend="up" data-change="+18" style="font-size: 3.0rem; color: #fbbc04; font-weight: 600; margin: 0 15px;">online</span><br>
+                                                    <span class="wordcloud-term" data-frequency="127" data-positive="45" data-neutral="32" data-negative="23" data-trend="up" data-change="+15" style="font-size: 4.2rem; color: #0076A8; font-weight: 700; margin: 0 20px;">UAGC</span>
+                                                    <span class="wordcloud-term" data-frequency="89" data-positive="68" data-neutral="24" data-negative="8" data-trend="up" data-change="+22" style="font-size: 3.2rem; color: #007D8A; font-weight: 600; margin: 0 15px;">flexible</span>
+                                                    <span class="wordcloud-term" data-frequency="76" data-positive="12" data-neutral="25" data-negative="63" data-trend="down" data-change="-8" style="font-size: 2.8rem; color: #AB0520; font-weight: 500; margin: 0 12px;">ashford</span>
+                                                    <span class="wordcloud-term" data-frequency="94" data-positive="58" data-neutral="35" data-negative="7" data-trend="up" data-change="+18" style="font-size: 3.0rem; color: #EF9600; font-weight: 600; margin: 0 15px;">online</span><br>
                                                     
                                                     <!-- Tier 2: High Frequency Terms -->
-                                                    <span class="wordcloud-term" data-frequency="67" data-positive="52" data-neutral="41" data-negative="7" data-trend="stable" data-change="+2" style="font-size: 2.4rem; color: #1a73e8; font-weight: 500; margin: 0 10px;">arizona</span>
-                                                    <span class="wordcloud-term" data-frequency="72" data-positive="61" data-neutral="32" data-negative="7" data-trend="up" data-change="+12" style="font-size: 2.2rem; color: #9aa0a6; font-weight: 500; margin: 0 8px;">military</span>
-                                                    <span class="wordcloud-term" data-frequency="58" data-positive="74" data-neutral="20" data-negative="6" data-trend="up" data-change="+9" style="font-size: 2.1rem; color: #34a853; font-weight: 400; margin: 0 8px;">accredited</span>
-                                                    <span class="wordcloud-term" data-frequency="63" data-positive="18" data-neutral="42" data-negative="40" data-trend="down" data-change="-5" style="font-size: 2.3rem; color: #ea4335; font-weight: 500; margin: 0 10px;">legitimate</span>
-                                                    <span class="wordcloud-term" data-frequency="55" data-positive="65" data-neutral="28" data-negative="7" data-trend="up" data-change="+14" style="font-size: 1.9rem; color: #fbbc04; font-weight: 500; margin: 0 8px;">working</span><br>
+                                                    <span class="wordcloud-term" data-frequency="67" data-positive="52" data-neutral="41" data-negative="7" data-trend="stable" data-change="+2" style="font-size: 2.4rem; color: #0076A8; font-weight: 500; margin: 0 10px;">arizona</span>
+                                                    <span class="wordcloud-term" data-frequency="72" data-positive="61" data-neutral="32" data-negative="7" data-trend="up" data-change="+12" style="font-size: 2.2rem; color: #98A4AE; font-weight: 500; margin: 0 8px;">military</span>
+                                                    <span class="wordcloud-term" data-frequency="58" data-positive="74" data-neutral="20" data-negative="6" data-trend="up" data-change="+9" style="font-size: 2.1rem; color: #007D8A; font-weight: 400; margin: 0 8px;">accredited</span>
+                                                    <span class="wordcloud-term" data-frequency="63" data-positive="18" data-neutral="42" data-negative="40" data-trend="down" data-change="-5" style="font-size: 2.3rem; color: #AB0520; font-weight: 500; margin: 0 10px;">legitimate</span>
+                                                    <span class="wordcloud-term" data-frequency="55" data-positive="65" data-neutral="28" data-negative="7" data-trend="up" data-change="+14" style="font-size: 1.9rem; color: #EF9600; font-weight: 500; margin: 0 8px;">working</span><br>
                                                     
                                                     <!-- Tier 3: Competitor & Program Terms -->
-                                                    <span class="wordcloud-term" data-frequency="42" data-positive="35" data-neutral="45" data-negative="20" data-trend="stable" data-change="+1" style="font-size: 1.8rem; color: #9aa0a6; font-weight: 400; margin: 0 6px;">SNHU</span>
-                                                    <span class="wordcloud-term" data-frequency="48" data-positive="45" data-neutral="47" data-negative="8" data-trend="stable" data-change="+3" style="font-size: 1.7rem; color: #1a73e8; font-weight: 400; margin: 0 6px;">degree</span>
-                                                    <span class="wordcloud-term" data-frequency="51" data-positive="8" data-neutral="22" data-negative="70" data-trend="up" data-change="+11" style="font-size: 1.6rem; color: #ea4335; font-weight: 400; margin: 0 6px;">costs</span>
-                                                    <span class="wordcloud-term" data-frequency="44" data-positive="78" data-neutral="19" data-negative="3" data-trend="up" data-change="+16" style="font-size: 1.8rem; color: #34a853; font-weight: 400; margin: 0 6px;">transfer</span>
-                                                    <span class="wordcloud-term" data-frequency="39" data-positive="52" data-neutral="38" data-negative="10" data-trend="up" data-change="+7" style="font-size: 1.5rem; color: #fbbc04; font-weight: 400; margin: 0 5px;">MBA</span>
-                                                    <span class="wordcloud-term" data-frequency="37" data-positive="31" data-neutral="48" data-negative="21" data-trend="stable" data-change="-1" style="font-size: 1.7rem; color: #9aa0a6; font-weight: 400; margin: 0 6px;">WGU</span><br>
+                                                    <span class="wordcloud-term" data-frequency="42" data-positive="35" data-neutral="45" data-negative="20" data-trend="stable" data-change="+1" style="font-size: 1.8rem; color: #98A4AE; font-weight: 400; margin: 0 6px;">SNHU</span>
+                                                    <span class="wordcloud-term" data-frequency="48" data-positive="45" data-neutral="47" data-negative="8" data-trend="stable" data-change="+3" style="font-size: 1.7rem; color: #0076A8; font-weight: 400; margin: 0 6px;">degree</span>
+                                                    <span class="wordcloud-term" data-frequency="51" data-positive="8" data-neutral="22" data-negative="70" data-trend="up" data-change="+11" style="font-size: 1.6rem; color: #AB0520; font-weight: 400; margin: 0 6px;">costs</span>
+                                                    <span class="wordcloud-term" data-frequency="44" data-positive="78" data-neutral="19" data-negative="3" data-trend="up" data-change="+16" style="font-size: 1.8rem; color: #007D8A; font-weight: 400; margin: 0 6px;">transfer</span>
+                                                    <span class="wordcloud-term" data-frequency="39" data-positive="52" data-neutral="38" data-negative="10" data-trend="up" data-change="+7" style="font-size: 1.5rem; color: #EF9600; font-weight: 400; margin: 0 5px;">MBA</span>
+                                                    <span class="wordcloud-term" data-frequency="37" data-positive="31" data-neutral="48" data-negative="21" data-trend="stable" data-change="-1" style="font-size: 1.7rem; color: #98A4AE; font-weight: 400; margin: 0 6px;">WGU</span><br>
                                                     
                                                     <!-- Tier 4: Context & Experience Terms -->
-                                                    <span class="wordcloud-term" data-frequency="32" data-positive="58" data-neutral="35" data-negative="7" data-trend="up" data-change="+8" style="font-size: 1.4rem; color: #1a73e8; font-weight: 400; margin: 0 5px;">adults</span>
-                                                    <span class="wordcloud-term" data-frequency="29" data-positive="71" data-neutral="25" data-negative="4" data-trend="up" data-change="+12" style="font-size: 1.3rem; color: #34a853; font-weight: 300; margin: 0 4px;">credits</span>
-                                                    <span class="wordcloud-term" data-frequency="35" data-positive="12" data-neutral="28" data-negative="60" data-trend="up" data-change="+9" style="font-size: 1.5rem; color: #ea4335; font-weight: 400; margin: 0 5px;">tuition</span>
-                                                    <span class="wordcloud-term" data-frequency="26" data-positive="42" data-neutral="48" data-negative="10" data-trend="stable" data-change="+1" style="font-size: 1.2rem; color: #fbbc04; font-weight: 300; margin: 0 4px;">experience</span>
-                                                    <span class="wordcloud-term" data-frequency="31" data-positive="38" data-neutral="52" data-negative="10" data-trend="stable" data-change="-2" style="font-size: 1.4rem; color: #9aa0a6; font-weight: 300; margin: 0 4px;">professors</span>
-                                                    <span class="wordcloud-term" data-frequency="28" data-positive="48" data-neutral="42" data-negative="10" data-trend="stable" data-change="+3" style="font-size: 1.3rem; color: #1a73e8; font-weight: 300; margin: 0 4px;">programs</span><br>
+                                                    <span class="wordcloud-term" data-frequency="32" data-positive="58" data-neutral="35" data-negative="7" data-trend="up" data-change="+8" style="font-size: 1.4rem; color: #0076A8; font-weight: 400; margin: 0 5px;">adults</span>
+                                                    <span class="wordcloud-term" data-frequency="29" data-positive="71" data-neutral="25" data-negative="4" data-trend="up" data-change="+12" style="font-size: 1.3rem; color: #007D8A; font-weight: 300; margin: 0 4px;">credits</span>
+                                                    <span class="wordcloud-term" data-frequency="35" data-positive="12" data-neutral="28" data-negative="60" data-trend="up" data-change="+9" style="font-size: 1.5rem; color: #AB0520; font-weight: 400; margin: 0 5px;">tuition</span>
+                                                    <span class="wordcloud-term" data-frequency="26" data-positive="42" data-neutral="48" data-negative="10" data-trend="stable" data-change="+1" style="font-size: 1.2rem; color: #EF9600; font-weight: 300; margin: 0 4px;">experience</span>
+                                                    <span class="wordcloud-term" data-frequency="31" data-positive="38" data-neutral="52" data-negative="10" data-trend="stable" data-change="-2" style="font-size: 1.4rem; color: #98A4AE; font-weight: 300; margin: 0 4px;">professors</span>
+                                                    <span class="wordcloud-term" data-frequency="28" data-positive="48" data-neutral="42" data-negative="10" data-trend="stable" data-change="+3" style="font-size: 1.3rem; color: #0076A8; font-weight: 300; margin: 0 4px;">programs</span><br>
                                                     
                                                     <!-- Tier 5: Sentiment & Quality Terms -->
-                                                    <span class="wordcloud-term" data-frequency="24" data-positive="72" data-neutral="24" data-negative="4" data-trend="up" data-change="+6" style="font-size: 1.2rem; color: #34a853; font-weight: 300; margin: 0 3px;">convenient</span>
-                                                    <span class="wordcloud-term" data-frequency="22" data-positive="5" data-neutral="15" data-negative="80" data-trend="up" data-change="+8" style="font-size: 1.1rem; color: #ea4335; font-weight: 300; margin: 0 3px;">expensive</span>
-                                                    <span class="wordcloud-term" data-frequency="25" data-positive="62" data-neutral="31" data-negative="7" data-trend="up" data-change="+5" style="font-size: 1.3rem; color: #fbbc04; font-weight: 300; margin: 0 3px;">career</span>
-                                                    <span class="wordcloud-term" data-frequency="19" data-positive="48" data-neutral="44" data-negative="8" data-trend="stable" data-change="+2" style="font-size: 1.0rem; color: #9aa0a6; font-weight: 300; margin: 0 3px;">psychology</span>
-                                                    <span class="wordcloud-term" data-frequency="21" data-positive="68" data-neutral="28" data-negative="4" data-trend="stable" data-change="+1" style="font-size: 1.2rem; color: #1a73e8; font-weight: 300; margin: 0 3px;">regionally</span>
-                                                    <span class="wordcloud-term" data-frequency="20" data-positive="75" data-neutral="22" data-negative="3" data-trend="up" data-change="+4" style="font-size: 1.1rem; color: #34a853; font-weight: 300; margin: 0 3px;">supportive</span><br>
+                                                    <span class="wordcloud-term" data-frequency="24" data-positive="72" data-neutral="24" data-negative="4" data-trend="up" data-change="+6" style="font-size: 1.2rem; color: #007D8A; font-weight: 300; margin: 0 3px;">convenient</span>
+                                                    <span class="wordcloud-term" data-frequency="22" data-positive="5" data-neutral="15" data-negative="80" data-trend="up" data-change="+8" style="font-size: 1.1rem; color: #AB0520; font-weight: 300; margin: 0 3px;">expensive</span>
+                                                    <span class="wordcloud-term" data-frequency="25" data-positive="62" data-neutral="31" data-negative="7" data-trend="up" data-change="+5" style="font-size: 1.3rem; color: #EF9600; font-weight: 300; margin: 0 3px;">career</span>
+                                                    <span class="wordcloud-term" data-frequency="19" data-positive="48" data-neutral="44" data-negative="8" data-trend="stable" data-change="+2" style="font-size: 1.0rem; color: #98A4AE; font-weight: 300; margin: 0 3px;">psychology</span>
+                                                    <span class="wordcloud-term" data-frequency="21" data-positive="68" data-neutral="28" data-negative="4" data-trend="stable" data-change="+1" style="font-size: 1.2rem; color: #0076A8; font-weight: 300; margin: 0 3px;">regionally</span>
+                                                    <span class="wordcloud-term" data-frequency="20" data-positive="75" data-neutral="22" data-negative="3" data-trend="up" data-change="+4" style="font-size: 1.1rem; color: #007D8A; font-weight: 300; margin: 0 3px;">supportive</span><br>
                                                     
                                                     <!-- Tier 6: Specific Programs & Competitors -->
-                                                    <span style="font-size: 1.0rem; color: #ea4335; font-weight: 300; margin: 0 2px;">scam</span>
-                                                    <span style="font-size: 1.1rem; color: #fbbc04; font-weight: 300; margin: 0 3px;">education</span>
-                                                    <span style="font-size: 0.9rem; color: #9aa0a6; font-weight: 300; margin: 0 2px;">ASU</span>
-                                                    <span style="font-size: 1.0rem; color: #1a73e8; font-weight: 300; margin: 0 2px;">nursing</span>
-                                                    <span style="font-size: 0.95rem; color: #34a853; font-weight: 300; margin: 0 2px;">scheduling</span>
-                                                    <span style="font-size: 1.0rem; color: #ea4335; font-weight: 300; margin: 0 2px;">debt</span>
-                                                    <span style="font-size: 0.9rem; color: #fbbc04; font-weight: 300; margin: 0 2px;">employment</span><br>
+                                                    <span style="font-size: 1.0rem; color: #AB0520; font-weight: 300; margin: 0 2px;">scam</span>
+                                                    <span style="font-size: 1.1rem; color: #EF9600; font-weight: 300; margin: 0 3px;">education</span>
+                                                    <span style="font-size: 0.9rem; color: #98A4AE; font-weight: 300; margin: 0 2px;">ASU</span>
+                                                    <span style="font-size: 1.0rem; color: #0076A8; font-weight: 300; margin: 0 2px;">nursing</span>
+                                                    <span style="font-size: 0.95rem; color: #007D8A; font-weight: 300; margin: 0 2px;">scheduling</span>
+                                                    <span style="font-size: 1.0rem; color: #AB0520; font-weight: 300; margin: 0 2px;">debt</span>
+                                                    <span style="font-size: 0.9rem; color: #EF9600; font-weight: 300; margin: 0 2px;">employment</span><br>
                                                     
                                                     <!-- Tier 7: Additional Context Terms -->
-                                                    <span style="font-size: 0.85rem; color: #9aa0a6; font-weight: 300; margin: 0 2px;">bachelor</span>
-                                                    <span style="font-size: 0.9rem; color: #1a73e8; font-weight: 300; margin: 0 2px;">worth</span>
-                                                    <span style="font-size: 0.8rem; color: #34a853; font-weight: 300; margin: 0 2px;">accelerated</span>
-                                                    <span style="font-size: 0.85rem; color: #ea4335; font-weight: 300; margin: 0 2px;">reputation</span>
-                                                    <span style="font-size: 0.9rem; color: #fbbc04; font-weight: 300; margin: 0 2px;">business</span>
-                                                    <span style="font-size: 0.8rem; color: #9aa0a6; font-weight: 300; margin: 0 2px;">WSCUC</span>
-                                                    <span style="font-size: 0.85rem; color: #1a73e8; font-weight: 300; margin: 0 2px;">competency</span><br>
+                                                    <span style="font-size: 0.85rem; color: #98A4AE; font-weight: 300; margin: 0 2px;">bachelor</span>
+                                                    <span style="font-size: 0.9rem; color: #0076A8; font-weight: 300; margin: 0 2px;">worth</span>
+                                                    <span style="font-size: 0.8rem; color: #007D8A; font-weight: 300; margin: 0 2px;">accelerated</span>
+                                                    <span style="font-size: 0.85rem; color: #AB0520; font-weight: 300; margin: 0 2px;">reputation</span>
+                                                    <span style="font-size: 0.9rem; color: #EF9600; font-weight: 300; margin: 0 2px;">business</span>
+                                                    <span style="font-size: 0.8rem; color: #98A4AE; font-weight: 300; margin: 0 2px;">WSCUC</span>
+                                                    <span style="font-size: 0.85rem; color: #0076A8; font-weight: 300; margin: 0 2px;">competency</span><br>
                                                     
                                                     <!-- Tier 8: Long-tail Terms -->
-                                                    <span style="font-size: 0.75rem; color: #34a853; font-weight: 300; margin: 0 1px;">affordable</span>
-                                                    <span style="font-size: 0.8rem; color: #ea4335; font-weight: 300; margin: 0 2px;">predatory</span>
-                                                    <span style="font-size: 0.75rem; color: #fbbc04; font-weight: 300; margin: 0 1px;">GI-bill</span>
-                                                    <span style="font-size: 0.7rem; color: #9aa0a6; font-weight: 300; margin: 0 1px;">masters</span>
-                                                    <span style="font-size: 0.75rem; color: #1a73e8; font-weight: 300; margin: 0 1px;">veterans</span>
-                                                    <span style="font-size: 0.8rem; color: #34a853; font-weight: 300; margin: 0 1px;">outcomes</span>
-                                                    <span style="font-size: 0.7rem; color: #ea4335; font-weight: 300; margin: 0 1px;">closure</span>
-                                                    <span style="font-size: 0.75rem; color: #fbbc04; font-weight: 300; margin: 0 1px;">coursework</span>
+                                                    <span style="font-size: 0.75rem; color: #007D8A; font-weight: 300; margin: 0 1px;">affordable</span>
+                                                    <span style="font-size: 0.8rem; color: #AB0520; font-weight: 300; margin: 0 2px;">predatory</span>
+                                                    <span style="font-size: 0.75rem; color: #EF9600; font-weight: 300; margin: 0 1px;">GI-bill</span>
+                                                    <span style="font-size: 0.7rem; color: #98A4AE; font-weight: 300; margin: 0 1px;">masters</span>
+                                                    <span style="font-size: 0.75rem; color: #0076A8; font-weight: 300; margin: 0 1px;">veterans</span>
+                                                    <span style="font-size: 0.8rem; color: #007D8A; font-weight: 300; margin: 0 1px;">outcomes</span>
+                                                    <span style="font-size: 0.7rem; color: #AB0520; font-weight: 300; margin: 0 1px;">closure</span>
+                                                    <span style="font-size: 0.75rem; color: #EF9600; font-weight: 300; margin: 0 1px;">coursework</span>
                                                 </div>
                                                 <div class="mt-3">
                                                     <small class="text-muted">Generated from 2,500+ Reddit discussions • 8 tiers of frequency • Last 24 months</small>
@@ -2604,14 +2605,14 @@
                      datasets: [{
                          data: [32, 45, 23],
                          backgroundColor: [
-                             'rgba(39, 174, 96, 0.8)',
-                             'rgba(243, 156, 18, 0.8)',
-                             'rgba(231, 76, 60, 0.8)'
+                             'rgba(0,125,138, 0.8)',
+                             'rgba(239,150,0, 0.8)',
+                             'rgba(171,5,32, 0.8)'
                          ],
                          borderColor: [
-                             'rgba(39, 174, 96, 1)',
-                             'rgba(243, 156, 18, 1)',
-                             'rgba(231, 76, 60, 1)'
+                             'rgba(0,125,138, 1)',
+                             'rgba(239,150,0, 1)',
+                             'rgba(171,5,32, 1)'
                          ],
                          borderWidth: 2,
                          hoverOffset: 10
@@ -2678,20 +2679,20 @@
                          label: 'Reddit Mentions (Last 24 Months)',
                          data: [100, 280, 195, 160, 85, 45],
                          backgroundColor: [
-                             'rgba(0, 102, 204, 0.8)',
-                             'rgba(52, 152, 219, 0.8)',
-                             'rgba(155, 89, 182, 0.8)',
-                             'rgba(230, 126, 34, 0.8)',
-                             'rgba(26, 188, 156, 0.8)',
-                             'rgba(241, 196, 15, 0.8)'
+                             'rgba(0,118,168, 0.8)',
+                             'rgba(0,118,168, 0.8)',
+                             'rgba(9,46,108, 0.8)',
+                             'rgba(239,150,0, 0.8)',
+                             'rgba(0,125,138, 0.8)',
+                             'rgba(239,150,0, 0.8)'
                          ],
                          borderColor: [
-                             'rgba(0, 102, 204, 1)',
-                             'rgba(52, 152, 219, 1)',
-                             'rgba(155, 89, 182, 1)',
-                             'rgba(230, 126, 34, 1)',
-                             'rgba(26, 188, 156, 1)',
-                             'rgba(241, 196, 15, 1)'
+                             'rgba(0,118,168, 1)',
+                             'rgba(0,118,168, 1)',
+                             'rgba(9,46,108, 1)',
+                             'rgba(239,150,0, 1)',
+                             'rgba(0,125,138, 1)',
+                             'rgba(239,150,0, 1)'
                          ],
                          borderWidth: 2,
                          borderRadius: 4

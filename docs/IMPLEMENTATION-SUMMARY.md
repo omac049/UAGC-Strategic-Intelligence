@@ -1,5 +1,7 @@
 # 📋 Organization Project - Implementation Summary
 
+> **Archived (Dec 2026):** summary of the October 2025 hub reorganization. See the [README](../README.md) for the current layout.
+
 **Created:** October 23, 2025  
 **Project:** UAGC Strategic Intelligence Organization & Integration  
 **Status:** 🟢 Planning Complete - Ready for Implementation

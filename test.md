@@ -1,3 +1,5 @@
+> **Archived (Dec 2026):** 2025 analysis of the June 2025 RFI quick-win changes, kept for reference. Current strategy: [UAGC-Strategy-2027.md](UAGC-Strategy-2027.md).
+
 Impact of FY25 RFI Quick‑win Changes on UAGC Degree‑Program Pages
 Background
 UAGC rolled out a series of “just‑do‑it” (JDI) enhancements to the Request‑for‑Information (RFI) funnel on 12 June 2025. The main changes were:

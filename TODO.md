@@ -1,5 +1,7 @@
 # 🎯 UAGC Strategic Intelligence - Organization & Integration TODO
 
+> **Archived (Dec 2026):** this October 2025 hub-reorganization plan is done or out of date. For current work see [UAGC-Strategy-2027.md](UAGC-Strategy-2027.md) and the [README](README.md).
+
 **Document Purpose:** Comprehensive organizational strategy to centralize all UAGC strategic intelligence projects and create a unified discovery system.
 
 **Last Updated:** October 23, 2025  

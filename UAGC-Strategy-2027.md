@@ -1,10 +1,10 @@
 # UAGC Unified Digital & Content Strategy 2027
 
-> **Status:** DRAFT skeleton (Dec 2026). Consolidates and replaces three earlier documents:
+> **Status:** Draft for review (Dec 8, 2026). Consolidates and replaces three earlier documents:
 > [Strategic-Content-Roadmap-2025.md](Strategic-Content-Roadmap-2025.md),
 > [UAGC-Content-Strategy-Priority-List.md](UAGC-Content-Strategy-Priority-List.md), and
 > [Content-Strategy_2026_Roadmap.pdf](Content-Strategy_2026_Roadmap.pdf).
-> Sections marked `TODO(...)` are waiting on research that is in progress.
+> Numeric 2027 targets wait on a fresh Search Console export (see 2.1 and 6.1).
 
 ---
 
@@ -16,7 +16,11 @@ The 2025 plan aimed to turn huge search visibility into clicks with about 23 new
 
 **Current state (Dec 2026):** ~156K organic visits/mo (Semrush est.), 40K ranking keywords, 93% of them showing an AI Overview; program pages holding at ~6.9K visits/mo; 7.2% of visits reach the RFI thank-you page.
 
-**2027 goals:** `TODO(metrics)` (targets reset from measured growth, not carried over from 2025)
+**2027 goals:**
+1. **Migrate without losing the business:** move uagc.edu to the Arizona brand with clean redirects and recover non-brand organic traffic to the pre-migration level by month 6 after cutover.
+2. **Stop the organic decline:** get the program pages and new degrees ranking, starting with the P1 and P2 programs in 4.2.
+3. **Fill the editorial gap:** stand up the content hub, SME bylines and AI-answer visibility work that Groundwork did not cover.
+4. **Measure honestly:** one documented GSC baseline in Q1, with numeric targets set from it (6.1).
 
 ---
 
@@ -106,7 +110,12 @@ The sync also shows about 24 programs added and 21 dropped versus the earlier pr
 - The blog's doctoral list still shows EdD and PhD; only the DPS exists.
 - Content-hub posts ("What can I do with an X degree", "X vs Y") for retired or renamed degrees need redirects or rewrites, and new programs need new hub posts. Blog URL inventory still to do.
 
-`TODO(degrees)`: confirmed program-by-program gap list from the degree research.
+**Confirmed against live uagc.edu (Dec 8, 2026):** the live catalog matches these 57 programs, plus the Post-Bacc Teaching Certificate. Full list: `strategy-refresh/degree-gap-list.md` in project files.
+- **None of the 57 programs has a content plan** in the old strategy docs, including the 10 launched or renamed since summer 2025.
+- **Doctoral is now DPS only** (four specializations, next start Jan 12, 2027). Every PhD and the PsyD is gone, but the top blog page ("PhD vs doctorate", 5K clicks, 714K impressions) still points to PhD programs.
+- **Broken live URLs:** /masters/public-health (MPH) and /bachelors/sociology both return 403. They need 301s to Community Health and Applied Social Science.
+- **Stale counts on uagc.edu:** listing pages say "29" bachelor's and "17" master's programs.
+- **Top new or renamed programs by leads (Oct 2025–Mar 2026):** BA Applied Psychology (8,571 leads), BA Leadership (3,276), BA Health and Wellness (3,095), BA Applied Liberal Arts (2,212). BA Supply Chain Management has the best conversion of the relaunches (746 leads, 33 enrollments). BA Sociology is retired but still drew 1,519 leads.
 
 ### 2.4 Brand and domain migration: uagc.edu to the Arizona brand
 UAGC is being retired as a brand and relaunched under the University of Arizona brand, with uagc.edu content moving to an Arizona domain or subdomain. This reshapes the whole strategy: brand-confusion content from 2025 (for example the "University of Arizona vs. UAGC" explainer) becomes migration messaging, and every content and SEO target below has to survive the move.
@@ -139,9 +148,9 @@ Carried forward from the 2026 proposal, with the 2025 funnel model mapped onto t
 
 | Pillar | Goal | Funnel stage | Carried from |
 |---|---|---|---|
-| 1. Authority | SME/faculty articles and research that set UAGC apart from generic AI content | Discovery | 2026 PDF, 2025 Tier 1 research studies |
+| 1. Authority and AI answer visibility | SME/faculty bylines, original research and consistent brand facts so search engines and AI answer engines cite us (93% of our keywords now show an AI Overview) | Discovery | 2026 PDF, 2025 Tier 1 research studies, growth check |
 | 2. Competitive clarity | Win comparison shoppers (Arizona brand transition, competitor and accreditation comparisons) | Research | 2025 roadmap Sprint 1 |
-| 3. Program discoverability | Every degree has complete, current pages plus "What can I do with…" and "X vs Y" hub content | Research / Decision | 2026 content hub project, `TODO(degrees)` |
+| 3. Program discoverability | Every one of the 57 degrees has a current page plus "What can I do with…" and "X vs Y" hub content, prioritized P1–P3 (4.2) | Research / Decision | 2026 content hub project, degree gap list |
 | 4. Conversion paths | Application guide, start dates, financial aid tools, RFI flow | Decision | 2025 Sprint 3 |
 | 5. Humanize the brand | Student and faculty stories, one story to many assets | All | 2025 humanization, 2026 PDF |
 | 6. Rich media and reach | Webinars, video, media refresh, newsletter, social, partners | Discovery | 2026 PDF |
@@ -200,21 +209,41 @@ Status from the Groundwork map (Dec 8, 2026). "Module" means the idea now lives 
 | Blog redesign | **Built** (TOC, contextual CTA, program filter, related articles) |
 | Personalization | **Built** (persona paths, personalized thank-you page, channel variants) |
 
-### 4.2 Degree program gaps
-`TODO(degrees)`
+### 4.2 Degree program content plan
+Priority by lead volume, organic traffic at risk, and how new the program is.
+
+| Priority | Program | Content to create or fix |
+|---|---|---|
+| **P1** | MPS Community Health (replaces MPH) | 301 from MPH URL; "MPH vs MPS in Community Health"; "What can you do with a community health master's" |
+| **P1** | BA Applied Psychology | "Applied psychology vs psychology degree"; "What can you do with an applied psychology degree"; path to MA Psychology; add career/salary data; update title/meta |
+| **P1** | DPS Organizational Leadership | Refresh "PhD vs doctorate" to lead to the DPS; "DPS vs PhD vs EdD"; "What is a Doctor of Professional Studies"; one page per specialization; fix blog doctoral list |
+| **P1** | BA Sociology (retired) | 301 to Applied Social Science; redirect or rewrite sociology hub posts |
+| **P2** | MPS Leadership | "MPS vs MBA vs MA Org Management" (AI-ready leadership angle) |
+| **P2** | BA Leadership | "Leadership vs business administration degree"; explain the rename |
+| **P2** | BA Supply Chain Management | "What can you do with a supply chain degree"; "Supply chain vs operations management" |
+| **P2** | BA Health and Wellness | "Health and wellness degree careers"; "Health and wellness vs health care administration" |
+| **P2** | BA Business Economics, BA Communication Studies | One "What can you do with…" each; "Economics vs finance degree" |
+| **P2** | MA Teaching and Learning with Technology | "MATLT vs MS Instructional Design & Technology" |
+| **P2** | BA Applied Liberal Arts, BA Applied Social Science | What "applied" means; degree-completion angle for transfer students |
+| **P3** | BA Business Admin, BA Health Care Admin, BA Social & Criminal Justice, BA Homeland Security, BS Cyber, AA Business, AA Early Childhood Ed, MA Health Care Admin, MS Criminal Justice | High leads, weak organic (avg. position 45–60): one "What can you do with…" and one "X vs Y" piece each |
+| **P3** | Associate programs (now 60 credits) | Refresh "how long is an associate degree" content |
+
+**Data fixes in Groundwork before launch:** 7 wrong program links in `program-data.ts` (BS Nursing, BA Homeland Security, MBA, MISM, MPS Community Health, Master of Accountancy, BA Social & Criminal Justice); "Master of Public Health" still in the RFI form; "Business Leadership" still in hub data; Lightcast embeds missing for 7 new or renamed programs and still listing retired ones; Post-Bacc Teaching Certificate missing from the explorer (it has one of the best program CTRs, 1.35%).
+
+**Still to verify:** blog URLs for retired degrees (needs a fresh blog sitemap crawl); credits and length for MPS Community Health and MPS Leadership.
 
 ---
 
 ## 5. 2027 roadmap
 
-`TODO`: quarterly plan built after sections 2 and 4 are filled in. Keep the 30-day sprint cadence from 2025 inside each quarter.
+Keep the 30-day sprint cadence inside each quarter. The migration timeline (about 6 months from decision to cutover) sets the shape of the year; if the cutover date moves, shift Q3 and Q4 with it.
 
 | Quarter | Focus | Key deliverables |
 |---|---|---|
-| Q1 2027 | | |
-| Q2 2027 | | |
-| Q3 2027 | | |
-| Q4 2027 | | |
+| **Q1 2027** | Fix, measure, decide | GSC exports (whole site + /online-degrees/) and one documented baseline. P1 degree fixes: MPH and Sociology 301s, PhD vs doctorate refresh to DPS, Applied Psychology content. Correct tuition, aid and transfer facts across Groundwork copy. Read the A/B test scorecard (early Jan) and pick winning templates. Confirm migration destination; start URL inventory and benchmarks. Investigate the Dec 2025 and May 2026 traffic drops. |
+| **Q2 2027** | Build for the new brand | P2 content for new programs (MPS Leadership, BA Leadership, Supply Chain, Health and Wellness, MATLT, Business Economics, Communication Studies). Launch SME byline program with faculty Person schema. Full redirect map, dual-brand messaging and new-domain GSC/analytics ready. Drupal build of winning Groundwork templates. Decide newsletter ESP. |
+| **Q3 2027** | Migrate (target window, if decision lands in Q1) | Staged cutover with one-hop 301s and Change of Address for every subdomain. Move content 1:1; no redesign on cutover day. Daily monitoring and rollback plan. Pause net-new content launches during cutover weeks. |
+| **Q4 2027** | Recover and grow | Post-migration fixes and recovery (expect a 10–30% non-brand dip for 2–4 months). P3 content-hub pieces for high-lead, low-ranking programs. First research publication and webinar pilot. Plan the program-page consolidation that was held back from cutover. |
 
 ---
 
@@ -223,7 +252,7 @@ Status from the Groundwork map (Dec 8, 2026). "Module" means the idea now lives 
 KPIs by funnel stage (carried from the 2025 roadmap): discovery (organic traffic, branded search, backlinks, rankings), research (comparison and program page traffic, engagement, assisted conversions), decision (application starts and completions, RFIs, advisor bookings, enrollments).
 
 ### 6.1 Targets
-`TODO`: set 2027 targets once a same-scope GSC baseline exists (2.1). Constraints the targets must respect:
+Set numeric 2027 targets once a same-scope GSC baseline exists (2.1). Constraints the targets must respect:
 - **Migration dip:** allow a 10–30% non-brand organic dip for 2–4 months after cutover, recovering by month 6.
 - **Brand decline:** about 62% of top-query clicks are branded ("uagc", "university of arizona global campus", "ashford"). That demand will fall as the name retires. Track new-brand capture of that intent, not "uagc" traffic.
 - **Measure from the new property:** set up GSC and analytics for the new domain before cutover and report old + new combined through the transition.
@@ -243,4 +272,6 @@ KPIs by funnel stage (carried from the 2025 roadmap): discovery (organic traffic
 ## 8. Open questions
 - Referral/syndication partners: do we have any? (open since the 2026 proposal)
 - Blog redesign: status of the Dentsu tactical plan
-- Newsletter: launched or still TBD?
+- Newsletter: launched or still TBD? (Groundwork has a module; ESP undecided)
+- Migration destination: dedicated arizona.edu subdomain (assumed), online.arizona.edu, or a www.arizona.edu subfolder?
+- Brand and AI brand-building skills: to be folded into pillars 1 and 5 once located

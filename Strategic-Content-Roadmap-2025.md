@@ -1,4 +1,6 @@
 # UAGC Strategic Content Roadmap 2025
+
+> **Superseded (Dec 2026):** see [UAGC-Strategy-2027.md](UAGC-Strategy-2027.md) for the current strategy.
 ## Building the Content Machine for 15K-25K Monthly Clicks
 
 > **📋 Note**: This roadmap organizes and operationalizes the detailed content recommendations from the [UAGC SEO/CRO Audit](seo-cro-audit-uagc.html). For complete keyword research, audience targeting, and implementation specifications, reference the source audit document.

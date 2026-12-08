@@ -1,4 +1,6 @@
 # UAGC Content Strategy Priority List
+
+> **Superseded (Dec 2026):** see [UAGC-Strategy-2027.md](UAGC-Strategy-2027.md) for the current strategy.
 ## Based on Part 4: Content Strategy Analysis from SEO-CRO Audit
 
 ---

@@ -13,29 +13,32 @@ This is your ONE-STOP hub for finding all strategic intelligence.
 
 ---
 
-## 🗺️ Current Project Map
+## 🗺️ Current Project Map (Dec 2026)
 
 ```
-🏠 CENTRAL HUB
-    └─ Strategic Intelligence Portal
-       ├─ 📊 Strategic Reports
-       ├─ 📚 Documentation  
-       └─ 📈 Data & Analytics
+🧭 CURRENT STRATEGY
+    ├─ UAGC Strategy 2027 → /UAGC-Strategy-2027.md
+    └─ Domain Migration SEO Plan → /UAGC-Domain-Migration-SEO-Plan.md
 
-📊 STRATEGIC REPORTS
-    ├─ SEO/CRO Audit → /seo-cro-audit-uagc.html
+🔬 RESEARCH (Dec 2026)
+    ├─ Growth check 2025 vs 2026 → /research/2026-12/growth-check-2025-vs-2026.md
+    ├─ Degree catalog gap list → /research/2026-12/degree-gap-list.md
+    └─ Project Groundwork map → /research/2026-12/weblayout-project-map.md
+
+📊 REPORTS (reference)
+    ├─ SEO/CRO Audit (superseded) → /seo-cro-audit-uagc.html
     ├─ Zero-Click Analysis → https://omac049.github.io/seo-zero-click/
     ├─ SEO QBR Dashboard → https://omac049.github.io/uagc_seo_cro_qbr/
     ├─ Reddit Brand Analysis → /reddit/
     ├─ Reputation Management → /Reputation management/
-    └─ Personalization Framework → /cookie/
+    ├─ Personalization Framework → /cookie/
+    └─ Federal Aid Changes 2025 (archived) → /Discovery-Awareness/
 
 📚 DOCUMENTATION
     └─ DX Team Hub → https://omac049.github.io/uagc-dx-documentation/
 
-📈 DATA & ANALYTICS
-    ├─ Search Console Data → /data/*.csv
-    └─ Performance Metrics → Various CSV files
+🗄️ ARCHIVE
+    └─ 2025 roadmap, 2025 priority list, 2026 PDF, Search Console CSVs (Jul 2024–Jul 2025)
 ```
 
 ---
@@ -46,6 +49,9 @@ This is your ONE-STOP hub for finding all strategic intelligence.
 
 | **What You Need** | **Where to Look** |
 |-------------------|-------------------|
+| Current strategy and 2027 roadmap | UAGC-Strategy-2027.md |
+| uagc.edu → University of Arizona move | UAGC-Domain-Migration-SEO-Plan.md |
+| Current program list, renames, broken URLs | research/2026-12/degree-gap-list.md |
 | SEO performance data | SEO/CRO Audit or QBR Dashboard |
 | Blog traffic decline info | Zero-Click Analysis Report |
 | Brand reputation status | Reputation Management folder |
@@ -55,7 +61,7 @@ This is your ONE-STOP hub for finding all strategic intelligence.
 
 ### 📝 Need to Add New Content?
 
-1. **Read:** `TODO.md` (comprehensive guide)
+1. **Read:** the "Updating this hub" section of the README
 2. **Follow:** Naming conventions section
 3. **Use:** Templates (to be created in Week 3)
 4. **Update:** Central hub index
@@ -80,28 +86,19 @@ See also:
 
 ## 📊 Project Status Overview
 
-| **Project** | **Status** | **Last Updated** | **Priority** |
-|-------------|------------|------------------|--------------|
-| Central Hub | 🔴 Needs Creation | - | P0 Critical |
-| SEO/CRO Audit | ✅ Live | Oct 2025 | Active |
-| Zero-Click Report | ✅ Live | Oct 2025 | Active |
-| QBR Dashboard | ✅ Live | Q3 2025 | Quarterly |
-| Reddit Analysis | ✅ Live | 2025 | Active |
-| Reputation Mgmt | ✅ Live | 2025 | Active |
-| Personalization | ✅ Live | 2025 | Active |
-| DX Documentation | ✅ Live | Updated regularly | Active |
-
----
-
-## 🎯 Immediate Action Items (Week 1)
-
-- [ ] Create unified central hub (index.html)
-- [ ] Add navigation to existing reports
-- [ ] Create project directory
-- [ ] Test all cross-links
-- [ ] Deploy to GitHub Pages
-
-**See `TODO.md` for full implementation plan.**
+| **Project** | **Status** | **Last Updated** |
+|-------------|------------|------------------|
+| UAGC Strategy 2027 | 🟢 Current | Dec 2026 |
+| Domain Migration SEO Plan | 🟢 Current | Dec 2026 |
+| Central Hub | ✅ Live | Dec 2026 |
+| SEO/CRO Audit | 🟡 Superseded (baseline retired) | Jul 2025 |
+| Zero-Click Report | ⚪ Reference | Oct 2025 |
+| QBR Dashboard | ⚪ Reference | Q3 2025 |
+| Reddit Analysis | ⚪ Reference | 2025 |
+| Reputation Mgmt | ⚪ Reference | Feb 2026 |
+| Personalization | ⚪ Reference (absorbed into Groundwork) | 2025 |
+| Federal Aid Changes 2025 | 🗄️ Archived | 2025 |
+| DX Documentation | ✅ Live | Updated regularly |
 
 ---
 
@@ -139,23 +136,14 @@ See also:
 ## 💡 Pro Tips
 
 1. **Bookmark the Hub:** https://omac049.github.io/UAGC-Strategic-Intelligence/
-2. **Use Search:** Once implemented, search will find everything
+2. **Use Search:** the hub search box finds every listed document
 3. **Check Cross-References:** Related reports are linked
 4. **Follow Naming Conventions:** Makes finding things easier
-5. **Read TODO.md:** Comprehensive organization guide
+5. **Start with the 2027 strategy:** UAGC-Strategy-2027.md
 
 ---
 
-## 🚧 Coming Soon
-
-- **Interactive Dashboard** - Real-time metrics across all projects
-- **Search Functionality** - Find any document instantly
-- **Automated Updates** - GitHub Actions for deployment
-- **Mobile Optimization** - Better experience on phones/tablets
-
----
-
-**Last Updated:** October 23, 2025  
-**Quick Help:** See `TODO.md` for detailed guidance  
+**Last Updated:** December 8, 2026  
+**Quick Help:** See the [README](README.md)  
 **Questions:** Contact Omar via Slack @omar
 

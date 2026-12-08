@@ -1,5 +1,7 @@
 # 🎨 Central Hub Mockup & Design Specification
 
+> **Archived (Dec 2026):** design spec for the October 2025 hub. The live hub now leads with the 2027 strategy; see the [README](../README.md).
+
 **Purpose:** Visual design and functional specification for the unified UAGC Strategic Intelligence Hub
 
 **Target File:** `index.html` (to replace current version)  

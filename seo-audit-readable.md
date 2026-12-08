@@ -1,5 +1,7 @@
 # 📊 SEO & CRO Audit for Top UAGC Program Pages
 
+> **Superseded (Dec 2026):** 2025 audit summary kept for reference. Program names and numbers are as of 2025. Current strategy: [UAGC-Strategy-2027.md](UAGC-Strategy-2027.md).
+
 ## 🎯 Executive Overview 
 
 This comprehensive audit analyzes the **top 10 UAGC program pages** (by GA4 12-month traffic) for search performance and conversion optimization opportunities. 

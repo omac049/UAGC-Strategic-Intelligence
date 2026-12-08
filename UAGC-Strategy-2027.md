@@ -27,7 +27,7 @@ The 2025 plan aimed to turn huge search visibility into clicks with about 23 new
 ## 2. What changed since 2025
 
 ### 2.1 Scorecard: 2025 plan vs. what happened
-Source: growth check, Dec 8, 2026 (`growth-check/then-vs-now-2025-vs-2026.md` in project files): Semrush US monthly, Contentsquare Sep 7–Dec 7 2026, and GSC/lead data from Groundwork (through Apr 2026).
+Source: growth check, Dec 8, 2026 ([research/2026-12/growth-check-2025-vs-2026.md](research/2026-12/growth-check-2025-vs-2026.md)): Semrush US monthly, Contentsquare Sep 7–Dec 7 2026, and GSC/lead data from Groundwork (through Apr 2026).
 
 **Headline: organic search shrank, it didn't grow.**
 
@@ -67,7 +67,7 @@ Source: growth check, Dec 8, 2026 (`growth-check/then-vs-now-2025-vs-2026.md` in
 **To close the gap:** export 16 months of GSC Performance data twice (whole site, and filtered to /online-degrees/) and set one documented baseline for 2027.
 
 ### 2.2 What the 2025 roadmap turned into: Project Groundwork
-Source: [brainstorming-weblayout](https://github.com/omac049/brainstorming-weblayout) ("Project Groundwork"), commit bb6fb64, Dec 8, 2026. Full map: `strategy-refresh/weblayout-project-map.md` in project files.
+Source: [brainstorming-weblayout](https://github.com/omac049/brainstorming-weblayout) ("Project Groundwork"), commit bb6fb64, Dec 8, 2026. Full map: [research/2026-12/weblayout-project-map.md](research/2026-12/weblayout-project-map.md).
 
 The 2025 plan was an SEO content machine (about 23 standalone articles, studies and tools). The 2026 PDF was a set of editorial programs. Groundwork went a third way: a **conversion and landing-page redesign** built on analytics.
 
@@ -110,7 +110,7 @@ The sync also shows about 24 programs added and 21 dropped versus the earlier pr
 - The blog's doctoral list still shows EdD and PhD; only the DPS exists.
 - Content-hub posts ("What can I do with an X degree", "X vs Y") for retired or renamed degrees need redirects or rewrites, and new programs need new hub posts. Blog URL inventory still to do.
 
-**Confirmed against live uagc.edu (Dec 8, 2026):** the live catalog matches these 57 programs, plus the Post-Bacc Teaching Certificate. Full list: `strategy-refresh/degree-gap-list.md` in project files.
+**Confirmed against live uagc.edu (Dec 8, 2026):** the live catalog matches these 57 programs, plus the Post-Bacc Teaching Certificate. Full list: [research/2026-12/degree-gap-list.md](research/2026-12/degree-gap-list.md).
 - **None of the 57 programs has a content plan** in the old strategy docs, including the 10 launched or renamed since summer 2025.
 - **Doctoral is now DPS only** (four specializations, next start Jan 12, 2027). Every PhD and the PsyD is gone, but the top blog page ("PhD vs doctorate", 5K clicks, 714K impressions) still points to PhD programs.
 - **Broken live URLs:** /masters/public-health (MPH) and /bachelors/sociology both return 403. They need 301s to Community Health and Applied Social Science.

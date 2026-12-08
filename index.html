@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UAGC Strategic Intelligence Hub - Central Command Center</title>
-    <meta name="description" content="Unified hub for all UAGC strategic intelligence projects, reports, and documentation. Find SEO audits, market research, brand analysis, and team resources in one place.">
+    <title>UAGC Strategic Intelligence Hub - 2027 Strategy</title>
+    <meta name="description" content="Hub for the UAGC 2027 digital and content strategy, the uagc.edu to University of Arizona migration SEO plan, supporting research and archived 2025 reports.">
     
     <!-- Fonts & Icons -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -1001,6 +1001,33 @@
                 page-break-inside: avoid;
             }
         }
+
+        /* Status variants (Dec 2026 refresh) */
+        .card-status.status-current { background: var(--arizona-blue); color: white; }
+        .card-status.status-current::before { background: var(--success-green-light); animation: pulse-dot 2s ease-in-out infinite; }
+        .card-status.status-research { background: var(--info-blue); color: white; }
+        .card-status.status-research::before { background: white; }
+        .card-status.status-reference { background: var(--neutral-gray-lighter); color: var(--neutral-gray); }
+        .card-status.status-reference::before { background: var(--neutral-gray-light); }
+        .card-status.status-superseded { background: var(--warning-yellow); color: #3b2a00; }
+        .card-status.status-superseded::before { background: #3b2a00; }
+        .status-current { color: var(--arizona-blue); font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
+        .status-research { color: var(--info-blue); font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
+        .status-reference { color: var(--neutral-gray); font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
+        .status-superseded { color: #B45309; font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
+        .project-card.featured { border: 2px solid var(--arizona-blue); }
+        .strategy-notice {
+            max-width: 1400px; width: calc(100% - 4rem); margin: 2rem auto 0; padding: 1.25rem 1.5rem; box-sizing: border-box;
+            background: #FFF7ED; border-left: 6px solid var(--arizona-red);
+            border-radius: var(--radius-md); color: var(--arizona-blue-dark); line-height: 1.6;
+        }
+        .strategy-notice a { color: var(--arizona-red); font-weight: 700; }
+        .section-note { color: var(--neutral-gray); font-size: 0.95rem; margin-top: 0.5rem; }
+        .archive-list { list-style: none; padding: 0; margin: 0; }
+        .archive-list li { padding: 0.9rem 1.25rem; border-bottom: 1px solid var(--neutral-gray-lighter); line-height: 1.5; }
+        .archive-list li:last-child { border-bottom: none; }
+        .archive-list a { color: var(--arizona-blue); font-weight: 600; }
+        .archive-list .why { color: var(--neutral-gray); font-size: 0.9rem; display: block; }
     </style>
 </head>
 <body>
@@ -1016,9 +1043,10 @@
                 <div class="search-results" id="searchResults"></div>
             </div>
             <div class="nav-menu">
+                <a href="#strategy">2027 Strategy</a>
                 <a href="#reports">Reports</a>
-                <a href="https://omac049.github.io/uagc-dx-documentation/" target="_blank">Docs</a>
                 <a href="#directory">Directory</a>
+                <a href="#archive">Archive</a>
             </div>
         </div>
     </nav>
@@ -1028,48 +1056,178 @@
         <div class="hero-container">
             <h1><i class="fas fa-brain"></i> UAGC Strategic Intelligence Hub</h1>
             <p class="hero-subtitle">
-                Your central command center for data-driven strategic decision making
+                The 2027 digital and content strategy for UAGC's move to the University of Arizona brand, with the research and reports behind it
             </p>
             <div class="hero-search">
                 <input type="search" id="heroSearch" placeholder="🔍 What are you looking for?" autocomplete="off" aria-label="Hero search">
             </div>
             <div class="hero-quick-links">
-                <a href="#reports"><i class="fas fa-chart-bar"></i> Strategic Reports</a>
-                <a href="https://omac049.github.io/uagc-dx-documentation/" target="_blank"><i class="fas fa-book"></i> Documentation</a>
+                <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Strategy-2027.md" target="_blank"><i class="fas fa-compass"></i> 2027 Strategy</a>
+                <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Domain-Migration-SEO-Plan.md" target="_blank"><i class="fas fa-route"></i> Migration SEO Plan</a>
+                <a href="#reports"><i class="fas fa-chart-bar"></i> Reports</a>
                 <a href="#directory"><i class="fas fa-folder-open"></i> Project Directory</a>
             </div>
         </div>
     </section>
 
+
+    <div class="strategy-notice" role="note">
+        <strong>December 2026 update:</strong> uagc.edu is moving to the University of Arizona brand. The
+        <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Strategy-2027.md" target="_blank">2027 strategy</a> and the
+        <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Domain-Migration-SEO-Plan.md" target="_blank">migration SEO plan</a> are now the current documents.
+        The catalog has 57 programs: the doctoral offering is the DPS in Organizational Leadership only, the MPH became the MPS in Community Health,
+        and several bachelor&rsquo;s degrees were renamed (Applied Psychology, Applied Liberal Arts, Applied Social Science, Leadership). 2025 reports below keep their original names and numbers.
+    </div>
+
     <!-- Stats Dashboard -->
     <section class="stats-dashboard">
         <div class="stats-container">
             <div class="stat-card">
-                <div class="stat-number">8</div>
-                <div class="stat-label">Strategic Projects</div>
+                <div class="stat-number">57</div>
+                <div class="stat-label">Live degree programs (Dec 2026)</div>
             </div>
             <div class="stat-card">
-                <div class="stat-number">4</div>
-                <div class="stat-label">GitHub Repos</div>
+                <div class="stat-number">&minus;54%</div>
+                <div class="stat-label">Est. organic traffic, Jul 2025 to Nov 2026 (Semrush)</div>
             </div>
             <div class="stat-card">
-                <div class="stat-number">28K+</div>
-                <div class="stat-label">Lines of Analysis</div>
+                <div class="stat-number">93%</div>
+                <div class="stat-label">Ranking keywords showing an AI Overview</div>
             </div>
             <div class="stat-card">
-                <div class="stat-number"><i class="fas fa-check-circle" style="color: var(--success-green);"></i></div>
-                <div class="stat-label">Live & Updated</div>
+                <div class="stat-number">Q3 2027</div>
+                <div class="stat-label">Target migration window to the Arizona brand</div>
             </div>
         </div>
     </section>
 
     <!-- Main Content -->
     <main class="main-content">
+        <!-- Current Strategy (Dec 2026) -->
+        <section id="strategy">
+            <div class="section-header">
+                <h2><i class="fas fa-compass"></i> Current Strategy: 2027</h2>
+                <p>One strategy now replaces the 2025 roadmap, the 2025 priority list and the 2026 content PDF. Start here.</p>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card featured">
+                    <div class="card-header">
+                        <span class="card-icon">🧭</span>
+                        <span class="card-status status-current">Current</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">UAGC Unified Digital &amp; Content Strategy 2027</h3>
+                        <p class="card-description">
+                            The single current strategy: what changed since 2025, the five pillars (migration first), the program-by-program content plan for all 57 degrees, the quarterly 2027 roadmap and how we measure it.
+                        </p>
+                        <div class="card-metrics">
+                            <span><i class="fas fa-calendar"></i> Dec 8, 2026</span>
+                            <span><i class="fas fa-layer-group"></i> Replaces 3 docs</span>
+                            <span><i class="fas fa-user"></i> Omar</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Strategy-2027.md" target="_blank" class="btn-primary">Read Strategy <i class="fas fa-external-link-alt"></i></a>
+                        <button class="btn-secondary" title="Bookmark" aria-label="Bookmark this project"><i class="fas fa-bookmark"></i></button>
+                    </div>
+                </div>
+
+                <div class="project-card featured">
+                    <div class="card-header">
+                        <span class="card-icon">🧳</span>
+                        <span class="card-status status-current">Current</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Domain Migration SEO Plan</h3>
+                        <p class="card-description">
+                            How to move uagc.edu under the University of Arizona brand without losing search visibility: recommended arizona.edu subdomain, 1:1 URL moves with one-hop 301s, dual-brand bridge, launch checklist, monitoring and rollback.
+                        </p>
+                        <div class="card-metrics">
+                            <span><i class="fas fa-calendar"></i> Dec 8, 2026</span>
+                            <span><i class="fas fa-route"></i> arizona.edu subdomain</span>
+                            <span><i class="fas fa-user"></i> Omar</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Domain-Migration-SEO-Plan.md" target="_blank" class="btn-primary">Read Plan <i class="fas fa-external-link-alt"></i></a>
+                        <button class="btn-secondary" title="Bookmark" aria-label="Bookmark this project"><i class="fas fa-bookmark"></i></button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="card-header">
+                        <span class="card-icon">📊</span>
+                        <span class="card-status status-research">Research</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Growth Check: 2025 vs 2026</h3>
+                        <p class="card-description">
+                            Scores the 2025 report goals against today. Organic traffic and ranking keywords fell since July 2025 while program pages held steady and on-site conversion improved. Also explains why the 2025 CTR baseline was retired.
+                        </p>
+                        <div class="card-metrics">
+                            <span><i class="fas fa-calendar"></i> Dec 8, 2026</span>
+                            <span><i class="fas fa-database"></i> Semrush, Contentsquare</span>
+                            <span><i class="fas fa-user"></i> Omar</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/growth-check-2025-vs-2026.md" target="_blank" class="btn-primary">View Research <i class="fas fa-external-link-alt"></i></a>
+                        <button class="btn-secondary" title="Bookmark" aria-label="Bookmark this project"><i class="fas fa-bookmark"></i></button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="card-header">
+                        <span class="card-icon">🎓</span>
+                        <span class="card-status status-research">Research</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Degree Catalog Gap List</h3>
+                        <p class="card-description">
+                            The live 57-program catalog (4 associate, 33 bachelor&rsquo;s, 19 master&rsquo;s, DPS only), every rename and retirement since 2025, broken program URLs to redirect, and the content each program needs.
+                        </p>
+                        <div class="card-metrics">
+                            <span><i class="fas fa-calendar"></i> Dec 8, 2026</span>
+                            <span><i class="fas fa-graduation-cap"></i> 57 programs</span>
+                            <span><i class="fas fa-user"></i> Omar</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/degree-gap-list.md" target="_blank" class="btn-primary">View Research <i class="fas fa-external-link-alt"></i></a>
+                        <button class="btn-secondary" title="Bookmark" aria-label="Bookmark this project"><i class="fas fa-bookmark"></i></button>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="card-header">
+                        <span class="card-icon">🏗️</span>
+                        <span class="card-status status-research">Research</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="card-title">Project Groundwork Map</h3>
+                        <p class="card-description">
+                            What the 2025 roadmap became: the Groundwork conversion redesign (7 templates, 49 modules, A/B test live since Dec 1, 2026) and how it maps to the old content plan.
+                        </p>
+                        <div class="card-metrics">
+                            <span><i class="fas fa-calendar"></i> Dec 8, 2026</span>
+                            <span><i class="fas fa-code-branch"></i> brainstorming-weblayout</span>
+                            <span><i class="fas fa-user"></i> Omar</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/weblayout-project-map.md" target="_blank" class="btn-primary">View Map <i class="fas fa-external-link-alt"></i></a>
+                        <button class="btn-secondary" title="Bookmark" aria-label="Bookmark this project"><i class="fas fa-bookmark"></i></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <!-- Strategic Reports Section -->
         <section id="reports">
             <div class="section-header">
-                <h2><i class="fas fa-chart-line"></i> Strategic Reports & Analysis</h2>
-                <p>Comprehensive intelligence reports driving data-informed decisions across SEO, CRO, brand reputation, and market positioning</p>
+                <h2><i class="fas fa-chart-line"></i> Reports &amp; Analysis</h2>
+                <p>Reports from 2024 to early 2026 that fed the 2027 strategy. Most are kept as reference snapshots: their numbers, program names and brand references predate the December 2026 catalog and the move to the Arizona brand.</p>
             </div>
 
             <div class="projects-grid">
@@ -1077,12 +1235,12 @@
                 <div class="project-card">
                     <div class="card-header">
                         <span class="card-icon">🔧</span>
-                        <span class="card-status status-live">Live</span>
+                        <span class="card-status status-superseded">Superseded</span>
                     </div>
                     <div class="card-body">
                         <h3 class="card-title">SEO/CRO Audit</h3>
                         <p class="card-description">
-                            Comprehensive technical and strategic analysis identifying 40-60% organic traffic growth potential through technical optimization and conversion rate improvements.
+                            July 2025 technical and content audit. Its 0.056% CTR baseline was retired in Dec 2026 because it doesn't match its own Search Console export; the 2027 strategy carries forward its findings, not its numbers.
                         </p>
                         <div class="card-metrics">
                             <span><i class="fas fa-file-alt"></i> 10,464 lines</span>
@@ -1100,7 +1258,7 @@
                 <div class="project-card">
                     <div class="card-header">
                         <span class="card-icon">📉</span>
-                        <span class="card-status status-live">Live</span>
+                        <span class="card-status status-reference">Reference</span>
                     </div>
                     <div class="card-body">
                         <h3 class="card-title">Zero-Click Search Analysis</h3>
@@ -1123,7 +1281,7 @@
                 <div class="project-card">
                     <div class="card-header">
                         <span class="card-icon">📈</span>
-                        <span class="card-status status-live">Live</span>
+                        <span class="card-status status-reference">Q3 2025</span>
                     </div>
                     <div class="card-body">
                         <h3 class="card-title">SEO QBR Dashboard</h3>
@@ -1146,16 +1304,16 @@
                 <div class="project-card">
                     <div class="card-header">
                         <span class="card-icon">🛡️</span>
-                        <span class="card-status status-live">Live</span>
+                        <span class="card-status status-reference">Reference</span>
                     </div>
                     <div class="card-body">
                         <h3 class="card-title">Reputation Management</h3>
                         <p class="card-description">
-                            Comprehensive brand health monitoring and reputation analysis across digital channels. Tracks sentiment, mentions, and strategic positioning.
+                            Early-2026 brand health and reputation analysis. Still useful for Ashford-legacy and trust issues; brand-fact and AI-answer monitoring now runs in the SEO Intelligence Platform and must switch to the Arizona brand at migration.
                         </p>
                         <div class="card-metrics">
                             <span><i class="fas fa-file-alt"></i> 8,774 lines</span>
-                            <span><i class="fas fa-calendar"></i> 2025</span>
+                            <span><i class="fas fa-calendar"></i> Jan&ndash;Feb 2026</span>
                             <span><i class="fas fa-user"></i> Omar</span>
                         </div>
                     </div>
@@ -1169,7 +1327,7 @@
                 <div class="project-card">
                     <div class="card-header">
                         <span class="card-icon">💬</span>
-                        <span class="card-status status-live">Live</span>
+                        <span class="card-status status-reference">Reference</span>
                     </div>
                     <div class="card-body">
                         <h3 class="card-title">Reddit Brand Perception</h3>
@@ -1192,12 +1350,12 @@
                 <div class="project-card">
                     <div class="card-header">
                         <span class="card-icon">⚡</span>
-                        <span class="card-status status-live">Live</span>
+                        <span class="card-status status-reference">Reference</span>
                     </div>
                     <div class="card-body">
                         <h3 class="card-title">Personalization Framework</h3>
                         <p class="card-description">
-                            Strategic framework for implementing user personalization with projected 20-25% RFI increase through targeted content and experience optimization.
+                            2025 personalization and UTM framework. Its ideas were absorbed into Project Groundwork's modules and A/B test; use the 2027 strategy for current conversion work.
                         </p>
                         <div class="card-metrics">
                             <span><i class="fas fa-file-alt"></i> 9,751 lines</span>
@@ -1215,12 +1373,12 @@
                 <div class="project-card">
                     <div class="card-header">
                         <span class="card-icon">🎓</span>
-                        <span class="card-status status-live">Live</span>
+                        <span class="card-status status-superseded">Archived</span>
                     </div>
                     <div class="card-body">
                         <h3 class="card-title">Federal Student Aid Changes 2025</h3>
                         <p class="card-description">
-                            Comprehensive analysis of FAFSA 2025 changes, market impact, and strategic recommendations for positioning and messaging.
+                            Archived 2025 analysis of FAFSA changes. Aid rules have changed since; check current federal guidance before reusing any figure.
                         </p>
                         <div class="card-metrics">
                             <span><i class="fas fa-graduation-cap"></i> Market Intel</span>
@@ -1280,12 +1438,92 @@
                         <tr>
                             <td>
                                 <div class="project-icon-cell">
+                                    <span>🧭</span>
+                                    <strong>UAGC Strategy 2027</strong>
+                                </div>
+                            </td>
+                            <td><span class="badge">Strategy</span></td>
+                            <td><span class="status-current">● Current</span></td>
+                            <td>Dec 8, 2026</td>
+                            <td>Omar</td>
+                            <td>
+                                <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Strategy-2027.md" target="_blank" class="action-btn">View</a>
+                                <a href="#" class="action-btn">Bookmark</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="project-icon-cell">
+                                    <span>🧳</span>
+                                    <strong>Domain Migration SEO Plan</strong>
+                                </div>
+                            </td>
+                            <td><span class="badge">Strategy</span></td>
+                            <td><span class="status-current">● Current</span></td>
+                            <td>Dec 8, 2026</td>
+                            <td>Omar</td>
+                            <td>
+                                <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Domain-Migration-SEO-Plan.md" target="_blank" class="action-btn">View</a>
+                                <a href="#" class="action-btn">Bookmark</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="project-icon-cell">
+                                    <span>📊</span>
+                                    <strong>Growth Check 2025 vs 2026</strong>
+                                </div>
+                            </td>
+                            <td><span class="badge">Research</span></td>
+                            <td><span class="status-research">● Research</span></td>
+                            <td>Dec 8, 2026</td>
+                            <td>Omar</td>
+                            <td>
+                                <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/growth-check-2025-vs-2026.md" target="_blank" class="action-btn">View</a>
+                                <a href="#" class="action-btn">Bookmark</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="project-icon-cell">
+                                    <span>🎓</span>
+                                    <strong>Degree Catalog Gap List</strong>
+                                </div>
+                            </td>
+                            <td><span class="badge">Research</span></td>
+                            <td><span class="status-research">● Research</span></td>
+                            <td>Dec 8, 2026</td>
+                            <td>Omar</td>
+                            <td>
+                                <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/degree-gap-list.md" target="_blank" class="action-btn">View</a>
+                                <a href="#" class="action-btn">Bookmark</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="project-icon-cell">
+                                    <span>🏗️</span>
+                                    <strong>Project Groundwork Map</strong>
+                                </div>
+                            </td>
+                            <td><span class="badge">Research</span></td>
+                            <td><span class="status-research">● Research</span></td>
+                            <td>Dec 8, 2026</td>
+                            <td>Omar</td>
+                            <td>
+                                <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/weblayout-project-map.md" target="_blank" class="action-btn">View</a>
+                                <a href="#" class="action-btn">Bookmark</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="project-icon-cell">
                                     <span>🔧</span>
                                     <strong>SEO/CRO Audit</strong>
                                 </div>
                             </td>
                             <td><span class="badge">Strategic Report</span></td>
-                            <td><span class="status-live">● Live</span></td>
+                            <td><span class="status-superseded">● Superseded</span></td>
                             <td>Oct 23, 2025</td>
                             <td>Omar</td>
                             <td>
@@ -1301,7 +1539,7 @@
                                 </div>
                             </td>
                             <td><span class="badge">Strategic Report</span></td>
-                            <td><span class="status-live">● Live</span></td>
+                            <td><span class="status-reference">● Reference</span></td>
                             <td>Oct 2025</td>
                             <td>Omar</td>
                             <td>
@@ -1317,7 +1555,7 @@
                                 </div>
                             </td>
                             <td><span class="badge">Business Review</span></td>
-                            <td><span class="status-live">● Live</span></td>
+                            <td><span class="status-reference">● Q3 2025</span></td>
                             <td>Q3 2025</td>
                             <td>Team</td>
                             <td>
@@ -1333,8 +1571,8 @@
                                 </div>
                             </td>
                             <td><span class="badge">Strategic Report</span></td>
-                            <td><span class="status-live">● Live</span></td>
-                            <td>2025</td>
+                            <td><span class="status-reference">● Reference</span></td>
+                            <td>Feb 2026</td>
                             <td>Omar</td>
                             <td>
                                 <a href="Reputation management/uagc-comprehensive-reputation-analysis.html" class="action-btn">View</a>
@@ -1349,7 +1587,7 @@
                                 </div>
                             </td>
                             <td><span class="badge">Strategic Report</span></td>
-                            <td><span class="status-live">● Live</span></td>
+                            <td><span class="status-reference">● Reference</span></td>
                             <td>2025</td>
                             <td>Omar</td>
                             <td>
@@ -1365,7 +1603,7 @@
                                 </div>
                             </td>
                             <td><span class="badge">Strategic Report</span></td>
-                            <td><span class="status-live">● Live</span></td>
+                            <td><span class="status-reference">● Reference</span></td>
                             <td>2025</td>
                             <td>Omar</td>
                             <td>
@@ -1381,7 +1619,7 @@
                                 </div>
                             </td>
                             <td><span class="badge">Strategic Report</span></td>
-                            <td><span class="status-live">● Live</span></td>
+                            <td><span class="status-superseded">● Archived</span></td>
                             <td>2025</td>
                             <td>Omar</td>
                             <td>
@@ -1409,13 +1647,43 @@
                 </table>
             </div>
         </section>
+
+        <!-- Archive -->
+        <section id="archive">
+            <div class="project-directory">
+                <div class="directory-header">
+                    <i class="fas fa-box-archive"></i> Superseded &amp; Archived Documents
+                </div>
+                <ul class="archive-list">
+                    <li><a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/Strategic-Content-Roadmap-2025.md" target="_blank">Strategic Content Roadmap 2025</a>
+                        <span class="why">Superseded by the 2027 strategy. Its 15&ndash;25K clicks/mo goal and 0.056% CTR baseline are retired.</span></li>
+                    <li><a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Content-Strategy-Priority-List.md" target="_blank">Content Strategy Priority List</a> (and its <a href="UAGC-Content-Strategy-Priority-List.html">HTML version</a>)
+                        <span class="why">Superseded by the 2027 strategy, sections 4 and 5.</span></li>
+                    <li><a href="Content-Strategy_2026_Roadmap.pdf">Content Strategy 2026 Roadmap (PDF)</a>
+                        <span class="why">Superseded. Status of each of its programs is tracked in the 2027 strategy, section 4.1.</span></li>
+                    <li><a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/seo-audit-readable.md" target="_blank">SEO audit, readable summary</a>
+                        <span class="why">Text version of the July 2025 SEO/CRO audit. Same baseline caveat.</span></li>
+                    <li><a href="Digital Strategy for Enrollment Recovery_ A Crisis Plan.wav">Enrollment Recovery Crisis Plan (audio)</a>
+                        <span class="why">2025 audio briefing. Archived.</span></li>
+                    <li><a href="index-old-backup.html">Previous hub page</a>
+                        <span class="why">Backup of the 2025 four-pillar hub. Archived.</span></li>
+                    <li>Search Console exports (<a href="Queries.csv">Queries</a>, <a href="Pages.csv">Pages</a>, <a href="Dates.csv">Dates</a>, <a href="Countries.csv">Countries</a>, <a href="Devices.csv">Devices</a>)
+                        <span class="why">Jul 2024 &ndash; Jul 2025, filtered to /online-degrees/. Historical only; the 2027 baseline needs a fresh export.</span></li>
+                </ul>
+            </div>
+        </section>
     </main>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="footer-container">
             <div class="footer-section">
-                <h3><i class="fas fa-chart-bar"></i> Strategic Reports</h3>
+                <h3><i class="fas fa-compass"></i> Current Strategy</h3>
+                <ul>
+                    <li><a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Strategy-2027.md" target="_blank"><i class="fas fa-chevron-right"></i> UAGC Strategy 2027</a></li>
+                    <li><a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Domain-Migration-SEO-Plan.md" target="_blank"><i class="fas fa-chevron-right"></i> Migration SEO Plan</a></li>
+                </ul>
+                <h3 style="margin-top:1rem;"><i class="fas fa-chart-bar"></i> Reports</h3>
                 <ul>
                     <li><a href="seo-cro-audit-uagc.html"><i class="fas fa-chevron-right"></i> SEO/CRO Audit</a></li>
                     <li><a href="https://omac049.github.io/seo-zero-click/" target="_blank"><i class="fas fa-chevron-right"></i> Zero-Click Analysis</a></li>
@@ -1436,19 +1704,22 @@
                     <li><a href="https://github.com/omac049/UAGC-Strategic-Intelligence" target="_blank"><i class="fab fa-github"></i> Main Hub</a></li>
                     <li><a href="https://github.com/omac049/seo-zero-click" target="_blank"><i class="fab fa-github"></i> Zero-Click Report</a></li>
                     <li><a href="https://github.com/omac049/uagc_seo_cro_qbr" target="_blank"><i class="fab fa-github"></i> QBR Dashboard</a></li>
+                    <li><a href="https://github.com/omac049/brainstorming-weblayout" target="_blank"><i class="fab fa-github"></i> Project Groundwork</a></li>
                 </ul>
             </div>
             <div class="footer-section">
                 <h3><i class="fas fa-info-circle"></i> About</h3>
                 <ul>
-                    <li><a href="#reports"><i class="fas fa-chevron-right"></i> Strategic Reports</a></li>
+                    <li><a href="#strategy"><i class="fas fa-chevron-right"></i> 2027 Strategy</a></li>
+                    <li><a href="#reports"><i class="fas fa-chevron-right"></i> Reports</a></li>
+                    <li><a href="#archive"><i class="fas fa-chevron-right"></i> Archive</a></li>
                     <li><a href="#directory"><i class="fas fa-chevron-right"></i> Project Directory</a></li>
                     <li><a href="https://github.com/omac049" target="_blank"><i class="fab fa-github"></i> GitHub Profile</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2025 UAGC Strategic Intelligence Hub. Last updated: <strong>October 24, 2025</strong></p>
+            <p>&copy; 2026 UAGC Strategic Intelligence Hub. Last updated: <strong>December 8, 2026</strong></p>
         </div>
     </footer>
 
@@ -1460,12 +1731,17 @@
     <script>
         // Enhanced search functionality
         const projects = [
-            { name: 'SEO/CRO Audit', url: 'seo-cro-audit-uagc.html', description: '40-60% traffic growth potential' },
+            { name: 'UAGC Strategy 2027', url: 'https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Strategy-2027.md', description: 'Current unified digital and content strategy' },
+            { name: 'Domain Migration SEO Plan', url: 'https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Domain-Migration-SEO-Plan.md', description: 'uagc.edu to the Arizona brand' },
+            { name: 'Growth Check 2025 vs 2026', url: 'https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/growth-check-2025-vs-2026.md', description: 'Scorecard of 2025 goals' },
+            { name: 'Degree Catalog Gap List', url: 'https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/degree-gap-list.md', description: '57 programs, renames, broken URLs' },
+            { name: 'Project Groundwork Map', url: 'https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/weblayout-project-map.md', description: 'What the 2025 roadmap became' },
+            { name: 'SEO/CRO Audit', url: 'seo-cro-audit-uagc.html', description: 'July 2025 audit (superseded baseline)' },
             { name: 'Zero-Click Analysis', url: 'https://omac049.github.io/seo-zero-click/', description: 'Blog traffic decline analysis' },
             { name: 'SEO QBR Dashboard', url: 'https://omac049.github.io/uagc_seo_cro_qbr/', description: 'Quarterly performance metrics' },
             { name: 'Reputation Management', url: 'Reputation management/uagc-comprehensive-reputation-analysis.html', description: 'Brand health monitoring' },
             { name: 'Reddit Analysis', url: 'reddit/UAGC-Reddit-Brand-Perception-Report.html', description: 'Social listening insights' },
-            { name: 'Personalization Framework', url: 'cookie/UAGC-cookie-personalization.html', description: '20-25% RFI increase potential' },
+            { name: 'Personalization Framework', url: 'cookie/UAGC-cookie-personalization.html', description: '2025 framework (reference)' },
             { name: 'Federal Aid Changes 2025', url: 'Discovery-Awareness/federal-student-aid-changes-2025.html', description: 'FAFSA 2025 impact analysis' },
             { name: 'DX Documentation', url: 'https://omac049.github.io/uagc-dx-documentation/', description: 'Team standards and guides' }
         ];

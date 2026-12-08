@@ -7,27 +7,37 @@
     <meta name="description" content="Hub for the UAGC 2027 digital and content strategy, the uagc.edu to University of Arizona migration SEO plan, supporting research and archived 2025 reports.">
     
     <!-- Fonts & Icons -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
     
     <style>
         :root {
             /* UAGC Brand Colors */
             --arizona-red: #AB0520;
-            --arizona-red-light: #C91839;
-            --arizona-red-dark: #8B0419;
+            --arizona-red-light: #C10121;
+            --arizona-red-dark: #990019;
             --arizona-blue: #0C234B;
-            --arizona-blue-light: #1a3a6f;
-            --arizona-blue-dark: #071631;
+            --arizona-blue-light: #092E6C;
+            --arizona-blue-dark: #05193C;
             --neutral-gray: #53565A;
-            --neutral-gray-light: #8E9196;
-            --neutral-gray-lighter: #E5E7EB;
-            --light-background: #F9FAFB;
-            --success-green: #10B981;
-            --success-green-light: #34D399;
-            --warning-yellow: #F59E0B;
-            --warning-yellow-light: #FBBF24;
-            --info-blue: #3B82F6;
+            --neutral-gray-light: #98A4AE;
+            --neutral-gray-lighter: #D0D0CE;
+            --light-background: #F1F1F0;
+            --success-green: #007D8A;
+            --success-green-light: #81D3EB;
+            --warning-yellow: #EF9600;
+            --warning-yellow-light: #EF9600;
+            --info-blue: #0076A8;
+            /* UAGC reskin tokens (uagc-brand) */
+            --black: #111111;
+            --sky: #81D3EB;
+            --blue: #0076A8;
+            --river: #007D8A;
+            --orange: #EF9600;
+            --purple: #621244;
+            --tan: #D6D2C4;
+            --light-gray: #D0D0CE;
+            --light-gray-30: #F1F1F0;
+            --dark-gray: #53565A;
             
             /* Design System */
             --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
@@ -38,9 +48,9 @@
             --shadow-glow: 0 0 20px rgba(171, 5, 32, 0.3);
             
             --radius-sm: 8px;
-            --radius-md: 12px;
-            --radius-lg: 16px;
-            --radius-xl: 24px;
+            --radius-md: 8px;
+            --radius-lg: 8px;
+            --radius-xl: 8px;
             
             --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
             --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -58,9 +68,9 @@
         }
 
         body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-family: 'Proxima Nova', 'Helvetica Neue', Helvetica, Arial, sans-serif;
             line-height: 1.6;
-            color: var(--neutral-gray);
+            color: #111111;
             background: white;
             overflow-x: hidden;
         }
@@ -1004,30 +1014,76 @@
 
         /* Status variants (Dec 2026 refresh) */
         .card-status.status-current { background: var(--arizona-blue); color: white; }
-        .card-status.status-current::before { background: var(--success-green-light); animation: pulse-dot 2s ease-in-out infinite; }
+        .card-status.status-current::before { background: var(--sky); animation: pulse-dot 2s ease-in-out infinite; }
         .card-status.status-research { background: var(--info-blue); color: white; }
         .card-status.status-research::before { background: white; }
         .card-status.status-reference { background: var(--neutral-gray-lighter); color: var(--neutral-gray); }
         .card-status.status-reference::before { background: var(--neutral-gray-light); }
-        .card-status.status-superseded { background: var(--warning-yellow); color: #3b2a00; }
-        .card-status.status-superseded::before { background: #3b2a00; }
+        .card-status.status-superseded { background: var(--orange); color: var(--black); }
+        .card-status.status-superseded::before { background: var(--black); }
         .status-current { color: var(--arizona-blue); font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
         .status-research { color: var(--info-blue); font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
         .status-reference { color: var(--neutral-gray); font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
-        .status-superseded { color: #B45309; font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
+        .status-superseded { color: var(--black); font-weight: 700; display: flex; align-items: center; gap: 0.5rem; }
         .project-card.featured { border: 2px solid var(--arizona-blue); }
         .strategy-notice {
             max-width: 1400px; width: calc(100% - 4rem); margin: 2rem auto 0; padding: 1.25rem 1.5rem; box-sizing: border-box;
-            background: #FFF7ED; border-left: 6px solid var(--arizona-red);
-            border-radius: var(--radius-md); color: var(--arizona-blue-dark); line-height: 1.6;
+            background: var(--light-gray-30); border-top: 4px solid var(--arizona-red);
+            border-radius: var(--radius-md); color: var(--black); line-height: 1.5;
         }
-        .strategy-notice a { color: var(--arizona-red); font-weight: 700; }
+        .strategy-notice a { color: var(--arizona-red); font-weight: 700; text-decoration: underline; }
+        .strategy-notice a:hover { color: var(--arizona-red-dark); }
         .section-note { color: var(--neutral-gray); font-size: 0.95rem; margin-top: 0.5rem; }
         .archive-list { list-style: none; padding: 0; margin: 0; }
         .archive-list li { padding: 0.9rem 1.25rem; border-bottom: 1px solid var(--neutral-gray-lighter); line-height: 1.5; }
         .archive-list li:last-child { border-bottom: none; }
         .archive-list a { color: var(--arizona-blue); font-weight: 600; }
         .archive-list .why { color: var(--neutral-gray); font-size: 0.9rem; display: block; }
+
+        /* ===== UAGC brand layer (uagc-brand + uagc-ai-formats, internal report surface) ===== */
+        h1, h2, h3, h4, h5, h6, .card-title, .directory-header { font-family: 'Proxima Nova', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+        .hero { background: var(--arizona-blue); padding: 64px 32px; }
+        .hero::before, .hero::after { display: none; }
+        .hero-eyebrow { font-size: 12px; line-height: 16px; letter-spacing: .5px; text-transform: uppercase; font-weight: 600; color: var(--white, #FFFFFF); margin-bottom: 8px; }
+        .hero h1 { color: #FFFFFF; font-weight: 700; font-size: 48px; line-height: 56px; text-shadow: none; background: none; -webkit-text-fill-color: #FFFFFF; }
+        .hero-subtitle { color: var(--sky); font-size: 20px; line-height: 24px; }
+        .hero-quick-links a { border-radius: 8px; }
+        .main-nav { background: var(--arizona-blue-dark); }
+        .nav-brand i { color: var(--sky); }
+        .stat-card { border-radius: 8px; padding: 24px; border-top: 4px solid var(--arizona-red); box-shadow: none; border-left: 1px solid var(--light-gray); border-right: 1px solid var(--light-gray); border-bottom: 1px solid var(--light-gray); }
+        .stat-card::before { display: none; }
+        .stat-number { font-size: 32px; font-weight: 700; line-height: 40px; background: none; -webkit-text-fill-color: var(--arizona-blue); color: var(--arizona-blue); }
+        .stat-label { font-size: 12px; line-height: 16px; text-transform: uppercase; letter-spacing: .5px; color: var(--dark-gray); font-weight: 600; }
+        .section-header h2 { color: var(--arizona-blue); font-size: 36px; line-height: 48px; }
+        .section-header p { color: var(--dark-gray); }
+        .project-card { border-radius: 8px; border: 1px solid var(--light-gray); box-shadow: none; }
+        .project-card::before { display: none; }
+        .project-card.featured { border: 1px solid var(--light-gray); border-top: 4px solid var(--arizona-red); }
+        .card-body { padding: 24px; }
+        .card-title { color: var(--arizona-blue); }
+        .card-description { color: var(--black); }
+        .btn-primary { background: var(--arizona-red); border-radius: 8px; min-height: 44px; }
+        .btn-primary:hover { background: var(--arizona-red-dark); }
+        .directory-header { color: var(--arizona-blue); font-size: 36px; line-height: 48px; }
+        #directory thead th { background: var(--arizona-blue); color: #FFFFFF; font-weight: 600; font-size: 14px; }
+        #directory tbody tr:nth-child(even) td { background: var(--light-gray-30); }
+        #directory td, #directory th { border-bottom: 1px solid var(--light-gray); }
+        .table-footnote { font-size: 14px; line-height: 18px; color: var(--dark-gray); padding: 16px 24px; }
+        .archive-list a { color: var(--arizona-red); text-decoration: underline; }
+        .archive-list a:hover { color: var(--arizona-red-dark); }
+        .archive-list a:visited { color: var(--purple); }
+        .footer { background: var(--arizona-blue-dark); }
+        .section-header h2::after { background: var(--arizona-red) !important; }
+        .footer a:hover { color: var(--sky); }
+        @media (max-width: 767px) {
+            .hero h1 { font-size: 32px; line-height: 40px; }
+            .hero-subtitle { font-size: 16px; line-height: 24px; }
+            .section-header h2, .directory-header { font-size: 28px; line-height: 32px; }
+        }
+        @media print {
+            @page { size: letter; margin: 0.5in; }
+            .main-nav, .hero-search, .scroll-to-top, .btn-secondary { display: none !important; }
+        }
     </style>
 </head>
 <body>
@@ -1054,9 +1110,10 @@
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-container">
-            <h1><i class="fas fa-brain"></i> UAGC Strategic Intelligence Hub</h1>
+            <p class="hero-eyebrow">University of Arizona Global Campus</p>
+            <h1>UAGC Strategic Intelligence Hub</h1>
             <p class="hero-subtitle">
-                The 2027 digital and content strategy for UAGC's move to the University of Arizona brand, with the research and reports behind it
+                The 2027 digital and content strategy for the move to the University of Arizona brand · As of December 8, 2026
             </p>
             <div class="hero-search">
                 <input type="search" id="heroSearch" placeholder="🔍 What are you looking for?" autocomplete="off" aria-label="Hero search">
@@ -1072,11 +1129,11 @@
 
 
     <div class="strategy-notice" role="note">
-        <strong>December 2026 update:</strong> uagc.edu is moving to the University of Arizona brand. The
+        <strong>December 2026 update:</strong> University of Arizona Global Campus (uagc.edu) is moving to the University of Arizona brand. The
         <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Strategy-2027.md" target="_blank">2027 strategy</a> and the
         <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Domain-Migration-SEO-Plan.md" target="_blank">migration SEO plan</a> are now the current documents.
         The catalog has 57 programs: the doctoral offering is the DPS in Organizational Leadership only, the MPH became the MPS in Community Health,
-        and several bachelor&rsquo;s degrees were renamed (Applied Psychology, Applied Liberal Arts, Applied Social Science, Leadership). 2025 reports below keep their original names and numbers.
+        and several bachelor&rsquo;s degrees were renamed (Applied Psychology, Applied Liberal Arts, Applied Social Science, and Leadership). 2025 reports below keep their original names and numbers.
     </div>
 
     <!-- Stats Dashboard -->
@@ -1087,18 +1144,19 @@
                 <div class="stat-label">Live degree programs (Dec 2026)</div>
             </div>
             <div class="stat-card">
-                <div class="stat-number">&minus;54%</div>
-                <div class="stat-label">Est. organic traffic, Jul 2025 to Nov 2026 (Semrush)</div>
+                <div class="stat-number">&minus;52%</div>
+                <div class="stat-label">Non-brand search clicks, Aug&ndash;Nov 2026 vs 2025</div>
             </div>
             <div class="stat-card">
-                <div class="stat-number">93%</div>
-                <div class="stat-label">Ranking keywords showing an AI Overview</div>
+                <div class="stat-number">0 of 36</div>
+                <div class="stat-label">AI answers naming UAGC (December 7, 2026)</div>
             </div>
             <div class="stat-card">
                 <div class="stat-number">Q3 2027</div>
                 <div class="stat-label">Target migration window to the Arizona brand</div>
             </div>
         </div>
+        <p class="table-footnote" style="max-width:1400px;margin:0 auto;text-align:center;">Source: live uagc.edu catalog, Google Search Console (sc-domain:uagc.edu, brand vs non-brand), SEO Intelligence Platform AI visibility run · As of December 8, 2026 · Grain: whole domain, monthly</p>
     </section>
 
     <!-- Main Content -->
@@ -1107,7 +1165,7 @@
         <section id="strategy">
             <div class="section-header">
                 <h2><i class="fas fa-compass"></i> Current Strategy: 2027</h2>
-                <p>One strategy now replaces the 2025 roadmap, the 2025 priority list and the 2026 content PDF. Start here.</p>
+                <p>One strategy now replaces the 2025 roadmap, the 2025 priority list, and the 2026 content PDF. Start here.</p>
             </div>
 
             <div class="projects-grid">
@@ -1119,10 +1177,10 @@
                     <div class="card-body">
                         <h3 class="card-title">UAGC Unified Digital &amp; Content Strategy 2027</h3>
                         <p class="card-description">
-                            The single current strategy: what changed since 2025, the five pillars (migration first), the program-by-program content plan for all 57 degrees, the quarterly 2027 roadmap and how we measure it.
+                            The single current strategy: what changed since 2025, the five pillars (migration first), the program-by-program content plan for all 57 degrees, the quarterly 2027 roadmap, and how we measure it.
                         </p>
                         <div class="card-metrics">
-                            <span><i class="fas fa-calendar"></i> Dec 8, 2026</span>
+                            <span><i class="fas fa-calendar"></i> December 8, 2026</span>
                             <span><i class="fas fa-layer-group"></i> Replaces 3 docs</span>
                             <span><i class="fas fa-user"></i> Omar</span>
                         </div>
@@ -1141,10 +1199,10 @@
                     <div class="card-body">
                         <h3 class="card-title">Domain Migration SEO Plan</h3>
                         <p class="card-description">
-                            How to move uagc.edu under the University of Arizona brand without losing search visibility: recommended arizona.edu subdomain, 1:1 URL moves with one-hop 301s, dual-brand bridge, launch checklist, monitoring and rollback.
+                            How to move uagc.edu under the University of Arizona brand without losing search visibility: recommended arizona.edu subdomain, 1:1 URL moves with one-hop 301s, dual-brand bridge, launch checklist, monitoring, and rollback.
                         </p>
                         <div class="card-metrics">
-                            <span><i class="fas fa-calendar"></i> Dec 8, 2026</span>
+                            <span><i class="fas fa-calendar"></i> December 8, 2026</span>
                             <span><i class="fas fa-route"></i> arizona.edu subdomain</span>
                             <span><i class="fas fa-user"></i> Omar</span>
                         </div>
@@ -1163,11 +1221,11 @@
                     <div class="card-body">
                         <h3 class="card-title">Growth Check: 2025 vs 2026</h3>
                         <p class="card-description">
-                            Scores the 2025 report goals against today. Organic traffic and ranking keywords fell since July 2025 while program pages held steady and on-site conversion improved. Also explains why the 2025 CTR baseline was retired.
+                            Scores the 2025 report goals against today. Non-brand search fell by about half while brand demand and program pages held up better. Also explains why the 2025 CTR baseline was retired.
                         </p>
                         <div class="card-metrics">
-                            <span><i class="fas fa-calendar"></i> Dec 8, 2026</span>
-                            <span><i class="fas fa-database"></i> Semrush, Contentsquare</span>
+                            <span><i class="fas fa-calendar"></i> December 8, 2026</span>
+                            <span><i class="fas fa-database"></i> Search Console, Semrush</span>
                             <span><i class="fas fa-user"></i> Omar</span>
                         </div>
                     </div>
@@ -1185,10 +1243,10 @@
                     <div class="card-body">
                         <h3 class="card-title">Degree Catalog Gap List</h3>
                         <p class="card-description">
-                            The live 57-program catalog (4 associate, 33 bachelor&rsquo;s, 19 master&rsquo;s, DPS only), every rename and retirement since 2025, broken program URLs to redirect, and the content each program needs.
+                            The live 57-program catalog (four associate, 33 bachelor&rsquo;s, 19 master&rsquo;s, and the DPS), every rename and retirement since 2025, broken program URLs to redirect, and the content each program needs.
                         </p>
                         <div class="card-metrics">
-                            <span><i class="fas fa-calendar"></i> Dec 8, 2026</span>
+                            <span><i class="fas fa-calendar"></i> December 8, 2026</span>
                             <span><i class="fas fa-graduation-cap"></i> 57 programs</span>
                             <span><i class="fas fa-user"></i> Omar</span>
                         </div>
@@ -1210,7 +1268,7 @@
                             What the 2025 roadmap became: the Groundwork conversion redesign (7 templates, 49 modules, A/B test live since Dec 1, 2026) and how it maps to the old content plan.
                         </p>
                         <div class="card-metrics">
-                            <span><i class="fas fa-calendar"></i> Dec 8, 2026</span>
+                            <span><i class="fas fa-calendar"></i> December 8, 2026</span>
                             <span><i class="fas fa-code-branch"></i> brainstorming-weblayout</span>
                             <span><i class="fas fa-user"></i> Omar</span>
                         </div>
@@ -1444,7 +1502,7 @@
                             </td>
                             <td><span class="badge">Strategy</span></td>
                             <td><span class="status-current">● Current</span></td>
-                            <td>Dec 8, 2026</td>
+                            <td>December 8, 2026</td>
                             <td>Omar</td>
                             <td>
                                 <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Strategy-2027.md" target="_blank" class="action-btn">View</a>
@@ -1460,7 +1518,7 @@
                             </td>
                             <td><span class="badge">Strategy</span></td>
                             <td><span class="status-current">● Current</span></td>
-                            <td>Dec 8, 2026</td>
+                            <td>December 8, 2026</td>
                             <td>Omar</td>
                             <td>
                                 <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Domain-Migration-SEO-Plan.md" target="_blank" class="action-btn">View</a>
@@ -1476,7 +1534,7 @@
                             </td>
                             <td><span class="badge">Research</span></td>
                             <td><span class="status-research">● Research</span></td>
-                            <td>Dec 8, 2026</td>
+                            <td>December 8, 2026</td>
                             <td>Omar</td>
                             <td>
                                 <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/growth-check-2025-vs-2026.md" target="_blank" class="action-btn">View</a>
@@ -1492,7 +1550,7 @@
                             </td>
                             <td><span class="badge">Research</span></td>
                             <td><span class="status-research">● Research</span></td>
-                            <td>Dec 8, 2026</td>
+                            <td>December 8, 2026</td>
                             <td>Omar</td>
                             <td>
                                 <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/degree-gap-list.md" target="_blank" class="action-btn">View</a>
@@ -1508,7 +1566,7 @@
                             </td>
                             <td><span class="badge">Research</span></td>
                             <td><span class="status-research">● Research</span></td>
-                            <td>Dec 8, 2026</td>
+                            <td>December 8, 2026</td>
                             <td>Omar</td>
                             <td>
                                 <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/research/2026-12/weblayout-project-map.md" target="_blank" class="action-btn">View</a>
@@ -1524,7 +1582,7 @@
                             </td>
                             <td><span class="badge">Strategic Report</span></td>
                             <td><span class="status-superseded">● Superseded</span></td>
-                            <td>Oct 23, 2025</td>
+                            <td>October 23, 2025</td>
                             <td>Omar</td>
                             <td>
                                 <a href="seo-cro-audit-uagc.html" class="action-btn">View</a>
@@ -1668,7 +1726,7 @@
                     <li><a href="index-old-backup.html">Previous hub page</a>
                         <span class="why">Backup of the 2025 four-pillar hub. Archived.</span></li>
                     <li>Search Console exports (<a href="Queries.csv">Queries</a>, <a href="Pages.csv">Pages</a>, <a href="Dates.csv">Dates</a>, <a href="Countries.csv">Countries</a>, <a href="Devices.csv">Devices</a>)
-                        <span class="why">Jul 2024 &ndash; Jul 2025, filtered to /online-degrees/. Historical only; the 2027 baseline needs a fresh export.</span></li>
+                        <span class="why">Jul 2024 &ndash; Jul 2025, filtered to /online-degrees/. Historical only; the 2027 baseline is the December 2026 Search Console pull in the strategy, section 2.1.1.</span></li>
                 </ul>
             </div>
         </section>
@@ -1801,7 +1859,7 @@
 
         function highlightMatch(text, query) {
             const regex = new RegExp(`(${query})`, 'gi');
-            return text.replace(regex, '<mark style="background: #FEF3C7; padding: 0 2px;">$1</mark>');
+            return text.replace(regex, '<mark style="background: #F9E17D; padding: 0 2px;">$1</mark>');
         }
 
         // Initialize search for both inputs

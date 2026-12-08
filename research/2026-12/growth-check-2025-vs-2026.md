@@ -87,7 +87,7 @@ These numbers come from the brainstorming-weblayout repo, as summarized in [webl
 
 - **GSC, whole uagc.edu domain, Apr 8 2025 – Apr 8 2026:** 1.73M clicks, 165.8M impressions, 1.04% CTR, average position 15.0. This covers the whole site, including the student portal, so it is a different scope from the audit's 0.056%. Don't present the move from 0.056% to 1.04% as growth.
 - **GSC clicks, Apr–Oct 2025 vs Oct 2025–Apr 2026:** homepage −41.6%, Writing Center −31.8%, management blog −49.7%. This matches the Semrush drop starting in Dec 2025.
-- **Leads, Oct 2025 – Mar 2026 vs Apr – Sep 2025:** undergraduate leads −45% (149K) and enrollments −32% (2,629). Graduate leads −13% (26.5K) and enrollments −30% (698).
+- **Leads, Oct 2025 – Mar 2026 vs Apr – Sep 2025:** undergraduate leads −45% and enrollments −32%. Graduate leads −13% and enrollments −30%.
 - **Implication:** Semrush, GSC and the lead data all point the same way. Organic visibility and lead volume fell from late 2025. The higher RFI rate in Contentsquare (section 3) more likely reflects fewer, higher-intent visitors than real growth.
 
 ## What's directly comparable

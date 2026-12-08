@@ -6,8 +6,6 @@
     <title>UAGC Strategic Reputation Recovery Analysis 2026</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://use.typekit.net/your-kit-id.css">
     <!-- Chart.js for interactive data visualization -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
     <!-- AOS (Animate On Scroll) library -->
@@ -28,7 +26,7 @@
             /* UAGC Neutral Colors - Official Brand Guidelines */
             --light-gray: #D0D0CE;         /* RGB: 208, 208, 206 | CMYK: 5, 3, 5, 11 | Pantone Cool Gray 2 */
             --dark-gray: #53565A;          /* RGB: 83, 86, 90 | CMYK: 44, 34, 22, 77 | Pantone Cool Gray 11 */
-            --tan: #D4B896;                /* Corrected tan color (assuming standard tan) */
+            --tan: #D6D2C4;                /* Corrected tan color (assuming standard tan) */
             
             /* UAGC Secondary Colors - Official Brand Guidelines */
             --river: #007D8A;              /* RGB: 0, 125, 138 | CMYK: 100, 0, 30, 26 | Pantone 7713 */
@@ -66,12 +64,12 @@
             --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
             
             /* Utility Colors */
-            --success-color: #10b981;
+            --success-color: #007D8A;
             --warning-color: var(--highlight-orange);
             --danger-color: var(--arizona-red);
             --info-color: var(--highlight-blue);
             --primary: var(--arizona-blue);
-            --success: #10b981;
+            --success: #007D8A;
             --danger: var(--arizona-red);
             --warning: var(--highlight-orange);
             --info: var(--highlight-blue);
@@ -704,7 +702,7 @@
         }
         
         .alert-success {
-            background: rgba(16, 185, 129, 0.08);
+            background: rgba(0,125,138, 0.08);
             border-left: 4px solid var(--success-color);
             color: var(--success-color);
         }
@@ -1239,7 +1237,7 @@
 
         .forecast-indicator {
             text-align: center;
-            background: rgba(255, 193, 7, 0.1);
+            background: rgba(239,150,0, 0.1);
             border-radius: var(--border-radius-lg);
             padding: var(--space-md);
         }
@@ -1270,23 +1268,23 @@
 
         /* Priority Action Box */
         .priority-action-box {
-            background: rgba(220, 53, 69, 0.05);
+            background: rgba(171,5,32, 0.05);
             border-radius: var(--border-radius-lg);
             padding: var(--space-lg);
-            border: 2px solid rgba(220, 53, 69, 0.2);
+            border: 2px solid rgba(171,5,32, 0.2);
         }
 
         .priority-badge {
             display: inline-flex;
             align-items: center;
             font-size: var(--text-sm);
-            box-shadow: 0 2px 8px rgba(220, 53, 69, 0.3);
+            box-shadow: 0 2px 8px rgba(171,5,32, 0.3);
         }
 
         /* Insights Panel */
         .insights-panel .alert {
-            background: rgba(255, 193, 7, 0.1);
-            border: 1px solid rgba(255, 193, 7, 0.2);
+            background: rgba(239,150,0, 0.1);
+            border: 1px solid rgba(239,150,0, 0.2);
         }
 
                  /* Academic Quality Cards */
@@ -1365,14 +1363,14 @@
              align-items: flex-start;
              margin-bottom: var(--space-lg);
              padding: var(--space-md);
-             background: rgba(40, 167, 69, 0.02);
+             background: rgba(0,125,138, 0.02);
              border-radius: var(--border-radius-lg);
              border-left: 4px solid var(--success);
              transition: all 0.2s ease;
          }
 
          .strength-items .strength-item:hover {
-             background: rgba(40, 167, 69, 0.05);
+             background: rgba(0,125,138, 0.05);
              transform: translateX(4px);
          }
 
@@ -1383,7 +1381,7 @@
          .strength-icon {
              width: 40px;
              height: 40px;
-             background: rgba(40, 167, 69, 0.1);
+             background: rgba(0,125,138, 0.1);
              border-radius: 50%;
              display: flex;
              align-items: center;
@@ -1428,12 +1426,12 @@
          }
 
          .concern-items .concern-item.high-priority {
-             background: rgba(220, 53, 69, 0.03);
+             background: rgba(171,5,32, 0.03);
              border-left-color: var(--danger);
          }
 
          .concern-items .concern-item.medium-priority {
-             background: rgba(255, 193, 7, 0.03);
+             background: rgba(239,150,0, 0.03);
              border-left-color: var(--warning);
          }
 
@@ -1442,11 +1440,11 @@
          }
 
          .concern-items .concern-item.high-priority:hover {
-             background: rgba(220, 53, 69, 0.06);
+             background: rgba(171,5,32, 0.06);
          }
 
          .concern-items .concern-item.medium-priority:hover {
-             background: rgba(255, 193, 7, 0.06);
+             background: rgba(239,150,0, 0.06);
          }
 
          .concern-items .concern-item:last-child {
@@ -1465,11 +1463,11 @@
          }
 
          .high-priority .concern-icon {
-             background: rgba(220, 53, 69, 0.1);
+             background: rgba(171,5,32, 0.1);
          }
 
          .medium-priority .concern-icon {
-             background: rgba(255, 193, 7, 0.1);
+             background: rgba(239,150,0, 0.1);
          }
 
          .high-priority .concern-icon i {
@@ -1512,12 +1510,12 @@
          }
 
          .high-priority .concern-impact {
-             background: rgba(220, 53, 69, 0.1);
+             background: rgba(171,5,32, 0.1);
              color: var(--danger);
          }
 
                    .medium-priority .concern-impact {
-              background: rgba(255, 193, 7, 0.1);
+              background: rgba(239,150,0, 0.1);
               color: var(--warning);
           }
 
@@ -1551,12 +1549,12 @@
 
           .marketing-concern-items .marketing-concern-item.critical-issue {
               border-left-color: var(--danger);
-              background: rgba(220, 53, 69, 0.02);
+              background: rgba(171,5,32, 0.02);
           }
 
           .marketing-concern-items .marketing-concern-item.high-issue {
               border-left-color: var(--warning);
-              background: rgba(255, 193, 7, 0.02);
+              background: rgba(239,150,0, 0.02);
           }
 
           .marketing-concern-items .marketing-concern-item:hover {
@@ -1579,7 +1577,7 @@
           .concern-indicator i {
               width: 50px;
               height: 50px;
-              background: rgba(220, 53, 69, 0.1);
+              background: rgba(171,5,32, 0.1);
               border-radius: 50%;
               display: flex;
               align-items: center;
@@ -1620,21 +1618,21 @@
           }
 
           .metric-badge.danger {
-              background: rgba(220, 53, 69, 0.1);
+              background: rgba(171,5,32, 0.1);
               color: var(--danger);
           }
 
           .metric-badge.warning {
-              background: rgba(255, 193, 7, 0.1);
+              background: rgba(239,150,0, 0.1);
               color: var(--warning);
           }
 
           /* Marketing Recommendations Card */
           .marketing-recommendations-card {
-              background: rgba(13, 202, 240, 0.05);
+              background: rgba(129,211,235, 0.05);
               border-radius: var(--border-radius-xl);
               padding: var(--space-xl);
-              border: 1px solid rgba(13, 110, 253, 0.1);
+              border: 1px solid rgba(0,118,168, 0.1);
               height: 100%;
           }
 
@@ -1643,13 +1641,13 @@
               align-items: center;
               margin-bottom: var(--space-lg);
               padding-bottom: var(--space-md);
-              border-bottom: 2px solid rgba(13, 110, 253, 0.1);
+              border-bottom: 2px solid rgba(0,118,168, 0.1);
           }
 
           .icon-wrapper-small {
               width: 50px;
               height: 50px;
-              background: rgba(13, 110, 253, 0.1);
+              background: rgba(0,118,168, 0.1);
               border-radius: 50%;
               display: flex;
               align-items: center;
@@ -1693,7 +1691,7 @@
           .recommendation-icon {
               width: 32px;
               height: 32px;
-              background: rgba(13, 110, 253, 0.1);
+              background: rgba(0,118,168, 0.1);
               border-radius: 50%;
               display: flex;
               align-items: center;
@@ -1751,12 +1749,12 @@
 
           .action-timeline .action-item.urgent {
               border-left: 4px solid var(--danger);
-              background: rgba(220, 53, 69, 0.02);
+              background: rgba(171,5,32, 0.02);
           }
 
           .action-timeline .action-item.high {
               border-left: 4px solid var(--warning);
-              background: rgba(255, 193, 7, 0.02);
+              background: rgba(239,150,0, 0.02);
           }
 
           .action-indicator {
@@ -1854,17 +1852,17 @@
 
           .strategy-timeline .strategy-item.transformational {
               border-left: 4px solid var(--success);
-              background: rgba(25, 135, 84, 0.02);
+              background: rgba(0,125,138, 0.02);
           }
 
           .strategy-timeline .strategy-item.strategic {
               border-left: 4px solid var(--primary);
-              background: rgba(13, 110, 253, 0.02);
+              background: rgba(0,118,168, 0.02);
           }
 
           .strategy-timeline .strategy-item.foundational {
               border-left: 4px solid var(--info);
-              background: rgba(13, 202, 240, 0.02);
+              background: rgba(129,211,235, 0.02);
           }
 
           .strategy-indicator {
@@ -1947,12 +1945,12 @@
           }
 
           .metric-target {
-              background: rgba(25, 135, 84, 0.1);
+              background: rgba(0,125,138, 0.1);
               color: var(--success);
           }
 
           .metric-current {
-              background: rgba(108, 117, 125, 0.1);
+              background: rgba(83,86,90, 0.1);
               color: var(--text-muted);
           }
 
@@ -1992,7 +1990,7 @@
               align-items: center;
               margin-bottom: var(--space-lg);
               padding: var(--space-md);
-              background: rgba(13, 202, 240, 0.05);
+              background: rgba(129,211,235, 0.05);
               border-radius: var(--border-radius-lg);
               border-left: 4px solid var(--info);
           }
@@ -2000,7 +1998,7 @@
           .category-icon {
               width: 40px;
               height: 40px;
-              background: rgba(13, 202, 240, 0.1);
+              background: rgba(129,211,235, 0.1);
               border-radius: 50%;
               display: flex;
               align-items: center;
@@ -2030,9 +2028,9 @@
           }
 
           .source-list .source-item:hover {
-              background: rgba(13, 202, 240, 0.02);
+              background: rgba(129,211,235, 0.02);
               transform: translateX(4px);
-              border-color: rgba(13, 202, 240, 0.2);
+              border-color: rgba(129,211,235, 0.2);
           }
 
           .source-list .source-item:last-child {
@@ -2068,10 +2066,10 @@
 
           /* Integrity Standards Card */
           .integrity-standards-card {
-              background: rgba(25, 135, 84, 0.05);
+              background: rgba(0,125,138, 0.05);
               border-radius: var(--border-radius-xl);
               padding: var(--space-xl);
-              border: 1px solid rgba(25, 135, 84, 0.1);
+              border: 1px solid rgba(0,125,138, 0.1);
           }
 
           .standards-header {
@@ -2079,7 +2077,7 @@
               align-items: center;
               margin-bottom: var(--space-lg);
               padding-bottom: var(--space-md);
-              border-bottom: 2px solid rgba(25, 135, 84, 0.1);
+              border-bottom: 2px solid rgba(0,125,138, 0.1);
           }
 
           .standards-title {
@@ -2117,7 +2115,7 @@
           .standard-icon {
               width: 32px;
               height: 32px;
-              background: rgba(25, 135, 84, 0.1);
+              background: rgba(0,125,138, 0.1);
               border-radius: 50%;
               display: flex;
               align-items: center;
@@ -2137,10 +2135,10 @@
 
           /* Additional References Card */
           .additional-references-card {
-              background: rgba(255, 193, 7, 0.05);
+              background: rgba(239,150,0, 0.05);
               border-radius: var(--border-radius-lg);
               padding: var(--space-lg);
-              border: 1px solid rgba(255, 193, 7, 0.2);
+              border: 1px solid rgba(239,150,0, 0.2);
           }
 
           .references-header {
@@ -2265,12 +2263,12 @@
           }
 
           .stat-item.critical {
-              border-color: rgba(220, 53, 69, 0.5);
-              background: rgba(220, 53, 69, 0.1);
+              border-color: rgba(171,5,32, 0.5);
+              background: rgba(171,5,32, 0.1);
           }
 
           .stat-item.critical:hover {
-              background: rgba(220, 53, 69, 0.15);
+              background: rgba(171,5,32, 0.15);
           }
 
           .stat-icon {
@@ -2287,7 +2285,7 @@
           }
 
           .stat-item.critical .stat-icon {
-              background: rgba(220, 53, 69, 0.3);
+              background: rgba(171,5,32, 0.3);
               color: #ffffff;
           }
 
@@ -2312,7 +2310,7 @@
           }
 
           .critical-score {
-              color: #ff6b6b;
+              color: #AB0520;
           }
 
           /* Footer Separator */
@@ -2336,11 +2334,11 @@
 
           /* Strategic Recommendations Enhanced Flow */
           .recommendations-intro {
-              background: rgba(13, 110, 253, 0.05);
+              background: rgba(0,118,168, 0.05);
               border-radius: var(--border-radius-xl);
               padding: var(--space-3xl);
               margin-bottom: var(--space-3xl);
-              border: 1px solid rgba(13, 110, 253, 0.1);
+              border: 1px solid rgba(0,118,168, 0.1);
           }
 
           .intro-title {
@@ -2562,12 +2560,12 @@
 
           .action-items .action-item.critical {
               border-left-color: var(--danger);
-              background: rgba(220, 53, 69, 0.02);
+              background: rgba(171,5,32, 0.02);
           }
 
           .action-items .action-item.high {
               border-left-color: var(--warning);
-              background: rgba(255, 193, 7, 0.02);
+              background: rgba(239,150,0, 0.02);
           }
 
           .action-items .action-item:hover {
@@ -2700,12 +2698,12 @@
           }
 
           .goal-metrics .current {
-              background: rgba(220, 53, 69, 0.1);
+              background: rgba(171,5,32, 0.1);
               color: var(--danger);
           }
 
           .goal-metrics .target {
-              background: rgba(25, 135, 84, 0.1);
+              background: rgba(0,125,138, 0.1);
               color: var(--success);
           }
 
@@ -2740,7 +2738,7 @@
               align-items: center;
               margin-bottom: var(--space-lg);
               padding-bottom: var(--space-md);
-              border-bottom: 2px solid rgba(25, 135, 84, 0.1);
+              border-bottom: 2px solid rgba(0,125,138, 0.1);
           }
 
           .goal-header i {
@@ -2791,11 +2789,11 @@
 
           /* Success Metrics Dashboard */
           .success-metrics {
-              background: rgba(25, 135, 84, 0.05);
+              background: rgba(0,125,138, 0.05);
               border-radius: var(--border-radius-xl);
               padding: var(--space-3xl);
               margin-top: var(--space-3xl);
-              border: 1px solid rgba(25, 135, 84, 0.1);
+              border: 1px solid rgba(0,125,138, 0.1);
           }
 
           .metrics-header {
@@ -3442,17 +3440,17 @@
 
          .risk-item.high-risk {
              border-left: 4px solid var(--danger);
-             background: rgba(220, 53, 69, 0.02);
+             background: rgba(171,5,32, 0.02);
          }
 
          .risk-item.medium-risk {
              border-left: 4px solid var(--warning);
-             background: rgba(255, 193, 7, 0.02);
+             background: rgba(239,150,0, 0.02);
          }
 
          .risk-item.low-risk {
              border-left: 4px solid var(--info);
-             background: rgba(13, 202, 240, 0.02);
+             background: rgba(129,211,235, 0.02);
          }
 
          .risk-label {
@@ -3710,7 +3708,7 @@
           }
 
           .rating-row:hover {
-              background: rgba(13, 110, 253, 0.02);
+              background: rgba(0,118,168, 0.02);
               border-radius: var(--border-radius);
               padding: var(--space-xs);
               margin: -var(--space-xs);
@@ -3756,17 +3754,17 @@
 
           .theme-card.negative {
               border-left: 4px solid var(--danger-color);
-              background: rgba(220, 53, 69, 0.02);
+              background: rgba(171,5,32, 0.02);
           }
 
           .theme-card.warning {
               border-left: 4px solid var(--warning-color);
-              background: rgba(255, 193, 7, 0.02);
+              background: rgba(239,150,0, 0.02);
           }
 
           .theme-card.positive {
               border-left: 4px solid var(--success-color);
-              background: rgba(25, 135, 84, 0.02);
+              background: rgba(0,125,138, 0.02);
           }
 
           .theme-icon {
@@ -3852,10 +3850,10 @@
           }
 
           .review-response {
-              background: rgba(13, 110, 253, 0.02);
+              background: rgba(0,118,168, 0.02);
               border-radius: var(--border-radius);
               padding: var(--space-md);
-              border: 1px solid rgba(13, 110, 253, 0.1);
+              border: 1px solid rgba(0,118,168, 0.1);
           }
 
           /* Action Plan Styles */
@@ -4071,7 +4069,7 @@
           }
 
           .review-snippet .review-response {
-              background: rgba(13, 110, 253, 0.05);
+              background: rgba(0,118,168, 0.05);
               padding: var(--space-md);
               border-radius: 8px;
               font-size: 0.9rem;
@@ -4080,7 +4078,7 @@
           }
 
           .review-insight {
-              background: rgba(255, 193, 7, 0.1);
+              background: rgba(239,150,0, 0.1);
               padding: var(--space-md);
               border-radius: 8px;
               font-size: 0.9rem;
@@ -4126,10 +4124,10 @@
           }
 
           .impact-summary {
-              background: rgba(25, 135, 84, 0.1);
+              background: rgba(0,125,138, 0.1);
               border-radius: 12px;
               padding: var(--space-lg);
-              border: 1px solid rgba(25, 135, 84, 0.2);
+              border: 1px solid rgba(0,125,138, 0.2);
           }
 
           .impact-header {
@@ -4150,7 +4148,7 @@
               font-size: 0.9rem;
               font-weight: 600;
               color: var(--text-secondary);
-              border: 1px solid rgba(25, 135, 84, 0.2);
+              border: 1px solid rgba(0,125,138, 0.2);
           }
 
           /* Enhanced Responsive Design */
@@ -4610,7 +4608,7 @@
         }
         .footer-stats .stat-item.critical .stat-icon {
             background: var(--arizona-red);
-            box-shadow: 0 0 20px rgba(220, 53, 69, 0.3);
+            box-shadow: 0 0 20px rgba(171,5,32, 0.3);
         }
         .footer-stats .stat-label {
             font-size: 0.75rem;
@@ -4662,11 +4660,11 @@
             letter-spacing: 0.03em;
         }
         .tool-badge i { font-size: 0.6rem; }
-        .tool-badge.gsc { border-color: rgba(66, 133, 244, 0.3); color: #8ab4f8; }
+        .tool-badge.gsc { border-color: rgba(0,118,168, 0.3); color: #8ab4f8; }
         .tool-badge.ga4 { border-color: rgba(234, 134, 45, 0.3); color: #f5a623; }
-        .tool-badge.kwe { border-color: rgba(16, 185, 129, 0.3); color: #6ee7b7; }
+        .tool-badge.kwe { border-color: rgba(0,125,138, 0.3); color: #6ee7b7; }
         .tool-badge.gt { border-color: rgba(219, 68, 55, 0.3); color: #f87171; }
-        .tool-badge.fc { border-color: rgba(239, 150, 0, 0.3); color: #fbbf24; }
+        .tool-badge.fc { border-color: rgba(239, 150, 0, 0.3); color: #EF9600; }
 
         /* --- Improved Print Styles --- */
         @media print {
@@ -4797,9 +4795,10 @@
             .table-sm { font-size: 0.72rem; }
         }
     </style>
+    <link rel="stylesheet" href="../assets/uagc-brand.css">
 </head>
 <body>
-<div id="strategy-2027-banner" role="note" style="background:#FFF7ED;border-bottom:3px solid #AB0520;color:#0C234B;font:15px/1.5 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;padding:12px 20px;position:relative;z-index:10000;"><strong>Reference (Dec 2026):</strong> This early-2026 analysis is kept for reference. The UAGC brand is being retired in favor of the University of Arizona brand. Program names and numbers here predate the Nov 2026 catalog changes; the catalog now has 57 programs (doctoral is DPS only; MPH is now MPS Community Health). See the <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Strategy-2027.md" style="color:#AB0520;font-weight:700;">2027 strategy</a>, the <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Domain-Migration-SEO-Plan.md" style="color:#AB0520;font-weight:700;">migration SEO plan</a>, or <a href="../index.html" style="color:#AB0520;font-weight:700;">the hub</a>.</div>
+<div id="strategy-2027-banner" role="note" style="background:#F1F1F0;border-top:4px solid #AB0520;border-bottom:1px solid #D0D0CE;color:#111111;font:16px/24px 'Proxima Nova','Helvetica Neue',Helvetica,Arial,sans-serif;padding:16px 24px;position:relative;z-index:10000;"><strong>Reference (Dec 2026):</strong> This early-2026 analysis is kept for reference. The UAGC brand is being retired in favor of the University of Arizona brand. Program names and numbers here predate the Nov 2026 catalog changes; the catalog now has 57 programs (doctoral is DPS only; MPH is now MPS Community Health). See the <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Strategy-2027.md" style="color:#AB0520;font-weight:700;">2027 strategy</a>, the <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Domain-Migration-SEO-Plan.md" style="color:#AB0520;font-weight:700;">migration SEO plan</a>, or <a href="../index.html" style="color:#AB0520;font-weight:700;">the hub</a>.</div>
 
     <!-- Scroll Progress Bar -->
     <div class="scroll-progress" id="scrollProgress"></div>
@@ -5114,7 +5113,7 @@
                             </div>
                         </div>
 
-                        <div class="mt-4 p-3 border border-warning rounded-3" style="background: rgba(255, 193, 7, 0.12);">
+                        <div class="mt-4 p-3 border border-warning rounded-3" style="background: rgba(239,150,0, 0.12);">
                             <h6 class="fw-bold mb-2" style="color: #664d03;">
                                 <i class="fas fa-clock me-2"></i>Priority Timeline (Q1-Q2 2026)
                             </h6>
@@ -5245,7 +5244,7 @@
                                     </ul>
                                 </div>
                                 <div class="col-md-4">
-                                    <div class="border border-warning rounded-2 p-3" style="background: rgba(255, 193, 7, 0.12);">
+                                    <div class="border border-warning rounded-2 p-3" style="background: rgba(239,150,0, 0.12);">
                                         <p class="small fw-bold mb-1" style="color: #664d03;">
                                             <i class="fas fa-info-circle me-1"></i>Disclaimer
                                         </p>
@@ -5266,7 +5265,7 @@
     <!-- Executive Summary → Metrics Wave -->
     <div class="section-divider" style="background: #ffffff;">
         <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
-            <path d="M0,20 C480,80 960,0 1440,50 L1440,80 L0,80 Z" fill="#f8f9fa"/>
+            <path d="M0,20 C480,80 960,0 1440,50 L1440,80 L0,80 Z" fill="#F1F1F0"/>
         </svg>
     </div>
 
@@ -5609,7 +5608,7 @@
     </section>
 
     <!-- Metrics → Reviews Wave -->
-    <div class="section-divider" style="background: #f8f9fa;">
+    <div class="section-divider" style="background: #F1F1F0;">
         <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
             <path d="M0,60 C240,20 480,70 720,30 C960,-10 1200,50 1440,20 L1440,80 L0,80 Z" fill="#ffffff"/>
         </svg>
@@ -5635,7 +5634,7 @@
                                 </tr>
                             </thead>
                             <tbody>
-                                <tr style="background: rgba(220, 53, 69, 0.05); border-left: 4px solid var(--danger-color);">
+                                <tr style="background: rgba(171,5,32, 0.05); border-left: 4px solid var(--danger-color);">
                                     <td><strong>Google Business Profile</strong> <i class="fab fa-google text-primary ms-1"></i></td>
                                     <td><span class="badge critical">2.3/5★</span></td>
                                     <td>1,247 reviews</td>
@@ -6164,7 +6163,7 @@
     <!-- Reviews → Legal Wave -->
     <div class="section-divider" style="background: #ffffff;">
         <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
-            <path d="M0,30 C360,70 720,10 1080,50 C1260,65 1380,25 1440,40 L1440,80 L0,80 Z" fill="#f8f9fa"/>
+            <path d="M0,30 C360,70 720,10 1080,50 C1260,65 1380,25 1440,40 L1440,80 L0,80 Z" fill="#F1F1F0"/>
         </svg>
     </div>
 
@@ -6260,7 +6259,7 @@
     </section>
 
     <!-- Legal → Competitors Wave -->
-    <div class="section-divider" style="background: #f8f9fa;">
+    <div class="section-divider" style="background: #F1F1F0;">
         <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
             <path d="M0,50 C480,10 960,70 1440,30 L1440,80 L0,80 Z" fill="#ffffff"/>
         </svg>
@@ -6438,7 +6437,7 @@
     <!-- Competitors → Marketing Wave -->
     <div class="section-divider" style="background: #ffffff;">
         <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
-            <path d="M0,40 C240,70 480,10 720,50 C960,80 1200,20 1440,45 L1440,80 L0,80 Z" fill="#f8f9fa"/>
+            <path d="M0,40 C240,70 480,10 720,50 C960,80 1200,20 1440,45 L1440,80 L0,80 Z" fill="#F1F1F0"/>
         </svg>
     </div>
 
@@ -6633,7 +6632,7 @@
     </section>
 
     <!-- Marketing → Academic Wave -->
-    <div class="section-divider" style="background: #f8f9fa;">
+    <div class="section-divider" style="background: #F1F1F0;">
         <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
             <path d="M0,20 C360,60 720,15 1080,55 C1260,70 1380,30 1440,40 L1440,80 L0,80 Z" fill="#ffffff"/>
         </svg>
@@ -6816,7 +6815,7 @@
     <!-- Academic → Recommendations Wave -->
     <div class="section-divider" style="background: #ffffff;">
         <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
-            <path d="M0,60 C480,20 960,70 1440,25 L1440,80 L0,80 Z" fill="#f8f9fa"/>
+            <path d="M0,60 C480,20 960,70 1440,25 L1440,80 L0,80 Z" fill="#F1F1F0"/>
         </svg>
     </div>
 
@@ -7281,7 +7280,7 @@
                             </div>
 
                             <!-- Impact Summary -->
-                            <div class="impact-summary mt-4 p-3" style="background: rgba(25, 135, 84, 0.08); border-radius: 12px; border: 1px solid rgba(25, 135, 84, 0.2);">
+                            <div class="impact-summary mt-4 p-3" style="background: rgba(0,125,138, 0.08); border-radius: 12px; border: 1px solid rgba(0,125,138, 0.2);">
                                 <h6 class="text-success mb-2">
                                     <i class="fas fa-chart-line me-2"></i>
                                     Expected 3-Year Impact
@@ -7336,9 +7335,9 @@
     </section>
 
     <!-- Recommendations → Monitoring Wave -->
-    <div class="section-divider" style="background: #f8f9fa;">
+    <div class="section-divider" style="background: #F1F1F0;">
         <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
-            <path d="M0,30 C360,70 720,10 1080,50 C1260,65 1380,25 1440,40 L1440,80 L0,80 Z" fill="#f8f9fa"/>
+            <path d="M0,30 C360,70 720,10 1080,50 C1260,65 1380,25 1440,40 L1440,80 L0,80 Z" fill="#F1F1F0"/>
         </svg>
     </div>
 
@@ -7500,7 +7499,7 @@
     </section>
 
     <!-- Content → Footer Wave -->
-    <div class="section-divider" style="background: #f8f9fa;">
+    <div class="section-divider" style="background: #F1F1F0;">
         <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
             <path d="M0,40 C360,0 720,70 1080,20 C1260,5 1380,45 1440,30 L1440,80 L0,80 Z" fill="#0C234B"/>
         </svg>

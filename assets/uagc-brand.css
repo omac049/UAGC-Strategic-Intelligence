@@ -1,0 +1,116 @@
+/*
+ * UAGC brand layer for the Strategic Intelligence reports.
+ * Internal-report surface: Proxima Nova only (no Extra Condensed), reskin palette,
+ * Arizona Blue table headers, Arizona Red underlined links, River/Orange/Blue semantics.
+ * Loaded last in <head> so it overrides each report's older tokens.
+ */
+
+:root {
+  /* Primary */
+  --arizona-red: #AB0520;
+  --arizona-red-dark: #990019;
+  --arizona-red-light: #C10121;
+  --arizona-blue: #0C234B;
+  --arizona-blue-dark: #05193C;
+  --arizona-blue-light: #092E6C;
+  --black: #111111;
+  --white: #FFFFFF;
+  --light-gray-30: #F1F1F0;
+  /* Secondary */
+  --sky: #81D3EB;
+  --sky-hover: #43A9C8;
+  --blue: #0076A8;
+  --light-gray: #D0D0CE;
+  --dark-gray: #53565A;
+  --tan: #D6D2C4;
+  --silver: #98A4AE;
+  --river: #007D8A;
+  --yellow: #F9E17D;
+  --orange: #EF9600;
+  --purple: #621244;
+
+  /* Aliases used by older report CSS */
+  --highlight-sky: var(--sky);
+  --highlight-blue: var(--blue);
+  --highlight-orange: var(--orange);
+  --highlight-purple: var(--purple);
+  --neutral-gray: var(--dark-gray);
+  --light-background: var(--light-gray-30);
+  --primary-color: var(--arizona-blue);
+  --primary-dark: var(--arizona-blue-dark);
+  --primary-light: var(--arizona-blue-light);
+  --accent-color: var(--arizona-red);
+  --success-color: var(--river);
+  --success-green: var(--river);
+  --warning-color: var(--orange);
+  --warning-orange: var(--orange);
+  --danger-color: var(--arizona-red);
+  --info-color: var(--blue);
+  --text-dark: var(--black);
+  --border-color: var(--light-gray);
+
+  --font-sans: 'Proxima Nova', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+/* Typography: one family for internal reports */
+body,
+h1, h2, h3, h4, h5, h6,
+p, li, td, th, label, button, input, select, textarea {
+  font-family: var(--font-sans) !important;
+}
+body { color: var(--black); }
+
+/* Inline links: Arizona Red, underlined; visited Purple */
+p a:not([class]), li a:not([class]), td a:not([class]), dd a:not([class]) {
+  color: var(--arizona-red);
+  text-decoration: underline;
+}
+p a:not([class]):hover, li a:not([class]):hover, td a:not([class]):hover, dd a:not([class]):hover,
+p a:not([class]):active, li a:not([class]):active, td a:not([class]):active, dd a:not([class]):active {
+  color: var(--arizona-red-dark);
+}
+p a:not([class]):visited, li a:not([class]):visited, td a:not([class]):visited, dd a:not([class]):visited {
+  color: var(--purple);
+}
+
+/* Data tables: report pattern */
+table { border-collapse: collapse; }
+table thead th,
+table > tr:first-child > th {
+  background: var(--arizona-blue) !important;
+  color: var(--white) !important;
+  font-weight: 600 !important;
+  font-size: 14px;
+  border: 1px solid var(--light-gray);
+}
+:where(table tbody tr:nth-child(even)) > td { background-color: var(--light-gray-30); }
+table td { border-color: var(--light-gray); }
+
+/* Print: letter, 0.5in margin */
+@media print {
+  @page { size: letter; margin: 0.5in; }
+  #strategy-2027-banner { border-bottom-width: 1px; }
+}
+
+/* Bootstrap 5 token overrides (reports that load Bootstrap) */
+:root {
+  --bs-primary: #0076A8; --bs-primary-rgb: 0, 118, 168;
+  --bs-secondary: #53565A; --bs-secondary-rgb: 83, 86, 90;
+  --bs-success: #007D8A; --bs-success-rgb: 0, 125, 138;
+  --bs-info: #0076A8; --bs-info-rgb: 0, 118, 168;
+  --bs-warning: #EF9600; --bs-warning-rgb: 239, 150, 0;
+  --bs-danger: #AB0520; --bs-danger-rgb: 171, 5, 32;
+  --bs-dark: #0C234B; --bs-dark-rgb: 12, 35, 75;
+  --bs-light: #F1F1F0; --bs-light-rgb: 241, 241, 240;
+  --bs-body-color: #111111; --bs-body-font-family: var(--font-sans);
+  --bs-link-color: #AB0520; --bs-link-color-rgb: 171, 5, 32;
+  --bs-link-hover-color: #990019; --bs-link-hover-color-rgb: 153, 0, 25;
+  --bs-border-color: #D0D0CE;
+  --bs-info-bg-subtle: #F1F1F0; --bs-info-border-subtle: #81D3EB; --bs-info-text-emphasis: #0C234B;
+  --bs-primary-bg-subtle: #F1F1F0; --bs-primary-border-subtle: #81D3EB; --bs-primary-text-emphasis: #0C234B;
+  --bs-success-bg-subtle: #F1F1F0; --bs-success-border-subtle: #007D8A; --bs-success-text-emphasis: #0C234B;
+  --bs-warning-bg-subtle: #F1F1F0; --bs-warning-border-subtle: #EF9600; --bs-warning-text-emphasis: #111111;
+  --bs-danger-bg-subtle: #F1F1F0; --bs-danger-border-subtle: #AB0520; --bs-danger-text-emphasis: #990019;
+}
+.btn-primary { --bs-btn-bg: #AB0520; --bs-btn-border-color: #AB0520; --bs-btn-hover-bg: #990019; --bs-btn-hover-border-color: #990019; --bs-btn-active-bg: #990019; }
+.alert { border-radius: 8px; }

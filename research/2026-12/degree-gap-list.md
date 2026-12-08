@@ -8,7 +8,7 @@ checked: 2026-12-08
 **Sources used**
 - Live uagc.edu, checked in a browser on Dec 8, 2026: the bachelor's, master's and doctoral listing pages, plus about 25 program URLs tested one by one.
 - UAGC press releases (six programs relaunched Nov 10, 2025; MPS Leadership Apr 28, 2026; DPS Apr 7, 2026) and the 2026–27 catalog addendum and supplements.
-- `brainstorming-weblayout`: `prototypes/src/lib/program-data.ts`, `rfi-form-data.ts`, `organic-online-degrees-data.ts`, `data/lightcast-embed-codes.csv` and `data/lead-funnel/program_data.json`.
+- `brainstorming-weblayout`: `prototypes/src/lib/program-data.ts`, `rfi-form-data.ts`, `organic-online-degrees-data.ts`, `data/lightcast-embed-codes.csv` and the Groundwork lead-funnel data (counts not published here).
 - `UAGC-Strategic-Intelligence`: the 2025 roadmap, the priority list, the 2026 PDF, and `Pages.csv` (GSC page clicks, Jul 2024 to Jul 2025).
 
 This builds on `weblayout-project-map.md` §4 and doesn't repeat it.
@@ -21,23 +21,23 @@ This builds on `weblayout-project-map.md` §4 and doesn't repeat it.
 
 ## 2. Program changes since the strategy docs (summer 2025)
 
-| Program | Change | Date | Lead data (Oct 2025–Mar 2026) |
-|---|---|---|---|
-| BA Business Economics | Relaunched | Classes Jan 6, 2026 | 838 leads, 11 enrollments |
-| BA Communication Studies | Relaunched | Jan 6, 2026 | 604 / 11 |
-| BA Health and Wellness | Relaunched | Jan 6, 2026 | 3,095 / 31 |
-| BA Social Science → **BA Applied Social Science** | Relaunched, then renamed | Jan 2026; renamed Nov 2026 | 296 / 5 |
-| BA Supply Chain Management | Relaunched | Jan 6, 2026 | 746 / 33 (best conversion of the new programs) |
-| MA Teaching and Learning with Technology | Relaunched | Jan 6, 2026 | 277 / 1 |
-| **DPS Organizational Leadership** | New | Starts Jul 7, 2026 | Not in the data yet |
-| **MPS Leadership** | New | Starts Jul 7, 2026 | Not in the data yet |
-| **MPS Community Health** | New, replaces the MPH | Nov 2026 | MPH had 1,337 / 26 |
-| BA Psychology → **BA Applied Psychology** | Renamed | Nov 2026 | 8,571 / 146 (4th-largest undergrad program) |
-| BA Liberal Arts → **BA Applied Liberal Arts** | Renamed | Nov 2026 | 2,212 / 27 |
-| BA Business Leadership → **BA Leadership** | Renamed | Nov 2026 | 3,276 / 71 |
-| BA Sociology | Retired | Nov 2026 | 1,519 / 28 (still drawing leads) |
-| Master of Public Health | Retired (see MPS above) | Nov 2026 | — |
-| PhD Ed, PhD Human Services, PhD ODL, PsyD, MSN | Gone from the live catalog | By 2026 | 22–25 leads each |
+| Program | Change | Date |
+|---|---|---|
+| BA Business Economics | Relaunched | Classes Jan 6, 2026 |
+| BA Communication Studies | Relaunched | Jan 6, 2026 |
+| BA Health and Wellness | Relaunched | Jan 6, 2026 |
+| BA Social Science → **BA Applied Social Science** | Relaunched, then renamed | Jan 2026; renamed Nov 2026 |
+| BA Supply Chain Management | Relaunched | Jan 6, 2026 |
+| MA Teaching and Learning with Technology | Relaunched | Jan 6, 2026 |
+| **DPS Organizational Leadership** | New | Starts Jul 7, 2026 |
+| **MPS Leadership** | New | Starts Jul 7, 2026 |
+| **MPS Community Health** | New, replaces the MPH | Nov 2026 |
+| BA Psychology → **BA Applied Psychology** | Renamed | Nov 2026 |
+| BA Liberal Arts → **BA Applied Liberal Arts** | Renamed | Nov 2026 |
+| BA Business Leadership → **BA Leadership** | Renamed | Nov 2026 |
+| BA Sociology | Retired (still drawing leads) | Nov 2026 |
+| Master of Public Health | Retired (see MPS above) | Nov 2026 |
+| PhD Ed, PhD Human Services, PhD ODL, PsyD, MSN | Gone from the live catalog | By 2026 |
 
 ## 3. Live URL problems (checked Dec 8)
 

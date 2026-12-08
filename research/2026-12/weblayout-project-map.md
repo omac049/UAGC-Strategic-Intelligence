@@ -131,7 +131,7 @@ Known gaps:
 - **Caution:** the old 0.056% CTR (45.7M impressions, 25.8K clicks) is a different, narrower scope. The new number includes student portal and login traffic. Do not compare them directly.
 - **Organic decline, Apr–Oct 2025 vs Oct 2025–Apr 2026 (GSC clicks):** homepage −41.6%, Writing Center −31.8%, management blog −49.7%.
 - **GA4, 12 months:** about 11.1M sessions and 348,285 conversions. Mobile is 60% of sessions. Organic: 1.57M sessions and 27,741 conversions. AI traffic: 21,458 sessions.
-- **Leads, Oct 2025 to Mar 2026 vs Apr to Sep 2025:** undergrad 149,356 leads (−45%) and 2,629 enrollments (−32%). Grad 26,467 leads (−13%) and 698 enrollments (−30%). "Navigational" (brand/organic) traffic gave about 44% of enrollments.
+- **Leads, Oct 2025 to Mar 2026 vs Apr to Sep 2025:** undergrad leads −45% and enrollments −32%; grad leads −13% and enrollments −30%. "Navigational" (brand/organic) traffic gave about 44% of enrollments.
 - **Blog:** the PhD vs doctorate post had 148,831 landing sessions and 21 conversions.
 - **Not in the repo:** GSC data after Apr 2026, GA4 data after Mar 2026, and any results from Phase 2 tests.
 - **Current test:** the Omar A/B test (Optimizely 50/50, started Dec 1 2026, about 28 days) compares content-rich "optimized" pages to online-programs-v8, request-info-v5 and online-programs-v7. Its KPI is inquiry to app start and the 14-day decision rate. A scorecard is due early Jan 2027.

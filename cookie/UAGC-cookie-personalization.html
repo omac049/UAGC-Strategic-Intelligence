@@ -58,8 +58,8 @@
     .bg-dark-alt { background-color: #1a1a1a !important; }
     .bg-dark-elevated { background-color: #1e1e1e !important; }
     .bg-dark-surface { background-color: #2a2a2a !important; }
-    .bg-light-surface { background-color: #f8f9fa !important; }
-    .bg-neutral-light { background-color: #e9ecef !important; }
+    .bg-light-surface { background-color: #F1F1F0 !important; }
+    .bg-neutral-light { background-color: #D0D0CE !important; }
     
     /* Background Color with Opacity Utilities */
     .bg-white-10 { background-color: rgba(255, 255, 255, 0.1) !important; }
@@ -94,8 +94,8 @@
     .shadow-heavy { box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5) !important; }
     .shadow-light { box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2) !important; }
     .shadow-focus { box-shadow: 0 0 0 0.25rem rgba(239, 150, 0, 0.25) !important; }
-    .shadow-focus-success { box-shadow: 0 0 0 0.25rem rgba(40, 167, 69, 0.25) !important; }
-    .shadow-focus-warning { box-shadow: 0 0 0 0.25rem rgba(251, 191, 36, 0.25) !important; }
+    .shadow-focus-success { box-shadow: 0 0 0 0.25rem rgba(0,125,138, 0.25) !important; }
+    .shadow-focus-warning { box-shadow: 0 0 0 0.25rem rgba(239,150,0, 0.25) !important; }
     .shadow-white { box-shadow: 0 0 10px rgba(255, 255, 255, 0.1) !important; }
     
     /* UAGC Component Classes - For Common Patterns */
@@ -137,7 +137,7 @@
     }
     
     .uagc-btn--green {
-      background-color: var(--highlight-green, #28a745);
+      background-color: var(--highlight-green, #007D8A);
       color: white;
     }
     
@@ -607,8 +607,8 @@
     }
     
     .component-card-header {
-      background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
-      border-bottom: 2px solid #007bff;
+      background: linear-gradient(135deg, #F1F1F0 0%, #D0D0CE 100%);
+      border-bottom: 2px solid #0076A8;
       padding: 1rem 1.25rem;
     }
     
@@ -625,7 +625,7 @@
     }
     
     .component-table th {
-      background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+      background: linear-gradient(135deg, #F1F1F0 0%, #D0D0CE 100%);
       font-weight: 600;
       border: none;
       padding: 0.75rem;
@@ -638,7 +638,7 @@
     }
     
     .component-table tbody tr:hover {
-      background-color: rgba(0, 123, 255, 0.05);
+      background-color: rgba(0,118,168, 0.05);
     }
     
     /* Alert Component Template (8 instances identified) */
@@ -651,17 +651,17 @@
     }
     
     .component-alert-info {
-      border-left-color: #17a2b8;
+      border-left-color: #0076A8;
       background: linear-gradient(135deg, #d1ecf1 0%, #bee5eb 100%);
     }
     
     .component-alert-success {
-      border-left-color: #28a745;
+      border-left-color: #007D8A;
       background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
     }
     
     .component-alert-warning {
-      border-left-color: #ffc107;
+      border-left-color: #EF9600;
       background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
     }
     
@@ -674,7 +674,7 @@
     }
     
     .component-badge-authority {
-      background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+      background: linear-gradient(135deg, #0076A8 0%, #092E6C 100%);
       color: white;
     }
     
@@ -684,12 +684,12 @@
     }
     
     .component-badge-technical {
-      background: linear-gradient(135deg, #28a745 0%, #1e7e34 100%);
+      background: linear-gradient(135deg, #007D8A 0%, #1e7e34 100%);
       color: white;
     }
     
     .component-badge-operational {
-      background: linear-gradient(135deg, #fd7e14 0%, #e55a00 100%);
+      background: linear-gradient(135deg, #EF9600 0%, #e55a00 100%);
       color: white;
     }
     
@@ -708,12 +708,12 @@
     }
     
     .component-btn-primary {
-      background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+      background: linear-gradient(135deg, #0076A8 0%, #092E6C 100%);
       color: white;
     }
     
     .component-btn-success {
-      background: linear-gradient(135deg, #28a745 0%, #1e7e34 100%);
+      background: linear-gradient(135deg, #007D8A 0%, #1e7e34 100%);
       color: white;
     }
     
@@ -728,7 +728,7 @@
     .component-progress-bar {
       border-radius: 0.5rem;
       transition: width 0.6s ease;
-      background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+      background: linear-gradient(135deg, #0076A8 0%, #092E6C 100%);
     }
     
     /* Tab Component Template (4 instances identified) */
@@ -741,17 +741,17 @@
     
     .component-tabs .nav-link.active {
       background: white;
-      border-color: #dee2e6 #dee2e6 white;
-      color: #007bff;
+      border-color: #D0D0CE #D0D0CE white;
+      color: #0076A8;
     }
     
     .component-tabs .nav-link:hover {
-      background: rgba(0, 123, 255, 0.05);
+      background: rgba(0,118,168, 0.05);
     }
     
     /* Timeline Component Template (3 instances identified) */
     .component-timeline {
-      border-left: 4px solid #007bff;
+      border-left: 4px solid #0076A8;
       padding-left: 1.5rem;
       margin-left: 1rem;
       position: relative;
@@ -764,7 +764,7 @@
       top: 0;
       width: 12px;
       height: 12px;
-      background: #007bff;
+      background: #0076A8;
       border-radius: 50%;
     }
     
@@ -772,21 +772,21 @@
     .component-metric {
       text-align: center;
       padding: 1.5rem;
-      background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+      background: linear-gradient(135deg, #F1F1F0 0%, #ffffff 100%);
       border-radius: 0.75rem;
-      border: 1px solid rgba(0, 123, 255, 0.1);
+      border: 1px solid rgba(0,118,168, 0.1);
     }
     
     .component-metric-value {
       font-size: 2rem;
       font-weight: 700;
-      color: #007bff;
+      color: #0076A8;
       margin-bottom: 0.5rem;
     }
     
     .component-metric-label {
       font-size: 0.875rem;
-      color: #6c757d;
+      color: #53565A;
       text-transform: uppercase;
       letter-spacing: 0.5px;
     }
@@ -798,9 +798,10 @@
     /* - CSS classes replace inline styles improving performance and consistency */
     /* - Estimated total HTML reduction: 30% (target achieved) */
   </style>
+    <link rel="stylesheet" href="../assets/uagc-brand.css">
 </head>
 <body>
-<div id="strategy-2027-banner" role="note" style="background:#FFF7ED;border-bottom:3px solid #AB0520;color:#0C234B;font:15px/1.5 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;padding:12px 20px;position:relative;z-index:10000;"><strong>2025 reference (Dec 2026):</strong> This 2025 framework was absorbed into Project Groundwork. Program names and numbers here are as of 2025; the catalog now has 57 programs (doctoral is DPS only; MPH is now MPS Community Health). See the <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Strategy-2027.md" style="color:#AB0520;font-weight:700;">2027 strategy</a>, the <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Domain-Migration-SEO-Plan.md" style="color:#AB0520;font-weight:700;">migration SEO plan</a>, or <a href="../index.html" style="color:#AB0520;font-weight:700;">the hub</a>.</div>
+<div id="strategy-2027-banner" role="note" style="background:#F1F1F0;border-top:4px solid #AB0520;border-bottom:1px solid #D0D0CE;color:#111111;font:16px/24px 'Proxima Nova','Helvetica Neue',Helvetica,Arial,sans-serif;padding:16px 24px;position:relative;z-index:10000;"><strong>2025 reference (Dec 2026):</strong> This 2025 framework was absorbed into Project Groundwork. Program names and numbers here are as of 2025; the catalog now has 57 programs (doctoral is DPS only; MPH is now MPS Community Health). See the <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Strategy-2027.md" style="color:#AB0520;font-weight:700;">2027 strategy</a>, the <a href="https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/UAGC-Domain-Migration-SEO-Plan.md" style="color:#AB0520;font-weight:700;">migration SEO plan</a>, or <a href="../index.html" style="color:#AB0520;font-weight:700;">the hub</a>.</div>
 
   <!-- Hub Navigation Breadcrumb -->
   <div style="background: #0C234B; color: white; padding: 0.75rem 2rem; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">
@@ -2487,7 +2488,7 @@
         
         #generatedUrl {
           font-size: 0.875rem;
-          background-color: #f8f9fa;
+          background-color: #F1F1F0;
         }
         
         .example-url {
@@ -2517,8 +2518,8 @@
         
         /* Cascading dropdown visual feedback */
         .form-select.updated {
-          border-color: #28a745;
-          box-shadow: 0 0 0 0.25rem rgba(40, 167, 69, 0.25);
+          border-color: #007D8A;
+          box-shadow: 0 0 0 0.25rem rgba(0,125,138, 0.25);
           transition: all 0.3s ease;
         }
         
@@ -2526,7 +2527,7 @@
         .form-select optgroup {
           font-weight: 600;
           color: #495057;
-          background-color: #e9ecef;
+          background-color: #D0D0CE;
         }
         
         .form-select option {
@@ -2542,7 +2543,7 @@
         /* Cascading dropdown helper text */
         .cascading-info {
           font-size: 0.875rem;
-          color: #6c757d;
+          color: #53565A;
           font-style: italic;
         }
         
@@ -2777,7 +2778,7 @@
     <div class="row mb-4">
       <div class="col-md-12">
         <!-- User-centered design approach intro -->
-        <div class="alert alert-info border-0 mb-4" style="background: linear-gradient(45deg, rgba(81, 211, 235, 0.1), rgba(0, 118, 168, 0.1));">
+        <div class="alert alert-info border-0 mb-4" style="background: linear-gradient(45deg, rgba(129,211,235, 0.1), rgba(0, 118, 168, 0.1));">
           <div class="d-flex align-items-start">
             <i class="bi bi-lightbulb-fill text-info me-3 mt-1"></i>
             <div>
@@ -2795,7 +2796,7 @@
         
         <p class="mb-3">The UAGC digital ecosystem employs <strong>meaningful navigation patterns</strong> that align with user goals and behavioral research, with URL structure reflecting specific user intents rather than generic categories:</p>
         
-        <div class="journey-stages-container p-4 bg-gradient rounded-lg mb-4" style="background: linear-gradient(135deg, #f8f9fa, #e9ecef);">
+        <div class="journey-stages-container p-4 bg-gradient rounded-lg mb-4" style="background: linear-gradient(135deg, #F1F1F0, #D0D0CE);">
           <div class="d-flex align-items-center justify-content-between mb-4">
             <h6 class="mb-0 d-flex align-items-center">
               <i class="bi bi-map me-2 text-primary"></i>
@@ -3183,7 +3184,7 @@
         </div>
         
         <!-- Enhanced Audience-specific navigation -->
-        <div class="audience-segments-container p-4 bg-gradient rounded-lg mb-4" style="background: linear-gradient(135deg, #f8f9fa, #e9ecef);">
+        <div class="audience-segments-container p-4 bg-gradient rounded-lg mb-4" style="background: linear-gradient(135deg, #F1F1F0, #D0D0CE);">
           <div class="d-flex align-items-center justify-content-between mb-4">
             <h6 class="mb-0 d-flex align-items-center">
               <i class="bi bi-people me-2 text-primary"></i>
@@ -3490,7 +3491,7 @@
         localStorage.setItem('navigation_analytics', JSON.stringify(navAnalytics));
         
         // Visual feedback
-        element.style.background = 'rgba(40, 167, 69, 0.1)';
+        element.style.background = 'rgba(0,125,138, 0.1)';
         setTimeout(() => {
           element.style.background = '';
         }, 200);
@@ -4670,7 +4671,7 @@
 
         <!-- Technical Implementation Overview -->
         <div class="card mb-4">
-          <div class="card-header bg-gradient text-white" style="background: linear-gradient(135deg, #6c757d, #495057);">
+          <div class="card-header bg-gradient text-white" style="background: linear-gradient(135deg, #53565A, #495057);">
             <div class="d-flex align-items-center">
               <i class="bi bi-gear-fill me-2"></i>
               <strong class="text-black">Technical Implementation Challenges</strong>
@@ -4720,7 +4721,7 @@
             <div class="row">
               <!-- Public Domain -->
               <div class="col-lg-4 mb-3">
-                <div class="domain-group border rounded p-3 h-100" style="background: linear-gradient(135deg, #e3f2fd, #f5f5f5); border-left: 4px solid #2196f3 !important;">
+                <div class="domain-group border rounded p-3 h-100" style="background: linear-gradient(135deg, #e3f2fd, #F1F1F0); border-left: 4px solid #2196f3 !important;">
                   <div class="domain-header text-center mb-3">
                     <div class="domain-icon bg-primary text-white rounded-circle mx-auto mb-2 d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
                       <i class="bi bi-globe" style="font-size: 1.5rem;"></i>
@@ -4749,7 +4750,7 @@
 
               <!-- Email/Application Domain -->
               <div class="col-lg-4 mb-3">
-                <div class="domain-group border rounded p-3 h-100" style="background: linear-gradient(135deg, #fff3e0, #f5f5f5); border-left: 4px solid #ff9800 !important;">
+                <div class="domain-group border rounded p-3 h-100" style="background: linear-gradient(135deg, #fff3e0, #F1F1F0); border-left: 4px solid #ff9800 !important;">
                   <div class="domain-header text-center mb-3">
                     <div class="domain-icon bg-warning text-dark rounded-circle mx-auto mb-2 d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
                       <i class="bi bi-envelope-at" style="font-size: 1.5rem;"></i>
@@ -4782,7 +4783,7 @@
 
               <!-- Secure Portal Domain -->
               <div class="col-lg-4 mb-3">
-                <div class="domain-group border rounded p-3 h-100" style="background: linear-gradient(135deg, #e8f5e8, #f5f5f5); border-left: 4px solid #4caf50 !important;">
+                <div class="domain-group border rounded p-3 h-100" style="background: linear-gradient(135deg, #e8f5e8, #F1F1F0); border-left: 4px solid #4caf50 !important;">
                   <div class="domain-header text-center mb-3">
                     <div class="domain-icon bg-success text-white rounded-circle mx-auto mb-2 d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
                       <i class="bi bi-shield-lock" style="font-size: 1.5rem;"></i>
@@ -5107,7 +5108,7 @@
           left: 50%;
           width: calc(100% + 2rem);
           height: 2px;
-          background: linear-gradient(90deg, #dee2e6, #6c757d, #dee2e6);
+          background: linear-gradient(90deg, #D0D0CE, #53565A, #D0D0CE);
           z-index: 1;
         }
 
@@ -5125,7 +5126,7 @@
         }
 
         .step-technical {
-          background: #f8f9fa;
+          background: #F1F1F0;
           border-radius: 4px;
           padding: 0.5rem;
           margin-top: 0.5rem;
@@ -5285,22 +5286,22 @@
         
         .journey-table .awareness-row .stage-cell {
           border-left-color: #0dcaf0;
-          background-color: rgba(13, 202, 240, 0.1);
+          background-color: rgba(129,211,235, 0.1);
         }
         
         .journey-table .consideration-row .stage-cell {
-          border-left-color: #0d6efd;
-          background-color: rgba(13, 110, 253, 0.1);
+          border-left-color: #0076A8;
+          background-color: rgba(0,118,168, 0.1);
         }
         
         .journey-table .engagement-row .stage-cell {
           border-left-color: #198754;
-          background-color: rgba(25, 135, 84, 0.1);
+          background-color: rgba(0,125,138, 0.1);
         }
         
         .journey-table .application-row .stage-cell {
-          border-left-color: #ffc107;
-          background-color: rgba(255, 193, 7, 0.1);
+          border-left-color: #EF9600;
+          background-color: rgba(239,150,0, 0.1);
         }
         
         .journey-table .stage-icon {
@@ -5320,7 +5321,7 @@
         }
         
         .journey-table .consideration-row .stage-icon {
-          background-color: #0d6efd;
+          background-color: #0076A8;
           color: white;
         }
         
@@ -5330,7 +5331,7 @@
         }
         
         .journey-table .application-row .stage-icon {
-          background-color: #ffc107;
+          background-color: #EF9600;
           color: black;
         }
         
@@ -5355,22 +5356,22 @@
         }
         
         .journey-table .awareness-row .trigger-badge {
-          background-color: rgba(13, 202, 240, 0.2);
+          background-color: rgba(129,211,235, 0.2);
           color: #0a6b80;
         }
         
         .journey-table .consideration-row .trigger-badge {
-          background-color: rgba(13, 110, 253, 0.2);
+          background-color: rgba(0,118,168, 0.2);
           color: #084298;
         }
         
         .journey-table .engagement-row .trigger-badge {
-          background-color: rgba(25, 135, 84, 0.2);
+          background-color: rgba(0,125,138, 0.2);
           color: #0f5132;
         }
         
         .journey-table .application-row .trigger-badge {
-          background-color: rgba(255, 193, 7, 0.2);
+          background-color: rgba(239,150,0, 0.2);
           color: #997404;
         }
         
@@ -5447,7 +5448,7 @@
         /* Print styles for journey table */
         @media print {
           .journey-table thead th {
-            background-color: #f0f0f0 !important;
+            background-color: #F1F1F0 !important;
             color: black !important;
             border: 1px solid #ddd !important;
           }
@@ -5936,11 +5937,11 @@ document.addEventListener('DOMContentLoaded', function() {
 
     <!-- RFI Data Integration & Lead API Flow -->
     <div class="card mb-4">
-      <div class="card-header bg-gradient text-white" style="background: linear-gradient(135deg, #0d6efd, #0a58ca);">
+      <div class="card-header bg-gradient text-white" style="background: linear-gradient(135deg, #0076A8, #0a58ca);">
         <div class="d-flex align-items-center justify-content-between">
           <div>
-            <h3 class="h5 mb-0" style="color: #0d6efd;"><i class="bi bi-diagram-3-fill me-2"></i>RFI Data Integration & Lead API Flow</h3>
-            <small class="opacity-75" style="color: #0d6efd;">Comprehensive Field Mapping & Automated Data Pipeline</small>
+            <h3 class="h5 mb-0" style="color: #0076A8;"><i class="bi bi-diagram-3-fill me-2"></i>RFI Data Integration & Lead API Flow</h3>
+            <small class="opacity-75" style="color: #0076A8;">Comprehensive Field Mapping & Automated Data Pipeline</small>
           </div>
           <div class="badge bg-light text-dark">
             <i class="bi bi-arrow-right me-1"></i>
@@ -7055,7 +7056,7 @@ document.addEventListener('DOMContentLoaded', function() {
       <style>
         /* Cookie Demo Styles */
         .cookie-demo .demo-browser {
-          background: #f8f9fa;
+          background: #F1F1F0;
           border-radius: 8px;
           overflow: hidden;
         }
@@ -7069,7 +7070,7 @@ document.addEventListener('DOMContentLoaded', function() {
           width: 12px;
           height: 12px;
           border-radius: 50%;
-          background: #dee2e6;
+          background: #D0D0CE;
         }
         
         .cookie-consent-banner {
@@ -7624,7 +7625,7 @@ class ContentPersonalizer {
 <style>
   /* Demo browser styling */
   .demo-browser-header {
-    background-color: #f5f5f5;
+    background-color: #F1F1F0;
     transition: background-color 0.3s ease;
   }
   
@@ -7954,7 +7955,7 @@ class ContentPersonalizer {
                   <h6 class="mb-2">Popular Programs for Military Students</h6>
                   <div class="row">
                     <div class="col-md-4 mb-2">
-                      <div class="card border-0" style="background-color: #f8f9fa;">
+                      <div class="card border-0" style="background-color: #F1F1F0;">
                         <div class="card-body p-2">
                           <h6 class="card-title mb-0 small">Criminal Justice</h6>
                           <small class="text-muted">Bachelor's & Master's</small>
@@ -7962,7 +7963,7 @@ class ContentPersonalizer {
                       </div>
                     </div>
                     <div class="col-md-4 mb-2">
-                      <div class="card border-0" style="background-color: #f8f9fa;">
+                      <div class="card border-0" style="background-color: #F1F1F0;">
                         <div class="card-body p-2">
                           <h6 class="card-title mb-0 small">Cybersecurity</h6>
                           <small class="text-muted">Bachelor's & Master's</small>
@@ -7970,7 +7971,7 @@ class ContentPersonalizer {
                       </div>
                     </div>
                     <div class="col-md-4 mb-2">
-                      <div class="card border-0" style="background-color: #f8f9fa;">
+                      <div class="card border-0" style="background-color: #F1F1F0;">
                         <div class="card-body p-2">
                           <h6 class="card-title mb-0 small">Business Administration</h6>
                           <small class="text-muted">Bachelor's & Master's</small>
@@ -9112,7 +9113,7 @@ class ContentPersonalizer {
         }
         
         .card-header {
-          background-color: #f0f0f0 !important;
+          background-color: #F1F1F0 !important;
           color: #000 !important;
           border-bottom: 1pt solid #ccc !important;
           padding: 0.1in !important;
@@ -9127,7 +9128,7 @@ class ContentPersonalizer {
         }
         
         .table th {
-          background-color: #f0f0f0 !important;
+          background-color: #F1F1F0 !important;
           color: #000 !important;
           border: 1pt solid #ccc !important;
           padding: 0.05in !important;
@@ -9148,7 +9149,7 @@ class ContentPersonalizer {
         .progress {
           border: 1pt solid #ccc !important;
           height: 0.2in !important;
-          background-color: #f0f0f0 !important;
+          background-color: #F1F1F0 !important;
         }
         
         .progress-bar {
@@ -9161,7 +9162,7 @@ class ContentPersonalizer {
         /* Badge and icon adjustments */
         .badge {
           border: 1pt solid #ccc !important;
-          background-color: #f0f0f0 !important;
+          background-color: #F1F1F0 !important;
           color: #000 !important;
           padding: 0.03in 0.05in !important;
           font-weight: normal !important;

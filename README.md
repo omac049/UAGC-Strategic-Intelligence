@@ -33,8 +33,8 @@ This repository holds the UAGC digital and content strategy, the research behind
   - **MPS in Community Health** replaced the Master of Public Health. **MPS Leadership** is new.
   - Renamed: BA Psychology → **BA Applied Psychology**, BA Liberal Arts → **BA Applied Liberal Arts**, BA Social Science → **BA Applied Social Science**, BA Business Leadership → **BA Leadership**. BA Sociology is retired.
   - Relaunched Jan 2026: BA Business Economics, BA Communication Studies, BA Health and Wellness, BA Supply Chain Management, MA Teaching and Learning with Technology.
-- **Search:** Semrush estimates organic traffic fell 54% (335K → 156K/mo) and ranking keywords fell 72% between July 2025 and November 2026; 93% of remaining keywords show an AI Overview. Program pages held steady at about 6.9K visits/mo.
-- **Baselines:** the 2025 audit's 0.056% CTR / 45.7M impressions baseline is retired because it doesn't match its own Search Console export. 2027 numeric targets will be set from a fresh, documented Search Console baseline (strategy section 6.1).
+- **Search:** Search Console non-brand clicks fell 52% (Aug–Nov 2026 vs 2025), mostly on writing-center and blog pages; brand clicks fell 11% and /online-degrees/ clicks 17%. Semrush shows ranking keywords down 72% since July 2025, with 93% of remaining keywords showing an AI Overview. UAGC appeared in 0 of 36 AI answers on December 7, 2026.
+- **Baselines:** the 2025 audit's 0.056% CTR / 45.7M impressions baseline is retired because it doesn't match its own Search Console export. The new baseline is a December 8, 2026 Search Console pull (strategy 2.1.1): non-brand clicks fell 52% and brand clicks 11% (Aug–Nov 2026 vs 2025). 2027 targets are in strategy section 6.1.
 
 ---
 
@@ -76,6 +76,10 @@ These fed the 2027 strategy. Each page now carries a banner saying how current i
 - [brainstorming-weblayout](https://github.com/omac049/brainstorming-weblayout): Project Groundwork, the site redesign and 57-program catalog data.
 - [seo-zero-click](https://github.com/omac049/seo-zero-click) and [uagc_seo_cro_qbr](https://github.com/omac049/uagc_seo_cro_qbr): 2025 reports.
 - [uagc-dx-documentation](https://omac049.github.io/uagc-dx-documentation/): DX team documentation.
+
+## Styling
+
+All pages follow the UAGC brand for internal reports: Proxima Nova (with Helvetica/Arial fallback), the 2026 reskin palette (Arizona Red `#AB0520`, Arizona Blue `#0C234B`, Sky `#81D3EB`, Blue `#0076A8`, River `#007D8A`), Arizona Blue table headers, underlined Arizona Red links, and KPI tiles with a red top border. Shared tokens live in [assets/uagc-brand.css](assets/uagc-brand.css), which every report loads last. Use University of Arizona Global Campus on first mention, then UAGC; dates as Month DD, YYYY; Oxford comma.
 
 ## Updating this hub
 

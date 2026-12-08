@@ -1,10 +1,10 @@
 # UAGC Unified Digital & Content Strategy 2027
 
-> **Status:** Draft for review (Dec 8, 2026). Consolidates and replaces three earlier documents:
+> **Status:** Current (December 8, 2026). Consolidates and replaces three earlier documents:
 > [Strategic-Content-Roadmap-2025.md](Strategic-Content-Roadmap-2025.md),
 > [UAGC-Content-Strategy-Priority-List.md](UAGC-Content-Strategy-Priority-List.md), and
 > [Content-Strategy_2026_Roadmap.pdf](Content-Strategy_2026_Roadmap.pdf).
-> Numeric 2027 targets wait on a fresh Search Console export (see 2.1 and 6.1).
+> 2027 targets are set in 6.1 from a Search Console baseline pulled December 8, 2026 (see 2.1.1).
 
 ---
 
@@ -12,7 +12,7 @@
 
 The 2025 plan aimed to turn huge search visibility into clicks with about 23 new SEO content pieces. That plan largely became **Project Groundwork**, a conversion redesign (7 templates, 49 modules, A/B test live since Dec 1, 2026) that turned many planned articles into page modules. On-site conversion improved, but **organic search shrank**: estimated traffic is down 54% and ranking keywords down 72% since July 2025, and undergrad leads fell 45%. The degree catalog changed substantially (57 programs, several renames and removals), and **uagc.edu is moving to the University of Arizona brand**. The 2027 strategy is therefore about protecting and rebuilding search visibility through the migration, filling the editorial gaps Groundwork left (expert content, content hub, research), and setting honest, measurable baselines.
 
-**2025 baseline (SEO/CRO audit, July 2025):** 45.7M impressions, 25.8K clicks, 0.056% CTR; goal +15–25K clicks/mo and 1.5–2% CTR. This baseline doesn't match its own GSC export (28.3M impressions, 56.2K clicks, 0.20% CTR), so it is retired. See 2.1.
+**2025 baseline (SEO/CRO audit, July 2025):** 45.7M impressions, 25.8K clicks, 0.056% CTR; goal +15–25K clicks/mo and 1.5–2% CTR. This baseline doesn't match its own GSC export (28.3M impressions, 56.2K clicks, 0.20% CTR), so it is retired. See 2.1.1.
 
 **Current state (Dec 2026):** ~156K organic visits/mo (Semrush est.), 40K ranking keywords, 93% of them showing an AI Overview; program pages holding at ~6.9K visits/mo; 7.2% of visits reach the RFI thank-you page.
 
@@ -20,7 +20,7 @@ The 2025 plan aimed to turn huge search visibility into clicks with about 23 new
 1. **Migrate without losing the business:** move uagc.edu to the Arizona brand with clean redirects and recover non-brand organic traffic to the pre-migration level by month 6 after cutover.
 2. **Stop the organic decline:** get the program pages and new degrees ranking, starting with the P1 and P2 programs in 4.2.
 3. **Fill the editorial gap:** stand up the content hub, SME bylines and AI-answer visibility work that Groundwork did not cover.
-4. **Measure honestly:** one documented GSC baseline in Q1, with numeric targets set from it (6.1).
+4. **Measure honestly:** score everything against the December 2026 Search Console baseline (2.1.1). Headline targets (6.1): stop the non-brand decline at 85–90K www clicks for the year, grow non-brand program-page clicks 30%, hold brand clicks through the migration, and get UAGC into at least 4 of 36 AI answers.
 
 ---
 
@@ -41,18 +41,18 @@ Source: growth check, Dec 8, 2026 ([research/2026-12/growth-check-2025-vs-2026.m
 | Paid keywords | 153 | 11 | Paid search almost gone |
 | /online-degrees/ traffic | 6.4K | 6.9K | +8% (keywords −53%) |
 
-- Steepest drops: **Dec 2025 (−38% MoM)** and **May 2026 (−29% MoM)**. Check these against site releases and program-page changes.
+- Steepest drops: **Dec 2025 (−38% MoM)** and **May 2026 (−29% MoM)**. Explained in 2.1.1: holidays plus the student-login host move, and a writing-center loss from April 20, 2026.
 - Peers over the same period: SNHU traffic flat (+0.2%), Purdue Global −24%. AI Overviews explain part of UAGC's decline, but not all of it.
 - None of the audit's generic head terms ("online degrees", "online master's degrees", "online bachelor's degrees", "business degree online") rank in the top 100.
 - Most remaining organic traffic is the student portal, Writing Center and a few off-audience blog posts, not prospective-student pages.
 - GSC (Groundwork): clicks Apr–Oct 2025 vs. Oct 2025–Apr 2026 fell on the homepage (−41.6%), Writing Center (−31.8%) and management blog (−49.7%).
-- **Leads**, Oct 2025–Mar 2026 vs. Apr–Sep 2025: undergrad leads −45% (149K), enrollments −32% (2,629); grad leads −13% (26.5K), enrollments −30% (698). Brand/navigational traffic drove about 44% of enrollments.
+- **Leads**, Oct 2025–Mar 2026 vs. Apr–Sep 2025: undergrad leads −45%, enrollments −32%; grad leads −13%, enrollments −30%. Brand/navigational traffic drove about 44% of enrollments.
 
 **2025 goals scored:**
 
 | 2025 goal | Status |
 |---|---|
-| CTR 1.5–2%, +15–25K clicks/mo | **Can't score yet**: needs a same-scope GSC export (see baseline note) |
+| CTR 1.5–2%, +15–25K clicks/mo | **Retired**: the baseline can't be reproduced (see 2.1.1). Non-brand clicks fell 52% year over year instead |
 | Masters page avg. position 11.6 → 7 | Worse: "online master's degree(s)" not in top 100 |
 | "online degrees" from 60+ to page 1 | Worse: not in top 100 |
 | Organic traffic +20–35% | Missed: −54% sitewide; program pages flat |
@@ -64,7 +64,41 @@ Source: growth check, Dec 8, 2026 ([research/2026-12/growth-check-2025-vs-2026.m
 
 **The 2025 baseline was wrong.** The report's 45.7M impressions / 25.8K clicks / 0.056% CTR doesn't match its own GSC export (Dates.csv, /online-degrees/, Jul 2024–Jul 2025: **28.3M impressions, 56.2K clicks, 0.20% CTR**). The goal didn't add up either: 1.5–2% CTR on 3.8M impressions/mo would be 57–76K clicks, not 15–25K. The whole-site GSC figure (1.04% CTR, Apr 2025–Apr 2026) includes the portal and is not comparable. **Do not present 0.056% → 1.04% as growth.**
 
-**To close the gap:** export 16 months of GSC Performance data twice (whole site, and filtered to /online-degrees/) and set one documented baseline for 2027.
+**Gap closed (December 8, 2026):** see 2.1.1 for the new Search Console baseline.
+
+### 2.1.1 Search Console baseline (pulled December 8, 2026)
+Source: Google Search Console, `sc-domain:uagc.edu` (all subdomains), via the SEO Intelligence Platform. Search Console keeps 16 months, so data starts August 1, 2025 and calendar 2025 can't be rebuilt. "Brand" = queries matching uagc, ashford, global campus, arizona global, u of a global, ua global, or myuagc. Brand and non-brand add up to less than "All" because Google hides rare queries.
+
+| Measure | Aug–Nov 2025 | Aug–Nov 2026 | Change |
+|---|---:|---:|---:|
+| All clicks (whole domain) | 595,815 | 425,460 | −28.6% |
+| All impressions | 53.4M | 21.7M | −59.4% |
+| Brand clicks | 256,860 | 229,071 | −10.8% |
+| Non-brand clicks (whole domain) | 147,094 | 70,833 | −51.8% |
+| www.uagc.edu non-brand clicks | 47,811 | 28,438 | −40.5% |
+| /blog/ clicks | 89,352 | 55,284 | −38.1% |
+| /online-degrees/ clicks | 15,921 | 13,186 | −17.2% |
+| /online-degrees/ non-brand clicks | 1,631 | 1,125 | −31.0% |
+
+Source: Google Search Console · As of December 8, 2026 · Grain: four-month totals
+
+**Trailing 12 months (Dec 2025–Nov 2026):** whole domain 1.41M clicks, 113.2M impressions, 1.25% CTR. www.uagc.edu non-brand: 108K clicks, 50.5M impressions, 0.21% CTR. /online-degrees/: 45.3K clicks, 6.30M impressions, 0.72% CTR (non-brand about 3.8K clicks).
+
+What it means:
+- **Brand demand is steady** (about 48–52% CTR at position ~2). **Non-brand discovery is what is shrinking**, mostly writing-center and blog "how to" pages, not program pages.
+- **Program pages held up best.** /online-degrees/ CTR rose from 0.33% to 0.95% as low-quality, deep-position impressions fell away, but non-brand program clicks are only about 300 a month.
+- **Why the 2025 numbers can't be reproduced:** no uagc.edu scope matches 45.7M / 25.8K / 0.056%. The repo's export (0.20% CTR) matches the shape of www.uagc.edu non-brand traffic (0.19–0.21% CTR), so that is the 2027 baseline scope.
+- **Impressions before mid-September 2025 aren't comparable** (Google removed the 100-results-per-page option, which cut counted impressions for everyone). Compare clicks.
+
+**What explains the two drops:**
+- **December 2025:** mostly not a ranking loss. Holiday seasonality plus the student login moving from login.uagc.edu to myuagc.uagc.edu (branded traffic shifted, it didn't disappear).
+- **April 20, 2026 onward (the "May" drop):** impressions halved in a week, almost all on writingcenter.uagc.edu (the thesis generator alone lost 2.0M impressions). Likely a Google core update; third-party trackers report updates in March and May 2026, not confirmed officially. A second step on July 15, 2026 hit the business-plan blog post and more writing-center pages.
+
+**GA4 caveat:** GA4 organic sessions on www.uagc.edu halved overnight on June 25, 2026 while Search Console clicks didn't move. That is a tracking change (tag, consent, or attribution), not lost traffic. RFI event naming also changed in April–September 2026 (double counting). Use Search Console for traffic goals, and use GA4 RFI trends only as indexed ratios until the June 2026 change is explained.
+
+**AI visibility (SEO Intelligence Platform, December 7, 2026):** UAGC appeared in 0 of 36 answers (12 unbranded buyer questions across three AI models) and 0 of 557 citations. Best result so far: 4.3% (October 2, 2026). WGU appears in 61% of answers, ASU 58%, SNHU 44%, Penn State World Campus 42%, UMGC 33%, and Purdue Global 22%. Most-cited sites: wgu.edu, usnews.com, research.com, Wikipedia, poetsandquants.com, and learn.org.
+
+**Crawl (December 7, 2026, 2,246 URLs):** 13 return 403 and one returns 404. /masters/public-health returns 403, still has seven internal links, and has 0 impressions in December so far (it is dropping out of Google). /bachelors/sociology 301s to a 403 page and has eight internal links. Also open: 44 pages with a noindex directive, 39 program pages missing Course structured data, 63 pages missing an H1, and 59 missing meta descriptions.
 
 ### 2.2 What the 2025 roadmap turned into: Project Groundwork
 Source: [brainstorming-weblayout](https://github.com/omac049/brainstorming-weblayout) ("Project Groundwork"), commit bb6fb64, Dec 8, 2026. Full map: [research/2026-12/weblayout-project-map.md](research/2026-12/weblayout-project-map.md).
@@ -115,7 +149,7 @@ The sync also shows about 24 programs added and 21 dropped versus the earlier pr
 - **Doctoral is now DPS only** (four specializations, next start Jan 12, 2027). Every PhD and the PsyD is gone, but the top blog page ("PhD vs doctorate", 5K clicks, 714K impressions) still points to PhD programs.
 - **Broken live URLs:** /masters/public-health (MPH) and /bachelors/sociology both return 403. They need 301s to Community Health and Applied Social Science.
 - **Stale counts on uagc.edu:** listing pages say "29" bachelor's and "17" master's programs.
-- **Top new or renamed programs by leads (Oct 2025–Mar 2026):** BA Applied Psychology (8,571 leads), BA Leadership (3,276), BA Health and Wellness (3,095), BA Applied Liberal Arts (2,212). BA Supply Chain Management has the best conversion of the relaunches (746 leads, 33 enrollments). BA Sociology is retired but still drew 1,519 leads.
+- **Top new or renamed programs by leads (Oct 2025–Mar 2026), largest first:** BA Applied Psychology, BA Leadership, BA Health and Wellness, BA Applied Liberal Arts. BA Supply Chain Management has the best lead-to-enrollment conversion of the relaunches. BA Sociology is retired but still draws leads.
 
 ### 2.4 Brand and domain migration: uagc.edu to the Arizona brand
 UAGC is being retired as a brand and relaunched under the University of Arizona brand, with uagc.edu content moving to an Arizona domain or subdomain. This reshapes the whole strategy: brand-confusion content from 2025 (for example the "University of Arizona vs. UAGC" explainer) becomes migration messaging, and every content and SEO target below has to survive the move.
@@ -240,7 +274,7 @@ Keep the 30-day sprint cadence inside each quarter. The migration timeline (abou
 
 | Quarter | Focus | Key deliverables |
 |---|---|---|
-| **Q1 2027** | Fix, measure, decide | GSC exports (whole site + /online-degrees/) and one documented baseline. P1 degree fixes: MPH and Sociology 301s, PhD vs doctorate refresh to DPS, Applied Psychology content. Correct tuition, aid and transfer facts across Groundwork copy. Read the A/B test scorecard (early Jan) and pick winning templates. Confirm migration destination; start URL inventory and benchmarks. Investigate the Dec 2025 and May 2026 traffic drops. |
+| **Q1 2027** | Fix, measure, decide | Adopt the Search Console baseline in 2.1.1 and fix the GA4 tracking break (June 25, 2026). P1 degree fixes: MPH and Sociology 301s, PhD vs doctorate refresh to DPS, Applied Psychology content. Correct tuition, aid and transfer facts across Groundwork copy. Read the A/B test scorecard (early Jan) and pick winning templates. Confirm migration destination; start URL inventory and benchmarks. Decide whether to rebuild or retire the writing-center pages hit on April 20, 2026. Fix all 403/404 program URLs. |
 | **Q2 2027** | Build for the new brand | P2 content for new programs (MPS Leadership, BA Leadership, Supply Chain, Health and Wellness, MATLT, Business Economics, Communication Studies). Launch SME byline program with faculty Person schema. Full redirect map, dual-brand messaging and new-domain GSC/analytics ready. Drupal build of winning Groundwork templates. Decide newsletter ESP. |
 | **Q3 2027** | Migrate (target window, if decision lands in Q1) | Staged cutover with one-hop 301s and Change of Address for every subdomain. Move content 1:1; no redesign on cutover day. Daily monitoring and rollback plan. Pause net-new content launches during cutover weeks. |
 | **Q4 2027** | Recover and grow | Post-migration fixes and recovery (expect a 10–30% non-brand dip for 2–4 months). P3 content-hub pieces for high-lead, low-ranking programs. First research publication and webinar pilot. Plan the program-page consolidation that was held back from cutover. |
@@ -252,11 +286,27 @@ Keep the 30-day sprint cadence inside each quarter. The migration timeline (abou
 KPIs by funnel stage (carried from the 2025 roadmap): discovery (organic traffic, branded search, backlinks, rankings), research (comparison and program page traffic, engagement, assisted conversions), decision (application starts and completions, RFIs, advisor bookings, enrollments).
 
 ### 6.1 Targets
-Set numeric 2027 targets once a same-scope GSC baseline exists (2.1). Constraints the targets must respect:
-- **Migration dip:** allow a 10–30% non-brand organic dip for 2–4 months after cutover, recovering by month 6.
-- **Brand decline:** about 62% of top-query clicks are branded ("uagc", "university of arizona global campus", "ashford"). That demand will fall as the name retires. Track new-brand capture of that intent, not "uagc" traffic.
-- **Measure from the new property:** set up GSC and analytics for the new domain before cutover and report old + new combined through the transition.
-- **A/B test:** use the Groundwork test scorecard (early Jan 2027) to set inquiry to app start and 14-day decision rate targets.
+Baseline: Search Console, `sc-domain:uagc.edu`, pulled December 8, 2026 (2.1.1). Score every target against the same scope, every quarter. Traffic goals use Search Console clicks, not GA4 sessions (GA4 broke on June 25, 2026).
+
+| # | Metric (Search Console unless noted) | Baseline | 2027 target | Why this level |
+|---|---|---:|---:|---|
+| 1 | Brand clicks, whole domain, per month | ~57K (Aug–Nov 2026 avg.) | 55–60K/mo held through cutover; old + new property combined | Brand demand is steady; the risk is losing it in the migration, not growing it |
+| 2 | www non-brand clicks, per year | 108K (TTM Nov 2026), falling ~40%/yr | **85–90K** (≈7K/mo), decline stopped by Q2 | Stopping the slide is the realistic first goal; ~12K/mo (2025 level) needs writing-center and blog recovery |
+| 3 | /online-degrees/ non-brand clicks, per year | ~3.8K (TTM) | **5K (+30%)** | Stretch but measurable; driven by P1 and P2 program content (4.2) |
+| 4 | /online-degrees/ CTR | 0.72% (TTM) | ≥ 0.9% sustained | Already ~0.9–1.0% since mid-2026; hold it while adding impressions |
+| 5 | AI visibility: answers naming UAGC (weekly 36-answer set, SEO Intelligence Platform) | 0 of 36 (December 7, 2026); best 4.3% | **≥ 4 of 36** by end of Q2, ≥ 6 of 36 by year end | Competitors win 22–61% of answers; first goal is consistent presence |
+| 6 | Broken program URLs (403/404 with internal links) | 14 (13× 403, 1× 404) | 0 by end of Q1 | MPH and Sociology 301s first |
+| 7 | Program pages with Course structured data | 39 missing | 0 missing by end of Q2 | Needed for rich results and AI answers |
+| 8 | Organic RFI sessions (GA4, sessions with a submit) | Re-baseline on Jul–Nov 2026 | +15% vs. that baseline, reported as an index | Only after the June 2026 tracking change is explained; raw counts stay internal |
+
+Source: Google Search Console, GA4, SEO Intelligence Platform · As of December 8, 2026 · Grain: monthly unless noted
+
+Constraints the targets must respect:
+- **Migration dip:** allow a 10–30% non-brand organic dip for 2–4 months after cutover, recovering by month 6. Targets 2–4 are measured old + new property combined.
+- **Brand decline:** about 62% of top-query clicks are branded ("uagc", "university of arizona global campus", "ashford"). That demand will fall as the name retires. From cutover, track new-brand capture of that intent, not "uagc" traffic.
+- **Measure from the new property:** set up Search Console and analytics for the new domain before cutover and report old + new combined through the transition.
+- **A/B test:** use the Groundwork test scorecard (early January 2027) to set inquiry-to-app-start and 14-day decision-rate targets.
+- **Investigate first (Q1):** what shipped on the site around June 24–25, 2026 (GA4 break), and whether the April 20, 2026 writing-center loss is recoverable.
 
 ### 6.2 Tooling: SEO Intelligence Platform and its brand system
 Brand monitoring and AI-answer visibility (brand facts, wrong-facts tracking, AI visibility prompts) are tracked in the SEO Intelligence Platform. Its `brand-system` skill sets how reports are branded:

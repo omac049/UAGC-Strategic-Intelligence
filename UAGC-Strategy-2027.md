@@ -129,7 +129,7 @@ uagc.edu is not just a website move, it is a **domain change plus a brand retire
 
 **Expected impact:** plan for a 10% to 30% dip in non-brand organic traffic for 2 to 4 months after cutover, recovering by month 6 if redirects are clean. Branded "uagc" traffic will decline permanently as the name fades; the goal is to have the new brand capture that intent, not to keep it.
 
-**Timeline:** ~6 months from decision to cutover, plus 12 months of post-move monitoring (section 12).
+**Timeline:** ~6 months from decision to cutover, plus 12 months of post-move monitoring (section 12 of the migration plan).
 
 ---
 

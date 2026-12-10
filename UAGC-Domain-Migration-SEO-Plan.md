@@ -1,6 +1,6 @@
 # UAGC → University of Arizona: SEO Domain Migration Plan
 
-> **Status:** DRAFT v1 (Dec 8, 2026). Companion to [UAGC-Strategy-2027.md](UAGC-Strategy-2027.md); section 0 is written so it can be pulled into that document as its own section.
+> **Status:** DRAFT v1.1 (Dec 10, 2026: added section 6, pages to keep and drop). Companion to [UAGC-Strategy-2027.md](UAGC-Strategy-2027.md); section 0 is written so it can be pulled into that document as its own section.
 > **Scope:** retiring the uagc.edu domain and brand and moving its search equity, content and entity signals to a University of Arizona property.
 > **Chosen path:** the University hasn't confirmed the destination, so this plan is built on the option that is best for SEO: **a dedicated University of Arizona subdomain** (shown as `global.arizona.edu`, a placeholder name) with a 1:1 URL move. Merging into online.arizona.edu and a subfolder on www.arizona.edu are covered as alternatives in section 3, with what changes if one of them is chosen.
 
@@ -18,13 +18,14 @@ uagc.edu is not just a website move, it is a **domain change plus a brand retire
 **Non-negotiables:**
 1. One-hop 301 redirects for every URL that has traffic, links or is indexed, page-to-equivalent-page, on every uagc.edu subdomain (and on the legacy ashford.edu chain), kept for **at least 3 years**, ideally permanently.
 2. Change of Address in Search Console for **every** uagc.edu variant (www, apex and each subdomain), as Google's guidance now requires.
-3. Move content 1:1 first, redesign and consolidate later. Never change domain, templates, URL structure and brand on the same day if it can be avoided.
-4. A dual-brand bridge period ("UAGC is now [new name], part of the University of Arizona") on page, in titles and in structured data, so search engines and AI answer engines connect the old and new entity.
-5. Benchmarks captured before launch and a monitored, staged cutover with a rollback plan.
+3. Decide which pages to keep and which to drop before mapping (section 6). Every dropped URL with traffic or links still gets a 301 to its nearest equivalent; 410 is the exception.
+4. Move content 1:1 first, redesign and consolidate later. Never change domain, templates, URL structure and brand on the same day if it can be avoided.
+5. A dual-brand bridge period ("UAGC is now [new name], part of the University of Arizona") on page, in titles and in structured data, so search engines and AI answer engines connect the old and new entity.
+6. Benchmarks captured before launch and a monitored, staged cutover with a rollback plan.
 
 **Expected impact:** plan for a 10% to 30% dip in non-brand organic traffic for 2 to 4 months after cutover, recovering by month 6 if redirects are clean. Branded "uagc" traffic will decline permanently as the name fades; the goal is to have the new brand capture that intent, not to keep it.
 
-**Timeline:** ~6 months from decision to cutover, plus 12 months of post-move monitoring (section 12).
+**Timeline:** ~6 months from decision to cutover, plus 12 months of post-move monitoring (section 13).
 
 ---
 
@@ -87,11 +88,11 @@ The informational blog and Writing Center content is a large non-brand asset tha
 | Backlinks | 108,904 | 16,993,550 |
 | Follow / nofollow | 49,797 / 59,105 | — |
 
-Highest-authority referring domains to uagc.edu include wikipedia.org (17 links), forbes.com (283), yahoo.com (293), wikihow.com (111), bing.com, nih.gov, britannica.com, usnews.com, healthline.com, medicalnewstoday.com, cornell.edu and springer.com. These are the outreach priority list (section 9).
+Highest-authority referring domains to uagc.edu include wikipedia.org (17 links), forbes.com (283), yahoo.com (293), wikihow.com (111), bing.com, nih.gov, britannica.com, usnews.com, healthline.com, medicalnewstoday.com, cornell.edu and springer.com. These are the outreach priority list (section 10).
 
 ### 1.5 Brand dependence
 
-From the GSC query export (top 1,000 queries, Jul 2024 to Jul 2025), 203 queries containing "uagc", "global campus", "arizona" or "ashford" produced 7,281 of 11,831 clicks (62%). Top examples: "uagc masters programs", "university of arizona global campus degrees", "uagc mba", "uagc". Redirects will pass equity for these pages, but search volume for the old name will shrink after the rebrand. Section 8 covers how to capture it.
+From the GSC query export (top 1,000 queries, Jul 2024 to Jul 2025), 203 queries containing "uagc", "global campus", "arizona" or "ashford" produced 7,281 of 11,831 clicks (62%). Top examples: "uagc masters programs", "university of arizona global campus degrees", "uagc mba", "uagc". Redirects will pass equity for these pages, but search volume for the old name will shrink after the rebrand. Section 9 covers how to capture it.
 
 ### 1.6 Things already in place
 - UAGC media is already served from `uagcmedia.static.arizona.edu` (e.g., the 2026-2027 Academic Catalog PDF), so the asset CDN is already on arizona.edu.
@@ -109,8 +110,8 @@ From the GSC query export (top 1,000 queries, Jul 2024 to Jul 2025), 203 queries
 | Platform, DNS, TLS, server redirects | Web ops / U of A IT | Edge or server-level 301s, not JS or meta refresh |
 | Student portals, Writing Center, Equella, library | Each platform owner | Often separate vendors; get them on the plan early |
 | Content and brand copy | Content team + Marketing | Dual-brand messaging |
-| Analytics, GSC, Bing, Semrush tracking | Analytics | Section 11 |
-| Entity and listings (GBP, Wikipedia, Wikidata, directories) | Marketing / Comms | Section 8 |
+| Analytics, GSC, Bing, Semrush tracking | Analytics | Section 12 |
+| Entity and listings (GBP, Wikipedia, Wikidata, directories) | Marketing / Comms | Section 9 |
 | Compliance and accreditation disclosures | Compliance / Legal | HLC and state authorization language must stay accurate on every program page |
 | Paid media | Paid search team | Update final URLs on cutover day so ads don't hit redirects |
 
@@ -129,13 +130,13 @@ UAGC is still described by the University as a separately accredited institution
 **Decision for this plan:** Option A. Why it is the best SEO path: it allows a path-for-path 1:1 move (the single biggest predictor of a clean migration), Change of Address fully supports it, each host can be rolled back on its own, and it avoids competing with Arizona Online's ~261K monthly visits for the same program keywords. It still sits on arizona.edu, so it gains brand trust and internal links from the University. Revisit only if the University decides to fully merge UAGC into Arizona Online academically.
 
 **If the University picks an alternative:**
-- **B (merge into online.arizona.edu):** everything in this plan still applies, but add the consolidation phase in section 6 *before* final redirect maps, expect a deeper and longer dip (many-to-one redirects), and treat rollback as harder. Section 6 covers the program-by-program keep/merge/retire decisions.
+- **B (merge into online.arizona.edu):** everything in this plan still applies, but add the consolidation phase in section 7 *before* final redirect maps, expect a deeper and longer dip (many-to-one redirects), and treat rollback as harder. Section 7 covers the program-by-program keep/merge/retire decisions for overlap with Arizona Online; section 6 covers what to keep and drop on uagc.edu itself.
 - **C (subfolder on www.arizona.edu):** same redirect, entity and monitoring steps. Change of Address targets the www.arizona.edu domain property; paths become `/global/...`; the main site's CMS, robots.txt, sitemaps and release process govern the new section, so get the U of A web team's change calendar early.
 
 Whichever is chosen, also decide now:
 - Final brand name and how "Global Campus" appears (affects titles, schema, GBP, Wikipedia).
 - Hostnames for every uagc.edu subdomain in section 1.2 (e.g., myuagc → my.global.arizona.edu, writingcenter → writingcenter.global.arizona.edu, or into lib/writing resources on arizona.edu).
-- Whether `uagc.edu` stays registered permanently (it must; see section 10).
+- Whether `uagc.edu` stays registered permanently (it must; see section 11).
 
 ---
 
@@ -159,7 +160,9 @@ Priority tiers:
 - **P1:** has conversions, top 500 by clicks, or ≥5 referring domains. Hand-mapped and hand-tested.
 - **P2:** any organic traffic or any backlink. Mapped by rule, spot-tested.
 - **P3:** indexed, no traffic, no links. Mapped by rule or to closest parent.
-- **Retire:** no traffic, no links, no business need. Still redirect to the closest relevant parent; use 410 only for content that must legally disappear.
+- **Retire:** no traffic, no links, no business need. Still redirect to the closest relevant parent; use 410 only when the page passes the 410 test in section 6.4.
+
+These tiers set how carefully a URL is tested. Whether a page moves at all, and where a dropped page goes, is decided in section 6.
 
 ### 4.3 Capture benchmarks (freeze a snapshot)
 Save to the repo or a shared drive, dated:
@@ -213,7 +216,139 @@ Google's tool forwards signals for 180 days and asks to keep redirects at least 
 
 ---
 
-## 6. Content consolidation (only if needed)
+## 6. Pages to keep and pages to drop
+
+The move is the cheapest moment to stop carrying dead weight, and the easiest moment to throw away equity by accident. This section decides, group by group, which pages move as they are, which get fixed later, and which are dropped, plus where every dropped URL goes.
+
+"Drop" means the page stops existing as its own page. Its URL still gets a 301 to the nearest equivalent unless it passes the 410 test in 6.4. A seed inventory of about 170 named URLs with a decision for each is in [research/2026-12/migration-keep-drop-inventory.csv](research/2026-12/migration-keep-drop-inventory.csv).
+
+### 6.1 How importance is scored
+
+Each URL gets 0, 1 or 2 points on five signals (maximum 10).
+
+| Signal | 2 points | 1 point | 0 points | Source |
+|---|---|---|---|---|
+| Organic traffic | 100+ Search Console clicks a month, or a top 500 page | Any clicks in the last 16 months | None | GSC page export (16 months), Semrush Organic Pages |
+| Rankings and links | 10+ referring domains, or a top 10 ranking for a non-brand term | 1 to 9 referring domains, or any top 100 ranking | None | Semrush Backlinks "Indexed pages", GSC Links |
+| Conversion role | Program, degree-level hub, tuition, admissions, apply or RFI page | Lands sessions that later submit an RFI or application | None | GA4 landing pages with `request_information_submit` or `application_submission` |
+| AI and entity value | About, accreditation, leadership, name-change and other pages that define the institution, or a page cited in AI answers | Ranks on queries that show an AI Overview | None | SEO Intelligence Platform AI visibility run, Semrush SERP features |
+| Still valid | Live program or current, accurate content | Needs an update (renamed program, dated facts, CTA to a retired program) | Retired program, ended partnership or event, duplicate URL | Live catalog (Dec 8, 2026), [degree gap list](research/2026-12/degree-gap-list.md) |
+
+**Always keep, whatever the score:** compliance and consumer disclosures, accreditation and state authorization pages, student portals and services, teach-out pages (for example Former Rockies students) and anything Legal or Compliance says must stay.
+
+**AI signal caveat:** the Dec 7, 2026 AI visibility run found UAGC in 0 of 36 answers and 0 of 557 citations, so no page earns 2 points for AI citations today. The AI signal currently favors the entity pages that answer engines need to learn the new name (section 9.5).
+
+| Decision | Rule | What happens | Testing priority (4.2) |
+|---|---|---|---|
+| **Protect** | 7+ points, or a conversion page that is still valid | Move 1:1, unchanged on cutover day | P1: hand-mapped, hand-tested, in Position Tracking |
+| **Keep** | 4 to 6 points | Move 1:1 | P1 or P2 |
+| **Keep, fix later** | 2 to 3 points, or strong traffic or links but "still valid" is 1 | Move 1:1, then refresh, merge or retire in the second wave (T+8 weeks or later) | P2 |
+| **Drop: 301** | "Still valid" is 0 (retired, duplicate, ended), but it has any traffic, links or indexing | Remove the page and 301 it to the nearest equivalent | P1 if it has links, otherwise P2 |
+| **Drop: 410** | Passes every condition in 6.4 | Return 410 Gone | Listed separately, reviewed by SEO and Compliance |
+
+A retired product is not a reason to drop an informational page. If a blog post ranks on its topic, the URL stays and only its content and CTA change (6.5).
+
+### 6.2 Inventory by page group
+
+Counts are approximate (Dec 7, 2026 crawl of 2,246 URLs on www, plus Semrush for the other hosts). Visits are Semrush US estimates for Nov 2026 unless marked GSC.
+
+| Page group | Approx. URLs | Evidence | Decision | Redirect handling |
+|---|---|---|---|---|
+| Homepage, /online-degrees and the four degree-level hubs | 6 | Homepage has 1,561 referring domains; /online-degrees has 198 and ~2,000 visits; /doctoral and /masters each drew ~775 GSC clicks in the last 90 days | **Protect** | Path for path |
+| Live program pages (57 programs plus the Post-Bacc Teaching Certificate) | 58 | The revenue pages: 13,186 GSC clicks on /online-degrees/ in Aug to Nov 2026 | **Protect**, including renamed programs on their current slugs (/bachelors/psychology now serves Applied Psychology) | Path for path. Don't rename slugs during the move |
+| Tuition, financial aid, admissions, transfer, military, accreditation, contact, transcript request | ~40 | Conversion and compliance; /tuition-financial-aid has 63 referring domains; transcript request ~490 visits | **Protect** | Path for path |
+| Student and app hosts: myuagc, student, apply, connect, portal, allforms, library, faq.library | 8 hosts | ~34% of organic traffic, almost all navigational | **Protect** | Host to host, path and query preserved, tested with SSO |
+| Blog posts with traffic or links | ~200 of ~440 | 55,284 GSC clicks Aug to Nov 2026; PhD vs doctorate post ~27,700 visits; ten posts with 100+ referring domains | **Protect** (top ~25), **Keep** (rest) | Path for path. Update CTAs after the move |
+| Blog posts with no clicks in 16 months and no links | ~150 to 200 (to confirm) | No traffic, no links | **Drop: 301** to the closest post or category, or **410** if nothing related exists | Prune at least 8 weeks before cutover (6.6) |
+| Writing Center guides | ~150 | ~15,300 visits; thesis generator ~6,400; eight pages with 125+ referring domains | **Protect** (top ~30), **Keep** (rest) | Path for path on its own host. **Fix first:** Semrush sees many of these URLs answering 302 (see 6.3) |
+| Equella PDFs, templates and interactive tutorials | Thousands; ~60 with traffic or links | ~9,000 visits; Sample Case Study Analysis PDF ~2,200 | **Keep** those with traffic or links; leave the rest behind login and out of the index | Move public files to a stable public path (Writing Center or library files) and 301 each one. Add a `rel="canonical"` header on PDFs |
+| Constitution study pages | ~10 | /constitution/preamble ranks for 714 keywords | **Keep** | Path for path |
+| About, leadership, faculty and press releases | ~150 | Entity and expertise signals for AI answers; leadership and faculty profiles have 36 to 89 referring domains each | **Keep** current people and all releases; departed faculty **Drop: 301** to /about/faculty | Path for path |
+| Partnerships (corporate, academic, organizations) | ~80 | /partnerships/academic 147 referring domains; Knight-Swift 104 | **Keep** active partners; ended ones **Drop: 301** to /partnerships/corporate | Path for path |
+| Events | ~20 | Teaching and Learning Conference has 87 referring domains | **Keep** recurring events; past one-off events **Drop: 301** to the events page | Path for path |
+| Retired programs and archived program slugs | ~15 | Retired since summer 2025; several return 403 today | **Drop: 301** | Named in 6.3 |
+| `-v2` and other duplicate program URLs | ~30 | Split signals; /masters/business-administration-v2 had 939 GSC clicks in Jul 2024 to Jul 2025 | **Drop: 301** to the one live slug | Named in 6.3 |
+| Old specialization `-desc` pages, retired emphases, degree quiz results | ~40 | Little traffic; some still indexed | **Drop: 301** to the parent program or hub | Named in 6.3 |
+| Legacy brand hosts and paths (Forbes School, ashford.edu, success., cloud.mail., china., /home, /user/login) | ~15 + hosts | Links but no current content | **Drop: 301**, one hop | Named in 6.3 |
+| Pages already noindexed or blocked (44 noindex, 214 blocked in the Dec 7 crawl) | ~260 | Not in the index today | Review one by one: **Keep** and unblock if valuable, otherwise **Drop: 301** or **410** | Decide before mapping |
+| Internal search, filter and parameter URLs, staging and test pages, print views | n/a | No search value | **Drop: 410**, or leave them out of the map if they were never linked or indexed | Not migrated |
+
+### 6.3 Dropped URLs and where they go
+
+Targets are paths on the new host. With option A they mirror today's paths, so `/online-degrees/masters/community-health` means `global.arizona.edu/online-degrees/masters/community-health` (placeholder host).
+
+**Retired and archived programs**
+
+| Old URL (www.uagc.edu) | Why it's dropped | Handling | Target |
+|---|---|---|---|
+| /online-degrees/masters/public-health | MPH retired; returns 403 today and lost all impressions in December | 301 | /online-degrees/masters/community-health |
+| /online-degrees/bachelors/sociology and /online-degrees/bachelors/sociology-archived | BA Sociology retired Nov 2026; the archived URL returns 403 | 301, both straight to the target | /online-degrees/bachelors/social-science (BA Applied Social Science) |
+| /online-degrees/doctoral/psychology-archive and the PsyD and PhD Psychology pages | Retired; the archive returns 403 | 301 | /online-degrees/doctoral/organizational-leadership (DPS) |
+| PhD Education, PhD Human Services and PhD Organizational Development and Leadership pages, /online-degrees/specializations/standard-doctorate-organizational-development-leadership-program (and its `-desc` page) | Retired; the specialization page had 1,164 GSC clicks in Jul 2024 to Jul 2025 | 301 | /online-degrees/doctoral/organizational-leadership |
+| /online-degrees/specializations/sport-performance-psychology | Specialization of a retired program; 1,535 GSC clicks in Jul 2024 to Jul 2025 | 301 | The live page that now teaches it: the DPS Performance Psychology specialization, unless the 2026–27 catalog places it under the MA Psychology (to confirm) |
+| MSN page | Retired | 301 | /online-degrees/masters (no like-for-like master's in nursing; the hub shows the health programs) |
+| /online-degrees/associate/early-childhood-education-archived | Archived duplicate; returns 403 | 301 | /online-degrees/associate/early-childhood-education |
+| /online-degrees/courses/elementary-education-certificate and /secondary-education-certificate | Old certificate pages; the apex version has 160 referring domains | 301 | The Post-Bacc Teaching Certificate page |
+| /online-degrees/specializations/*-desc (for example higher-education-desc, homeland-security-desc) | Old description pages | 301 | The parent program page |
+| /online-degrees/emphasis/* for emphases no longer offered | Retired options | 301 | The parent bachelor's program. Live emphases (for example public-relations) stay |
+| /online-degrees/find-your-degree/* | Thin quiz-result pages | 301 if linked, otherwise 410 | /online-degrees |
+
+**Duplicate program URLs (`-v2` and similar)**
+
+Every `-v2` slug collapses into its single live slug, whichever one the live site treats as canonical today. The gap list shows the pattern already works for /masters/accounting-v2. Known ones: masters/business-administration-v2, masters/psychology-v2, masters/human-resource-management-v2 and human-resources-management-v2, masters/technology-management-v2, masters/information-systems-management-v2, masters/criminal-justice-v2, masters/organizational-management-v2, masters/instructional-design-technology-v2, bachelors/marketing-v2, bachelors/psychology-v2, bachelors/finance-v2, bachelors/project-management-v2, bachelors/health-information-management-v2, bachelors/homeland-security-emergency-management-v2, bachelors/health-human-services-v2, bachelors/applied-behavioral-science-v2, bachelors/business-leadership-v2, bachelors/organizational-management-v2, bachelors/liberal-arts-v2, bachelors/early-childhood-education-v2, bachelors/early-childhood-education-administration-v2, bachelors/child-development-v2, bachelors/criminal-justice-v2. Also merge /masters/human-resource-management and /masters/human-resources-management into one.
+
+**Broken URLs that still have links (reclaim now, before the move)**
+
+| Old URL | Problem today | Handling | Target |
+|---|---|---|---|
+| equella …/Integrating Research.zip/story.html and story_html5.html | 404; 104 and 97 referring domains | 301 | writingcenter /integrating-research |
+| equella …/The Research Process.zip/story_html5.html | 404; 44 referring domains | 301 | The library's research guide |
+| equella.uagc.edu/ | 403; 102 referring domains | 301 | The Writing Center home |
+| Writing Center guides answering 302 (introductions-conclusions 195 referring domains, writing-a-thesis 144, apa-citing-within-your-paper 130, academic-voice 128, apa-formatting-microsoft-word 127, the Writing Center home and about 20 more) | A 302 is temporary, so link equity may not pass, and after the move it becomes a two-hop chain | Find what the 302 does (login check, A/B test or trailing-slash rule) and serve 200, or a 301 if the URL really moved | Same path |
+| Yellow Ribbon military page | 403 | Restore it (military benefits are a compliance and conversion page); if it is truly gone, 301 | /military |
+| Two blog posts returning 403 (in the Dec 7 crawl) | 403 | Restore, or 301 | The closest related post |
+
+**Legacy hosts and paths**
+
+| Old URL | Handling | Target |
+|---|---|---|
+| uagc.edu (apex), http:// variants, /home | 301, one hop | New homepage |
+| /forbes-school-of-business-and-technology and /thought-leader-summit (554 backlinks, already a 301) | 301, one hop (flatten the existing redirect) | The current business college page |
+| ashford.edu/* | 301, one hop (section 4.5) | The final new URL, not uagc.edu |
+| /user/login, /user/register (~700 visits, Drupal account pages) | 301 | The new student login host; never index these |
+| success.uagc.edu/aon (68 referring domains) | 301 | The matching corporate partnership page, otherwise /partnerships/corporate |
+| cloud.mail.uagc.edu/financial-aid-resources, /apply (email platform pages that got indexed) | 301 | /tuition-financial-aid and the apply host. Noindex the email platform's pages from now on |
+| china.uagc.edu | 301 | New homepage, or an international admissions page if one exists |
+
+### 6.4 The 410 test
+
+Use 410 only when **all** of these are true. Otherwise 301 to the nearest equivalent.
+1. No organic clicks in the last 16 months (GSC) and no sessions from search in GA4.
+2. No referring domains (Semrush, GSC Links) and no internal links that matter.
+3. No relevant page to send people to (a 301 to the homepage or a hub that doesn't answer the same need is a soft 404, which is worse than an honest 410).
+4. SEO and Compliance both sign off. Or: Legal says the content must disappear, in which case it's 410 regardless of 1 to 3.
+
+Typical 410s: expired campaign and test landing pages, internal search and filter URLs that got indexed, thin blog posts with no traffic, no links and no related post.
+
+### 6.5 Content that stays even though its program is gone
+
+| Page | Why it stays | Change after the move |
+|---|---|---|
+| /blog/what-difference-between-phd-and-doctorate | Top blog page (~27,700 visits, 163 referring domains) | Rewrite to lead to the DPS (degree gap list, P1) |
+| /blog/what-sociology and /blog/sociology-vs-psychology-which-bachelors-degree | ~540 and ~110 visits; ranks on the topic, not the program | CTA to BA Applied Social Science and BA Applied Behavioral Science |
+| /blog/what-professional-studies-degree and /blog/what-mps-degree-master-professional-studies-degree-guide | Now support the DPS and MPS programs | Add links to the DPS, MPS Leadership and MPS Community Health |
+| /blog/what-is-a-masters-in-education, PhD-era doctoral posts | Informational demand | Replace CTAs that point to retired programs |
+
+### 6.6 When to do it
+
+- **Drop and merge on uagc.edu first**, in the "Fix and map" phase (T-16 to T-8 weeks) and at least 8 weeks before cutover. Any dip from pruning is then measured on its own, and cutover day is a pure 1:1 move.
+- **At cutover, rewrite those redirects to the final URL.** The old URL goes straight to the new host in one hop, never uagc.edu → uagc.edu → new host.
+- **"Keep, fix later" work waits** until the move has stabilized (T+8 weeks or later), the same as the consolidation wave in section 7.
+- **Score the full inventory privately.** The CSV in the repo is a seed built from public-safe signals (Semrush estimates, referring domains, live/retired status). The final scoring adds the 16-month GSC page export and GA4 key events per landing page; per-page conversion counts are lead data, so keep the scored sheet off this public repo.
+
+---
+
+## 7. Content consolidation (only if needed)
 
 Required if option B (merge with Arizona Online) is chosen; optional otherwise.
 
@@ -225,7 +360,7 @@ Required if option B (merge with Arizona Online) is chosen; optional otherwise.
 
 ---
 
-## 7. On-site technical checklist for the new property
+## 8. On-site technical checklist for the new property
 
 | Element | Action |
 |---|---|
@@ -236,7 +371,7 @@ Required if option B (merge with Arizona Online) is chosen; optional otherwise.
 | **Staging** | Password-protect staging rather than only `noindex`, so nothing leaks into the index. |
 | **hreflang** | uagc.edu has no meaningful localized versions (china.uagc.edu has ~3 visits). If any language variants exist, map hreflang clusters to new URLs together, and make return links reciprocal. Otherwise not needed. |
 | **Structured data** | Update `CollegeOrUniversity`/`EducationalOrganization` schema: new `name`, `url`, `logo`; `alternateName` for "UAGC", "University of Arizona Global Campus" and "Ashford University"; `parentOrganization` = University of Arizona; `sameAs` to Wikipedia, Wikidata, LinkedIn, social profiles. Update `Course`/`EducationalOccupationalProgram`, `BreadcrumbList`, `FAQPage`, `Article` (publisher) and `Event` markup to the new URLs and name. Validate with Rich Results Test. |
-| **Titles and meta** | Keep titles for non-brand pages stable through cutover. For branded pages, use the dual-brand pattern in section 8 for 6 to 12 months. |
+| **Titles and meta** | Keep titles for non-brand pages stable through cutover. For branded pages, use the dual-brand pattern in section 9 for 6 to 12 months. |
 | **Analytics** | GA4 on the new host on day one; cross-domain settings if login and apply hosts differ; annotate the cutover date. Preserve UTM conventions. |
 | **Performance** | Match or beat current Core Web Vitals on new templates; a slower site on a new domain compounds the dip. |
 | **Media URLs** | Already on uagcmedia.static.arizona.edu; confirm image URLs in content don't change, and if they do, redirect them. |
@@ -246,41 +381,41 @@ Required if option B (merge with Arizona Online) is chosen; optional otherwise.
 
 ---
 
-## 8. Brand and entity transition
+## 9. Brand and entity transition
 
 Redirects move URLs. The **entity** (what Google, Bing and AI assistants believe UAGC is) has to be moved separately.
 
-### 8.1 On-site messaging (bridge period, 6 to 12 months)
+### 9.1 On-site messaging (bridge period, 6 to 12 months)
 - Global banner and homepage module: "University of Arizona Global Campus (UAGC) is now [New Name], part of the University of Arizona." Link to a permanent **"About our name change"** page on the new site.
 - Dual-brand titles on brand and program pages, e.g. `Online MBA | [New Name] (formerly UAGC)`, then drop "formerly UAGC" after search volume for the old name falls.
 - Keep "UAGC" and "University of Arizona Global Campus" in body copy and FAQs ("Is UAGC still accredited?", "What happened to UAGC?", "Is my UAGC degree still valid?") so the new pages rank for old-name queries.
 - Update `www.arizona.edu/uagc` as the University-side bridge page, linking to the new home.
 
-### 8.2 Knowledge Graph and entity sources
+### 9.2 Knowledge Graph and entity sources
 - **Wikidata:** update the item's official website, add the new name as a label/alias with start date, keep UAGC and Ashford as former names. Google draws heavily on Wikidata.
 - **Wikipedia:** the article "University of Arizona Global Campus" needs a renamed or updated article and corrected official website. Because of COI rules, the institution shouldn't edit directly: post a sourced edit request on the article's Talk page with the press release and official announcements.
 - **Google Knowledge Panel:** after the new site is live, claim/verify the panel through Google's process and suggest name, website and logo changes; it updates faster once Wikidata, Wikipedia and the site agree.
 - **Press:** a University of Arizona press release on news.arizona.edu announcing the name and URL change gives Google and news outlets a citable, authoritative source.
 
-### 8.3 Google Business Profile and local listings
+### 9.3 Google Business Profile and local listings
 - Update every UAGC Google Business Profile (name, website, categories, description). A name change may trigger re-verification; schedule it.
 - Update Apple Business Connect, Bing Places, Yelp, BBB (bbb.org links to uagc.edu today), and LinkedIn, Facebook, Instagram, YouTube, X and TikTok names, handles (where allowed) and bio links.
 
-### 8.4 Education directories and data sources
+### 9.4 Education directories and data sources
 Request updates for: IPEDS/College Navigator and College Scorecard (via the Department of Education reporting process), US News, Niche, College Board BigFuture, Peterson's, OnlineU, GI Bill Comparison Tool (VA), Military/DoD MOU listings, state authorization (SARA) listings, HLC listing, Common App or other application portals, and employer tuition-benefit partners. Many of these feed AI answer engines and knowledge panels.
 
-### 8.5 AI answer engines (ChatGPT, Google AI Overviews and AI Mode, Gemini, Perplexity, Copilot)
+### 9.5 AI answer engines (ChatGPT, Google AI Overviews and AI Mode, Gemini, Perplexity, Copilot)
 - These models learn from Wikipedia/Wikidata, news, directories and crawlable pages; consistent naming across those sources is the main lever.
 - Publish a clear, crawlable "About [New Name]" page with a short factual history (Ashford → UAGC 2020 → [New Name]), accreditation and parent institution, and the `alternateName` schema above.
 - Make sure the new host doesn't block AI crawlers (GPTBot, OAI-SearchBot, PerplexityBot, Google-Extended, Bingbot) in robots.txt unless that's a deliberate University policy.
-- Track 25 to 50 prompts monthly (section 11) and expect a lag of several months before answers use the new name.
+- Track 25 to 50 prompts monthly (section 12) and expect a lag of several months before answers use the new name.
 
-### 8.6 Paid search during the bridge
+### 9.6 Paid search during the bridge
 Bid on "uagc" and "university of arizona global campus" terms pointing to the new site to hold the branded SERP while organic catches up; this also protects against competitors bidding on the retiring name.
 
 ---
 
-## 9. Backlink reclamation and outreach
+## 10. Backlink reclamation and outreach
 
 Redirects pass most equity, but updating links at the source is still better (faster recognition, no dependence on the old domain forever).
 
@@ -292,9 +427,9 @@ Redirects pass most equity, but updating links at the source is still better (fa
 
 ---
 
-## 10. Launch day and the 12 months after
+## 11. Launch day and the 12 months after
 
-### 10.1 Launch sequence (choose a low-traffic window; avoid enrollment start-date peaks and term starts)
+### 11.1 Launch sequence (choose a low-traffic window; avoid enrollment start-date peaks and term starts)
 1. Freeze content on uagc.edu 1 to 2 weeks before launch.
 2. Verify new and old properties in Search Console (all variants) and Bing Webmaster Tools under the same Google account.
 3. Deploy new site; remove staging blocks; confirm robots.txt and noindex settings.
@@ -306,7 +441,7 @@ Redirects pass most equity, but updating links at the source is still better (fa
 9. Publish press release and update the bridge page.
 10. War room for 72 hours: monitor 404s, 5xx, redirect errors, conversions and form submissions in real time.
 
-### 10.2 Change of Address: what it does and its limits
+### 11.2 Change of Address: what it does and its limits
 - Supported: domain → domain, domain → subdomain of another domain (e.g., uagc.edu → global.arizona.edu) and domain → path on another domain (e.g., → www.arizona.edu/global/).
 - The source must be a domain-level property; you must own both properties in the same Google account; the homepage and sampled pages must already 301.
 - Google now asks for a request for **every** variant of the old domain (www, non-www and every subdomain), verified even if unused (Google guidance update, June 2026).
@@ -314,14 +449,14 @@ Redirects pass most equity, but updating links at the source is still better (fa
 - Not supported: path-only moves within one site, http → https, www ↔ non-www and hosting/CDN changes. A **later** reorganization of paths on the new host (e.g., restructuring after option B) gets no CoA help; that's another reason to move 1:1 first.
 - Bing has its own Site Move tool in Bing Webmaster Tools; use it too (Bing powers Copilot and feeds other AI engines).
 
-### 10.3 Keep the old domain forever
+### 11.3 Keep the old domain forever
 Keep uagc.edu (and ashford.edu) registered and auto-renewed indefinitely with redirects running. A lapsed .edu domain could be re-registered, misused or lose the redirects that carry 6,000+ referring domains.
 
 ---
 
-## 11. Monitoring and rollback
+## 12. Monitoring and rollback
 
-### 11.1 Daily for 2 weeks, weekly for 3 months, monthly to month 12
+### 12.1 Daily for 2 weeks, weekly for 3 months, monthly to month 12
 
 | Signal | Source | Alert threshold |
 |---|---|---|
@@ -335,7 +470,7 @@ Keep uagc.edu (and ashford.edu) registered and auto-renewed indefinitely with re
 | AI answer accuracy | Semrush AI prompt tracking or manual set | Answers still citing only "UAGC" after 3 months: push entity updates |
 | Backlink updates | Outreach sheet, Semrush | Top 100 referring domains: track % updated |
 
-### 11.2 Rollback
+### 12.2 Rollback
 - **Before CoA submitted:** remove redirects, restore uagc.edu; no lasting effect.
 - **Within 180 days of CoA:** Google allows cancelling. Remove old → new redirects, add new → old redirects, click "Cancel move" on the old property. Expect several weeks of turbulence.
 - **Partial rollback:** because redirects are host-by-host and path-preserving (option A), a broken host (e.g., the Writing Center) can be rolled back independently.
@@ -343,23 +478,23 @@ Keep uagc.edu (and ashford.edu) registered and auto-renewed indefinitely with re
 
 ---
 
-## 12. Timeline
+## 13. Timeline
 
 | Phase | Weeks | Key work |
 |---|---|---|
 | 0. Decide | T-26 to T-24 | Destination (section 3), final name, hostnames per subdomain, owners, launch window |
 | 1. Inventory and benchmark | T-24 to T-16 | Full crawl, URL inventory, benchmark snapshot, Position Tracking on old + new, AI baseline |
-| 2. Fix and map | T-16 to T-8 | Fix chains/404s on uagc.edu, flatten Ashford chain, build redirect maps per host, overlap matrix if option B |
+| 2. Fix and map | T-16 to T-8 | Score and apply keep/drop decisions (section 6), fix chains/404s/302s on uagc.edu, flatten Ashford chain, build redirect maps per host, overlap matrix if option B |
 | 3. Build and test | T-8 to T-2 | New site on staging, schema, internal links, sitemaps, redirect testing to 100% of P1/P2, analytics, entity updates drafted |
 | 4. Pre-launch | T-2 to T-0 | Content freeze, verify all GSC/Bing properties, press release ready, outreach emails ready |
-| 5. Launch | T-0 | Section 10.1 sequence, 72-hour war room |
+| 5. Launch | T-0 | Section 11.1 sequence, 72-hour war room |
 | 6. Stabilize | T+1 to T+12 weeks | Daily then weekly monitoring, fix 404s, outreach wave 1, GBP/Wikipedia/Wikidata/directories |
 | 7. Consolidate (if option B) | T+8 to T+20 weeks | Merge overlapping program and blog content, second redirect wave |
 | 8. Transition brand | T+6 to T+12 months | Drop "formerly UAGC" from titles as old-name demand falls; keep the name-change page and redirects permanently |
 
 ---
 
-## 13. Risk register
+## 14. Risk register
 
 | Risk | Likelihood | Impact | Mitigation |
 |---|---|---|---|
@@ -377,14 +512,16 @@ Keep uagc.edu (and ashford.edu) registered and auto-renewed indefinitely with re
 
 ---
 
-## 14. Open questions for Omar and leadership
+## 15. Open questions for Omar and leadership
 
-1. Confirm the destination. This plan assumes a dedicated subdomain (section 3); a merge or subfolder changes sections 5, 6 and 10.
+1. Confirm the destination. This plan assumes a dedicated subdomain (section 3); a merge or subfolder changes sections 5, 6, 7 and 11.
 2. Final brand name, and does "Global Campus" survive in any form?
 3. Target launch window and any hard date (accreditation, catalog year, contract end)?
 4. Who owns the student portals, Writing Center and Equella platforms, and are they moving at the same time?
 5. Does UAGC remain a separately accredited institution after the rebrand? (Affects option B and compliance copy.)
 6. Who in U of A IT controls DNS and redirect infrastructure for arizona.edu subdomains?
+7. Which program pages, specializations and emphases are live in the 2026–27 catalog, and where does each retired one go (for example, is sport performance psychology now the DPS Performance Psychology specialization)? Section 6.3 needs a program owner's sign-off.
+8. Which pages must stay for compliance (disclosures, teach-out, state authorization), and is there any content Legal wants removed (410)?
 
 ---
 

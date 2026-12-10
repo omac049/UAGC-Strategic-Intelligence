@@ -11,6 +11,7 @@ TAKEAWAYS = [
     "This is a domain change plus a brand retirement, the riskiest kind of migration.",
     "Recommended destination is a dedicated University of Arizona subdomain with a 1:1 URL move.",
     "Half of organic traffic sits off www (portals, Writing Center, and PDFs), so every host is in scope.",
+    "Pages are scored on traffic, links, conversion role, AI and entity value, and whether they're still valid; most move 1:1, retired and duplicate URLs are dropped with a 301.",
     "Plan about 6 months to cutover, keep 301s permanently, and monitor for 12 months after launch.",
 ]
 
@@ -47,8 +48,17 @@ _TIMELINE = pc.stepper([
     {"label": "Transition brand", "when": "T+6 to T+12 months", "body": "Drop \"formerly UAGC\" as old-name demand fades; keep redirects permanently."},
 ], start=0)
 
+_KEEP_DROP = pc.card_grid([
+    {"title": "Protect", "body": "7+ points or a live conversion page. Move 1:1, unchanged on cutover day; hand-tested.", "tag": "Keep", "tone": "navy"},
+    {"title": "Keep", "body": "4 to 6 points. Move 1:1 by rule, spot-tested.", "tag": "Keep", "tone": "blue"},
+    {"title": "Keep, fix later", "body": "2 to 3 points or dated content. Move 1:1, then refresh or merge from T+8 weeks.", "tag": "Keep", "tone": "river"},
+    {"title": "Drop: 301", "body": "Retired, duplicate or ended, but has traffic, links or indexing. 301 to the nearest equivalent.", "tag": "Drop", "tone": "orange"},
+    {"title": "Drop: 410", "body": "No clicks, no links, no equivalent and signed off, or Legal requires removal.", "tag": "Drop", "tone": "red"},
+])
+
 INSERT_AFTER = {
+    "61-how-importance-is-scored!": _KEEP_DROP,
     "12-where-the-traffic-lives-by-subdomain!": _SUBDOMAIN_CHART,
     "3-destination-dedicated-subdomain-chosen-with-two-alternatives": _OPTIONS,
-    "12-timeline!": _TIMELINE,
+    "13-timeline!": _TIMELINE,
 }

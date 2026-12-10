@@ -1,0 +1,172 @@
+old_url,page_type,semrush_est_monthly_visits_nov2026,referring_domains,status_today,decision,target_on_new_host,note
+https://www.uagc.edu/,homepage,3726,1561,200,Protect,same path,Most-linked page
+https://uagc.edu/,legacy host,,555,301,Drop: 301,new homepage,Apex; flatten to one hop
+http://www.uagc.edu/,legacy host,,118,301,Drop: 301,new homepage,http variant
+https://www.uagc.edu/home,legacy path,,144,301,Drop: 301,new homepage,Duplicate homepage path
+https://www.uagc.edu/online-degrees,program hub,1956,198,200,Protect,same path,
+https://www.uagc.edu/online-degrees/bachelors,program hub,315,,200,Protect,same path,
+https://www.uagc.edu/online-degrees/masters,program hub,230,,200,Protect,same path,
+https://www.uagc.edu/online-degrees/doctoral,program hub,51,,200,Protect,same path,Now DPS only
+https://www.uagc.edu/online-degrees/associate,program hub,33,,200,Protect,same path,
+https://www.uagc.edu/online-degrees/doctoral/organizational-leadership,program (live),347,38,200,Protect,same path,DPS; successor for retired PhD/PsyD
+https://www.uagc.edu/online-degrees/bachelors/health-care-administration,program (live),159,,200,Protect,same path,
+https://www.uagc.edu/online-degrees/bachelors/organizational-management,program (live),148,,200,Protect,same path,
+https://www.uagc.edu/online-degrees/masters/organizational-management,program (live),120,,200,Protect,same path,
+https://www.uagc.edu/online-degrees/masters/human-services,program (live),119,,200,Protect,same path,
+https://www.uagc.edu/online-degrees/bachelors/health-and-wellness,program (live),119,,200,Protect,same path,Relaunched Jan 2026
+https://www.uagc.edu/online-degrees/bachelors/marketing,program (live),101,,200,Protect,same path,
+https://www.uagc.edu/online-degrees/masters/business-administration,program (live),74,,200,Protect,same path,MBA; top program by GSC clicks
+https://www.uagc.edu/online-degrees/bachelors/business-administration,program (live),6,51,200,Protect,same path,
+https://www.uagc.edu/online-degrees/bachelors/business-economics,program (live),11,50,200,Protect,same path,Relaunched Jan 2026
+https://www.uagc.edu/online-degrees/bachelors/communication-studies,program (live),3,48,200,Protect,same path,Relaunched Jan 2026
+https://www.uagc.edu/online-degrees/bachelors/project-management,program (live),42,35,200,Protect,same path,
+https://www.uagc.edu/online-degrees/bachelors/supply-chain-management,program (live),41,,200,Protect,same path,Relaunched Jan 2026
+https://www.uagc.edu/online-degrees/bachelors/psychology,"program (live, renamed)",14,,200,Protect,same path,Serves BA Applied Psychology; keep slug
+https://www.uagc.edu/online-degrees/bachelors/liberal-arts,"program (live, renamed)",,,200,Protect,same path,Serves BA Applied Liberal Arts; keep slug
+https://www.uagc.edu/online-degrees/bachelors/social-science,"program (live, renamed)",,,200,Protect,same path,Serves BA Applied Social Science; keep slug
+https://www.uagc.edu/online-degrees/bachelors/business-leadership,"program (live, renamed)",20,,200,Protect,same path,Serves BA Leadership; keep slug
+https://www.uagc.edu/online-degrees/masters/community-health,program (live),,,200,Protect,same path,MPS Community Health; replaces MPH
+https://www.uagc.edu/online-degrees/masters/psychology,program (live),29,,200,Protect,same path,
+https://www.uagc.edu/online-degrees/bachelors/nursing,program (live),9,,200,Protect,same path,
+https://www.uagc.edu/online-degrees/liberal-arts,program area page,101,,200,Keep,same path,Confirm it is a live area page
+https://www.uagc.edu/online-degrees/emphasis/public-relations,emphasis (live),51,,200,Keep,same path,Confirm emphasis still offered
+https://www.uagc.edu/online-degrees/masters/public-health,program (retired),0,,403,Drop: 301,/online-degrees/masters/community-health,MPH retired; dropping out of Google now
+https://www.uagc.edu/online-degrees/bachelors/sociology,program (retired),1,,301 to 403,Drop: 301,/online-degrees/bachelors/social-science,BA Sociology retired Nov 2026
+https://www.uagc.edu/online-degrees/bachelors/sociology-archived,program (retired),,,403,Drop: 301,/online-degrees/bachelors/social-science,
+https://www.uagc.edu/online-degrees/doctoral/psychology-archive,program (retired),,,403,Drop: 301,/online-degrees/doctoral/organizational-leadership,
+https://www.uagc.edu/online-degrees/associate/early-childhood-education-archived,program (archived),,,403,Drop: 301,/online-degrees/associate/early-childhood-education,
+https://www.uagc.edu/online-degrees/specializations/standard-doctorate-organizational-development-leadership-program,specialization (retired),,,,Drop: 301,/online-degrees/doctoral/organizational-leadership,"1,164 GSC clicks Jul 2024-Jul 2025"
+https://www.uagc.edu/online-degrees/specializations/standard-doctorate-organizational-development-leadership-program-desc,specialization (retired),9,,,Drop: 301,/online-degrees/doctoral/organizational-leadership,
+https://www.uagc.edu/online-degrees/specializations/sport-performance-psychology,specialization (retired),,,,Drop: 301,DPS Performance Psychology specialization (confirm),"1,535 GSC clicks Jul 2024-Jul 2025"
+https://www.uagc.edu/online-degrees/specializations/criminology-justice-studies,specialization,,,,Drop: 301 (confirm),/online-degrees/masters/criminal-justice,Confirm in 2026-27 catalog
+https://www.uagc.edu/online-degrees/specializations/higher-education-desc,specialization (old),0,,,Drop: 301,parent program,
+https://www.uagc.edu/online-degrees/specializations/homeland-security-desc,specialization (old),0,,,Drop: 301,/online-degrees/bachelors/homeland-security-emergency-management,
+https://www.uagc.edu/online-degrees/courses/elementary-education-certificate,certificate (old),0,160,301,Drop: 301,Post-Bacc Teaching Certificate page,160 RDs on the apex version
+https://www.uagc.edu/online-degrees/courses/secondary-education-certificate,certificate (old),1,,,Drop: 301,Post-Bacc Teaching Certificate page,
+https://www.uagc.edu/online-degrees/find-your-degree/educator,quiz result,0,,,Drop: 301,/online-degrees,Same for all find-your-degree pages
+https://www.uagc.edu/online-degrees/emphasis/drone-and-unmanned-aerial-vehicle-entrepreneurship,emphasis,0,,,Drop: 301 if retired,parent bachelor's program,Confirm against catalog
+https://www.uagc.edu/online-degrees/masters/business-administration-v2,duplicate program URL,,,,Drop: 301,/online-degrees/masters/business-administration,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/masters/psychology-v2,duplicate program URL,,,,Drop: 301,/online-degrees/masters/psychology,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/masters/human-resource-management-v2,duplicate program URL,,,,Drop: 301,/online-degrees/masters/human-resources-management (one live HR slug),Collapse into the one live slug
+https://www.uagc.edu/online-degrees/masters/human-resources-management-v2,duplicate program URL,,,,Drop: 301,/online-degrees/masters/human-resources-management,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/masters/technology-management-v2,duplicate program URL,,,,Drop: 301,/online-degrees/masters/technology-management,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/masters/information-systems-management-v2,duplicate program URL,,,,Drop: 301,/online-degrees/masters/information-systems-management,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/masters/criminal-justice-v2,duplicate program URL,,,,Drop: 301,/online-degrees/masters/criminal-justice,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/masters/organizational-management-v2,duplicate program URL,,,,Drop: 301,/online-degrees/masters/organizational-management,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/masters/instructional-design-technology-v2,duplicate program URL,,,,Drop: 301,/online-degrees/masters/instructional-design-technology,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/masters/accounting-v2,duplicate program URL,,,,Drop: 301,/online-degrees/masters/accounting,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/bachelors/marketing-v2,duplicate program URL,,,,Drop: 301,/online-degrees/bachelors/marketing,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/bachelors/psychology-v2,duplicate program URL,,,,Drop: 301,/online-degrees/bachelors/psychology,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/bachelors/finance-v2,duplicate program URL,,,,Drop: 301,/online-degrees/bachelors/finance,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/bachelors/project-management-v2,duplicate program URL,,,,Drop: 301,/online-degrees/bachelors/project-management,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/bachelors/health-information-management-v2,duplicate program URL,,,,Drop: 301,/online-degrees/bachelors/health-information-management,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/bachelors/homeland-security-emergency-management-v2,duplicate program URL,,,,Drop: 301,/online-degrees/bachelors/homeland-security-emergency-management,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/bachelors/health-human-services-v2,duplicate program URL,,,,Drop: 301,/online-degrees/bachelors/health-human-services,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/bachelors/applied-behavioral-science-v2,duplicate program URL,,,,Drop: 301,/online-degrees/bachelors/applied-behavioral-science,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/bachelors/business-leadership-v2,duplicate program URL,,,,Drop: 301,/online-degrees/bachelors/business-leadership,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/bachelors/organizational-management-v2,duplicate program URL,,,,Drop: 301,/online-degrees/bachelors/organizational-management,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/bachelors/liberal-arts-v2,duplicate program URL,,,,Drop: 301,/online-degrees/bachelors/liberal-arts,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/bachelors/early-childhood-education-v2,duplicate program URL,,,,Drop: 301,/online-degrees/bachelors/early-childhood-education,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/bachelors/early-childhood-education-administration-v2,duplicate program URL,,,,Drop: 301,/online-degrees/bachelors/early-childhood-education-administration,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/bachelors/child-development-v2,duplicate program URL,,,,Drop: 301,/online-degrees/bachelors/child-development,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/bachelors/criminal-justice-v2,duplicate program URL,,,,Drop: 301,/online-degrees/bachelors/criminal-justice,Collapse into the one live slug
+https://www.uagc.edu/online-degrees/masters/human-resource-management,program (duplicate slug),13,,,Merge (confirm),one live HR master's slug,Two HR master's slugs exist
+https://www.uagc.edu/tuition-financial-aid,conversion page,44,63,200,Protect,same path,
+https://www.uagc.edu/admission/returning-students,conversion page,44,,200,Protect,same path,
+https://www.uagc.edu/military,conversion page,41,,200,Protect,same path,
+https://www.uagc.edu/about/accreditation,entity / compliance,40,,200,Protect,same path,Key page for AI answers
+https://www.uagc.edu/about/accreditation/university-arizona,entity / compliance,44,,200,Protect,same path,
+https://www.uagc.edu/about/contact-us,utility,585,,200,Protect,same path,
+https://www.uagc.edu/student-experience/transcript-request,student service,491,,200,Protect,same path,
+https://www.uagc.edu/student-experience/former-rockies-students,teach-out / compliance,104,,200,Protect,same path,Always keep
+https://www.uagc.edu/student-experience/university-library,student service,88,53,200,Keep,same path,
+https://www.uagc.edu/student-experience/student-support-services,student service,40,,200,Keep,same path,
+https://www.uagc.edu/student-experience/graduation/ceremony-information,student service,165,40,200,Keep,same path,
+https://www.uagc.edu/student-experience/honor-societies/sigma-beta-delta,student service,,176,200,Keep,same path,176 RDs
+https://www.uagc.edu/user/login,legacy app path,699,,200,Drop: 301,new student login host,Never index
+https://www.uagc.edu/user/register,legacy app path,98,,200,Drop: 301,new student login host,Never index
+https://myuagc.uagc.edu/,student portal host,46393,,200,Protect,host-to-host (e.g. my.[new host]),Coordinate with SSO
+https://student.uagc.edu/,student portal host,7739,,200,Protect,host-to-host,Coordinate with SSO
+https://apply.uagc.edu/,application host,824,,200,Protect,host-to-host,
+https://connect.uagc.edu/,student community host,233,,200,Protect,host-to-host,
+https://portal.uagc.edu/go/selfserve,student portal host,59,,200,Protect,host-to-host,
+https://allforms.uagc.edu/,forms host,61,,200,Keep,host-to-host,
+https://faq.library.uagc.edu/,library host,35,,200,Keep,host-to-host,
+https://content.uagc.edu/,legacy host,40,,,Keep or 301 (confirm owner),host-to-host,
+https://cloud.mail.uagc.edu/financial-aid-resources,email platform page,114,,200,Drop: 301,/tuition-financial-aid,Noindex email platform pages
+https://cloud.mail.uagc.edu/apply,email platform page,109,,200,Drop: 301,apply host,
+https://success.uagc.edu/aon,partner landing page,,68,301,Drop: 301,/partnerships/corporate (or matching partner page),
+https://china.uagc.edu/,legacy host,3,,,Drop: 301,new homepage,
+https://www.uagc.edu/forbes-school-of-business-and-technology,legacy college name,,42,301,Drop: 301,current business college page,554 backlinks; flatten chain
+https://www.uagc.edu/forbes-school-of-business-and-technology/thought-leader-summit,legacy event,,59,301,Drop: 301,events page,
+https://www.uagc.edu/college-of-professional-advancement,college page,88,57,200,Keep,same path,
+https://www.uagc.edu/partnerships,partnerships,,70,200,Keep,same path,
+https://www.uagc.edu/partnerships/academic,partnerships,,147,200,Keep,same path,
+https://www.uagc.edu/partnerships/corporate/knight-swift,partnership,,104,200,Keep if active,same path,If ended: 301 /partnerships/corporate
+https://www.uagc.edu/partnerships/corporate/target,partnership,109,,200,Keep if active,same path,If ended: 301 /partnerships/corporate
+https://www.uagc.edu/partnerships/corporate/zurich,partnership,,39,200,Keep if active,same path,If ended: 301 /partnerships/corporate
+https://www.uagc.edu/events/teaching-learning-conference,event (recurring),,87,200,Keep,same path,
+https://www.uagc.edu/about/leadership/blake-alan-naughton,leadership profile,,70,200,Keep if current,same path,If departed: 301 /about/leadership
+https://www.uagc.edu/about/faculty/nate-pritts,faculty profile,,89,200,Keep if current,same path,If departed: 301 /about/faculty
+https://www.uagc.edu/about/faculty/bill-davis,faculty profile,,54,200,Keep if current,same path,If departed: 301 /about/faculty
+https://www.uagc.edu/about/media-room/press-releases/university-arizona-global-campus-newly-relaunches-six-online-degree,press release,56,,200,Keep,same path,Entity evidence
+https://www.uagc.edu/constitution/preamble,constitution study page,538,,200,Keep,same path,714 keywords
+https://www.uagc.edu/constitution/article-i,constitution study page,453,,200,Keep,same path,
+https://www.uagc.edu/care,support page,,50,200,Keep,same path,
+https://www.uagc.edu/ece-center,resource page,,50,200,Keep,same path,
+https://www.uagc.edu/blog/what-difference-between-phd-and-doctorate,blog post,27727,163,200,Protect,same path,Rewrite to lead to the DPS
+https://www.uagc.edu/blog/how-write-business-plan-step-by-step,blog post,8960,40,200,Protect,same path,
+https://www.uagc.edu/blog/the-psychology-behind-the-5-love-languages,blog post,5058,208,200,Protect,same path,
+https://www.uagc.edu/blog/43-examples-corporate-wellness-programs,blog post,3383,,200,Protect,same path,
+https://www.uagc.edu/blog/what-are-smart-goals,blog post,2205,62,200,Protect,same path,
+https://www.uagc.edu/blog/5-principles-of-great-management,blog post,1534,61,200,Protect,same path,
+https://www.uagc.edu/blog/what-organizational-management,blog post,1010,,200,Protect,same path,
+https://www.uagc.edu/blog/mla-versus-apa-format,blog post,677,,200,Protect,same path,
+https://www.uagc.edu/blog/what-abnormal-psychology,blog post,608,,200,Protect,same path,
+https://www.uagc.edu/blog/what-is-project-management,blog post,583,,200,Protect,same path,
+https://www.uagc.edu/blog/what-sociology,blog post,537,,200,Keep,same path,Program retired: CTA to Applied Social Science
+https://www.uagc.edu/blog/4-leadership-styles-in-business,blog post,366,110,200,Protect,same path,
+https://www.uagc.edu/blog/what-professional-studies-degree,blog post,343,,200,Keep,same path,Link to DPS and MPS
+https://www.uagc.edu/blog/ma-vs-ms-psychology-whats-difference,blog post,326,,200,Keep,same path,
+https://www.uagc.edu/blog/what-inclusion-special-education,blog post,117,190,200,Protect,same path,190 RDs
+https://www.uagc.edu/blog/how-artificial-intelligence-transforming-business,blog post,133,186,200,Protect,same path,186 RDs
+https://www.uagc.edu/blog/what-education-administrator,blog post,53,183,200,Protect,same path,183 RDs
+https://www.uagc.edu/blog/what-is-a-clinical-documentation-improvement-specialist,blog post,109,181,200,Protect,same path,181 RDs
+https://www.uagc.edu/blog/what-is-social-and-behavioral-science,blog post,54,153,200,Protect,same path,153 RDs
+https://www.uagc.edu/blog/what-is-an-aa-in-early-childhood-education,blog post,76,151,200,Protect,same path,151 RDs
+https://www.uagc.edu/blog/how-become-teachers-assistant,blog post,,120,200,Protect,same path,120 RDs
+https://www.uagc.edu/blog/what-deputy-sheriff,blog post,156,43,200,Keep,same path,
+https://www.uagc.edu/blog/what-mps-degree-master-professional-studies-degree-guide,blog post,133,,200,Keep,same path,Link to MPS Leadership and MPS Community Health
+https://www.uagc.edu/blog/sociology-vs-psychology-which-bachelors-degree,blog post,111,,200,Keep,same path,CTA to Applied Psychology / Applied Social Science
+https://www.uagc.edu/blog/meet-myuagc-your-student-gateway-support-tools-and-resources,blog post,297,,200,"Keep, fix later",same path,Rewrite for the new portal name
+https://www.uagc.edu/blog/eight-seasonal-holidays-from-around-the-world,blog post,129,,200,"Keep, fix later",same path,Off-topic; review in second wave
+https://www.uagc.edu/blog/doctoral,blog post,43,,200,"Keep, fix later",same path,Blog doctoral list still shows EdD and PhD
+https://writingcenter.uagc.edu/thesis-generator,Writing Center guide,6404,150,200,Protect,same path on the Writing Center host,
+https://writingcenter.uagc.edu/apa-citing-within-your-paper,Writing Center guide,2721,130,302,Protect,same path on the Writing Center host,Fix the 302 before the move (serve 200 or a real 301)
+https://writingcenter.uagc.edu/summary-vs-analysis,Writing Center guide,2477,45,302,Protect,same path on the Writing Center host,Fix the 302 before the move (serve 200 or a real 301)
+https://writingcenter.uagc.edu/introductions-conclusions,Writing Center guide,418,195,302,Protect,same path on the Writing Center host,Fix the 302 before the move (serve 200 or a real 301)
+https://writingcenter.uagc.edu/format-your-reference-list,Writing Center guide,359,147,200,Protect,same path on the Writing Center host,
+https://writingcenter.uagc.edu/writing-a-thesis,Writing Center guide,34,144,302,Protect,same path on the Writing Center host,Fix the 302 before the move (serve 200 or a real 301)
+https://writingcenter.uagc.edu/apa-style,Writing Center guide,,139,200,Protect,same path on the Writing Center host,
+https://writingcenter.uagc.edu/academic-voice,Writing Center guide,,128,302,Protect,same path on the Writing Center host,Fix the 302 before the move (serve 200 or a real 301)
+https://writingcenter.uagc.edu/apa-formatting-microsoft-word,Writing Center guide,350,127,302,Protect,same path on the Writing Center host,Fix the 302 before the move (serve 200 or a real 301)
+https://writingcenter.uagc.edu/writing-executive-summary,Writing Center guide,420,89,302,Protect,same path on the Writing Center host,Fix the 302 before the move (serve 200 or a real 301)
+https://writingcenter.uagc.edu/essay-structure,Writing Center guide,438,,,Protect,same path on the Writing Center host,
+https://writingcenter.uagc.edu/writing-article-critique,Writing Center guide,311,80,302,Protect,same path on the Writing Center host,Fix the 302 before the move (serve 200 or a real 301)
+https://writingcenter.uagc.edu/writing-case-study-analysis,Writing Center guide,230,73,302,Keep,same path on the Writing Center host,Fix the 302 before the move (serve 200 or a real 301)
+https://writingcenter.uagc.edu/quoting-paraphrasing-summarizing,Writing Center guide,,78,302,Keep,same path on the Writing Center host,Fix the 302 before the move (serve 200 or a real 301)
+https://writingcenter.uagc.edu/how-make-powerpoint-presentation,Writing Center guide,,70,302,Keep,same path on the Writing Center host,Fix the 302 before the move (serve 200 or a real 301)
+https://writingcenter.uagc.edu/integrating-research,Writing Center guide,,35,302,Keep,same path on the Writing Center host,Fix the 302 before the move (serve 200 or a real 301)
+https://writingcenter.uagc.edu/,Writing Center guide,188,104,302,Protect,same path on the Writing Center host,Fix the 302 before the move (serve 200 or a real 301)
+https://equella.uagc.edu/curriculum/file/078d7964-9052-4248-8a8b-e85592ff572e/1/Sample%20Case%20Study%20Analysis.pdf,Equella file,2167,,200,Keep,stable public file path on the new host,301 the old URL; add Link rel=canonical header
+https://equella.uagc.edu/curriculum/file/d2d22cad-7f47-4052-bb5a-98a3a4f2d151/1/Sample%20Reflective%20Writing.pdf,Equella file,1391,,200,Keep,stable public file path on the new host,301 the old URL; add Link rel=canonical header
+https://equella.uagc.edu/curriculum/file/ec1a76e3-4965-4f8d-a845-06501f4317b3/1/Argumentative%20Paper%20Sample.pdf,Equella file,1126,,200,Keep,stable public file path on the new host,301 the old URL; add Link rel=canonical header
+https://equella.uagc.edu/curriculum/file/19ee2296-b4de-4cf2-ba0c-c576ff4b73ec/1/Writing%20an%20Article%20Critique.pdf,Equella file,827,,200,Keep,stable public file path on the new host,301 the old URL; add Link rel=canonical header
+https://equella.uagc.edu/curriculum/file/b89de493-cc6a-4fde-84e8-17c50f7bc57b/1/Literature%20Review%20Guide%20and%20Sample.pdf,Equella file,720,,200,Keep,stable public file path on the new host,301 the old URL; add Link rel=canonical header
+https://equella.uagc.edu/curriculum/file/48d7a132-3143-4b60-a261-5d9dca5b88de/1/Sample%20Business%20Report.pdf,Equella file,394,,200,Keep,stable public file path on the new host,301 the old URL; add Link rel=canonical header
+https://equella.uagc.edu/curriculum/file/a8a84b6b-aa7e-488c-84b8-24bf0aefb0ae/1/Sample%20Business%20Memo.pdf,Equella file,309,,200,Keep,stable public file path on the new host,301 the old URL; add Link rel=canonical header
+https://equella.uagc.edu/curriculum/file/9fce9d11-3298-48ef-ac77-12fe7d5c0577/1/In-Text%20Citation%20Helper%20A%20Guide%20to%20Making%20APA%20In-Text%20Citations.zip/story_html5.html,Equella file,,79,200,Keep,stable public file path on the new host,301 the old URL; add Link rel=canonical header
+https://equella.uagc.edu/curriculum/file/5408ee9b-e793-44d5-8a4d-e54bc6e72f74/1/Integrating%20Research.zip/story.html,Equella tutorial (broken),,104,404,Drop: 301,writingcenter /integrating-research,"Reclaim now, before the move"
+https://equella.uagc.edu/curriculum/file/5408ee9b-e793-44d5-8a4d-e54bc6e72f74/1/Integrating%20Research.zip/story_html5.html,Equella tutorial (broken),,97,404,Drop: 301,writingcenter /integrating-research,"Reclaim now, before the move"
+https://equella.uagc.edu/curriculum/file/412c3873-1146-495c-9368-0a3ffcf4516f/1/The%20Research%20Process.zip/story_html5.html,Equella tutorial (broken),,44,404,Drop: 301,library research guide,"Reclaim now, before the move"
+https://equella.uagc.edu/,Equella host root,,102,403,Drop: 301,Writing Center home,

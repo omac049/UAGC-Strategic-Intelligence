@@ -35,6 +35,10 @@ DOCS = [
 ]
 
 # Markdown files that already have a hand-built HTML twin.
+# Pages that also have a hand-designed visual edition (scripts/build_visual_pages.py).
+VISUAL = {"UAGC-Strategy-2027.md": "UAGC-Strategy-2027-Visual.html",
+          "UAGC-Domain-Migration-SEO-Plan.md": "UAGC-Domain-Migration-Visual.html"}
+
 EXTRA_HTML = {"UAGC-Content-Strategy-Priority-List.md": "UAGC-Content-Strategy-Priority-List.html"}
 
 SCRIPTS = os.path.dirname(os.path.abspath(__file__))
@@ -202,6 +206,7 @@ def build(md_path, title, status, status_cls):
     plan_css = rel(here, "assets/uagc-plan.css")
     hub = rel(here, "index.html")
     md_name = os.path.basename(md_path)
+    visual = f'<a class="nav-btn" href="{rel(here, VISUAL[md_path])}" style="text-decoration:none">Visual edition</a>' if md_path in VISUAL else ""
     page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -217,6 +222,7 @@ def build(md_path, title, status, status_cls):
 <a class="skip" href="#content">Skip to content</a>
 <nav class="doc-nav" aria-label="Breadcrumb">
   <span class="crumbs"><a href="{hub}">Strategic Intelligence Hub</a><span class="sep" aria-hidden="true">›</span>{html.escape(title)}</span>
+  {visual}
   <button class="nav-btn" type="button" data-print>Print or save PDF</button>
 </nav>
 <header class="doc-header">

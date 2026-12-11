@@ -12,6 +12,7 @@ TAKEAWAYS = [
     "Recommended destination is a dedicated University of Arizona subdomain with a 1:1 URL move.",
     "Half of organic traffic sits off www (portals, Writing Center, and PDFs), so every host is in scope.",
     "Pages are scored on traffic, links, conversion role, AI and entity value, and whether they're still valid; most move 1:1, retired and duplicate URLs are dropped with a 301.",
+    "The name changes in two steps: an endorsed \"provided by UAGC\" interim, then the official change once accreditors and the Department of Education approve.",
     "Plan about 6 months to cutover, keep 301s permanently, and monitor for 12 months after launch.",
 ]
 
@@ -45,7 +46,9 @@ _TIMELINE = pc.stepper([
     {"label": "Launch", "when": "T-0", "body": "Run the launch sequence with a 72-hour war room."},
     {"label": "Stabilize", "when": "T+1 to T+12 weeks", "body": "Monitor daily then weekly, fix 404s, and update entity listings."},
     {"label": "Consolidate (if option B)", "when": "T+8 to T+20 weeks", "body": "Merge overlapping program and blog content in a second redirect wave."},
-    {"label": "Transition brand", "when": "T+6 to T+12 months", "body": "Drop \"formerly UAGC\" as old-name demand fades; keep redirects permanently."},
+    {"label": "Endorsed interim", "when": "Until approval", "body": "\"[Pathway], provided by UAGC\"; the legal name stays in schema, disclosures and listings."},
+    {"label": "Official name change", "when": "On approval", "body": "Accreditors and the Department of Education approve; switch titles and schema and run the entity updates."},
+    {"label": "Transition brand", "when": "6 to 12 months later", "body": "Drop \"formerly UAGC\" as old-name demand fades; keep redirects permanently."},
 ], start=0)
 
 _KEEP_DROP = pc.card_grid([

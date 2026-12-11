@@ -29,7 +29,7 @@ def hero():
   <p class="v-eyebrow">University of Arizona Global Campus · Domain migration SEO plan</p>
   <h1>Move the domain. <em>Keep the search equity.</em></h1>
   <p class="dek">uagc.edu is retiring as a domain and as a brand. Redirects can carry rankings. They can't carry demand for a name people stop searching for. This is the plan for both.</p>
-  <p class="meta"><span class="v-tag">Draft v1.1</span><span>As of <b>{k.AS_OF}</b></span><span>Internal working document</span><span>Destination not yet confirmed by the University</span></p>
+  <p class="meta"><span class="v-tag">Draft v1.2</span><span>As of <b>{k.AS_OF}</b></span><span>Internal working document</span><span>Destination not yet confirmed by the University</span></p>
   <div class="v-hero-art">{art}</div>
   {k.stats([
       ('~<span data-count="156" data-suf="K">156K</span>', "estimated organic visits a month across every uagc.edu host", ""),
@@ -71,7 +71,7 @@ def ch_stake():
     cards = f"""<div class="grid3 rv" style="margin-top:32px">
   <div class="card"><h3>Measure against the slope</h3><p>The domain was already falling before any move. Post-launch dips must be read against this trend, or the migration gets blamed for decline it didn't cause.</p></div>
   <div class="card"><h3>Program pages are the exception</h3><p>/online-degrees/ held steady at about 6,900 visits a month even as its keyword count halved. These are the revenue pages to protect first.</p></div>
-  <div class="card"><h3>93% show an AI Overview</h3><p>Almost every keyword uagc.edu still ranks for now has an AI answer above it. The entity work in chapter 9 matters as much as the redirects.</p></div>
+  <div class="card"><h3>93% show an AI Overview</h3><p>Almost every keyword uagc.edu still ranks for now has an AI answer above it. The naming and entity work in chapters 9 and 10 matters as much as the redirects.</p></div>
 </div>"""
     body = f'<div class="panel rv"><div class="scroll-x">{svg}</div><p class="src">Source: Semrush US Organic Research · As of November 2026 · Grain: estimated monthly organic visits, all uagc.edu hosts</p>{table}</div>{cards}'
     return k.chapter("stake", "01", "What's at stake", "A domain that is already sliding",
@@ -246,12 +246,13 @@ def ch_keepdrop():
 
 
 def ch_timeline():
-    W, H, ml, top, row = 1100, 470, 20, 70, 38
+    W, H, ml, top, row = 1100, 510, 20, 70, 38
     def X(wk):  # piecewise: 26 weeks before launch = 540px, 52 weeks after = 500px
         return ml + (wk + 26) / 26 * 540 if wk <= 0 else ml + 540 + wk / 52 * 500
     phases = [("Decide", -26, -24, NAVY), ("Inventory and benchmark", -24, -16, NAVY), ("Fix and map", -16, -8, NAVY),
               ("Build and test", -8, -2, NAVY), ("Pre-launch", -2, 0, NAVY), ("Stabilize", 1, 12, BLUE),
-              ("Consolidate (only if option B)", 8, 20, None), ("Transition brand", 26, 52, RIVER)]
+              ("Consolidate (only if option B)", 8, 20, None), ("Endorsed interim: \"provided by UAGC\"", -8, 26, SKY),
+              ("Official name, \"formerly UAGC\" bridge", 26, 52, RIVER)]
     parts = []
     for wk, lab in ((-26, "T−26 wks"), (-16, "T−16"), (-8, "T−8"), (0, ""), (12, "T+12 wks"), (26, "T+6 months"), (52, "T+12 months")):
         parts.append(f'<line x1="{X(wk):.1f}" x2="{X(wk):.1f}" y1="{top-14}" y2="{H-60}" stroke="{LINE}"/>'
@@ -267,12 +268,18 @@ def ch_timeline():
         left = a < 0 and x1 > 220
         tx, anchor = (x1 - 8, "end") if left else (x2 + 8, "start")
         if b >= 52:
+            tx, anchor = x1 - 14, "end"
+        if b == 26:
             tx, anchor = x1 - 8, "end"
         parts.append(f'<text x="{tx:.1f}" y="{y+18}" text-anchor="{anchor}" font-size="15" font-weight="600" fill="{NAVY}">{esc(lab)}</text>')
     lx = X(0)
     parts.append(f'<line x1="{lx}" x2="{lx}" y1="{top-40}" y2="{H-60}" stroke="{RED}" stroke-width="3"/>'
                  f'<rect x="{lx-52}" y="{top-66}" width="104" height="30" rx="15" fill="{RED}"/><text x="{lx}" y="{top-46}" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Launch · T−0</text>'
                  f'<circle cx="{lx}" cy="{top+5*row-8}" r="7" fill="{RED}" class="pulse"/>')
+    gy = top + 8 * row - 6
+    parts.append(f'<path d="M{X(26):.1f} {gy-12} l12 12 l-12 12 l-12 -12 z" fill="{RED}" stroke="#fff" stroke-width="2"/>'
+                 f'<text x="{X(26):.1f}" y="{gy+62}" text-anchor="middle" font-size="13" font-weight="700" fill="{RED}">Gate: accreditors and the Department of Education approve</text>'
+                 f'<text x="{X(26):.1f}" y="{gy+78}" text-anchor="middle" font-size="12" fill="{GRAY}">Date unknown. It can land before or after launch.</text>')
     by = H - 48
     parts.append(f'<rect x="{X(0):.1f}" y="{by}" width="{X(26)-X(0):.1f}" height="18" rx="9" fill="{SKY}"/>'
                  f'<text x="{X(0)+10:.1f}" y="{by+13}" font-size="12" font-weight="700" fill="{NAVY}">Change of Address: 180 days</text>'
@@ -288,10 +295,12 @@ def ch_timeline():
         ("5. Launch", "T-0", "Launch sequence and 72-hour war room"),
         ("6. Stabilize", "T+1 to T+12 weeks", "Daily then weekly monitoring, fix 404s, entity and listing updates"),
         ("7. Consolidate (if option B)", "T+8 to T+20 weeks", "Merge overlapping program and blog content"),
-        ("8. Transition brand", "T+6 to T+12 months", "Drop \"formerly UAGC\" as old-name demand falls; keep redirects permanently")], "Show the phases as a table")
+        ("8a. Endorsed interim", "Public naming until approval", "\"[Pathway], provided by UAGC\"; legal name unchanged in schema, disclosures and listings"),
+        ("8b. Official name change", "On accreditor and Department of Education approval", "Switch titles and schema, start the \"formerly UAGC\" bridge, run the entity updates"),
+        ("8c. Transition brand", "6 to 12 months after 8b", "Drop \"formerly UAGC\" as old-name demand falls; keep redirects permanently")], "Show the phases as a table")
     body = f'<div class="panel rv"><div class="gantt-wrap">{svg}</div><p class="src">The scale changes at launch: 26 weeks before on the left, 12 months after on the right.</p>{table}</div>'
     return k.chapter("timeline", "06", "Timeline", "Six months to cutover. Twelve to settle.",
-                     "About 26 weeks from the destination decision to launch day, then a year of monitoring. Nothing about the redirects is temporary.", body, split=True)
+                     "About 26 weeks from the destination decision to launch day, then a year of monitoring. The name change runs on its own clock, set by accreditors and the Department of Education.", body, split=True)
 
 
 def ch_dip():
@@ -359,6 +368,43 @@ def ch_launch():
                      "Cutover is a sequence, not a switch. Each step has to pass before the next one starts.", body, tone="dark", split=True)
 
 
+def ch_naming():
+    states = [
+        ("Today", "navy", "www.uagc.edu › online-degrees › masters", "Online MBA | UAGC",
+         "Earn your MBA online at the University of Arizona Global Campus.", "University of Arizona Global Campus", "University of Arizona Global Campus"),
+        ("Step 1 · Endorsed interim", "red", "Old or new domain, whichever is live", "Online MBA: [Pathway], provided by UAGC",
+         "[Pathway] is provided by the University of Arizona Global Campus (UAGC). Graduates earn a degree from the University of Arizona Global Campus.",
+         "University of Arizona Global Campus (unchanged)", "University of Arizona Global Campus"),
+        ("Step 2 · Official name change", "river", "global.arizona.edu › online-degrees › masters", "Online MBA | [New name] (formerly UAGC)",
+         "UAGC is now [New name], part of the University of Arizona.", "[New name]; UAGC and Ashford become alternate names", "[New name]"),
+    ]
+    cards = []
+    for i, (lab, tone, url, title, desc, legal, degree) in enumerate(states):
+        cards.append(f"""<div class="serp{' now' if i == 1 else ''}"><span class="chip {tone}">{esc(lab)}</span>
+  <div class="snip"><span class="u">{esc(url)}</span><span class="t">{esc(title)}</span><span class="d">{esc(desc)}</span></div>
+  <dl><dt>Legal name in schema and disclosures</dt><dd>{esc(legal)}</dd><dt>Degree is from</dt><dd>{esc(degree)}</dd></dl></div>""")
+        if i == 0:
+            cards.append('<div class="gate"><span aria-hidden="true">→</span><b>New offer names go public</b></div>')
+        if i == 1:
+            cards.append('<div class="gate hard"><span aria-hidden="true">◆</span><b>Accreditors and the Department of Education approve</b><i>Date unknown</i></div>')
+    rules = [("Say who grants the degree", "One Compliance-approved line near the top of every pathway and program page, reused by every template."),
+             ("Never imply a University of Arizona degree", "Titles, descriptions, ads and schema must not let a pathway read as a degree from the University of Arizona itself."),
+             ("Keep \"UAGC\" indexable", "The endorsement keeps the name in titles and copy, which protects the 62% of top-query clicks that are branded."),
+             ("Hold the entity rename", "Wikidata, Wikipedia, directories and business profiles follow the legal name. They change at step 2, not at cutover."),
+             ("Build one name switch", "The name pattern is a single template setting, so step 2 is one change and both dates get annotated."),
+             ("Track both names", "Add pathway names and the degree-granting line to brand-fact and AI-visibility monitoring from day one.")]
+    rg = "".join(f'<div class="card"><h3>{esc(t)}</h3><p style="margin:0;font-size:15px;line-height:23px">{esc(d)}</p></div>' for t, d in rules)
+    body = f"""<div class="serps rv">{"".join(cards)}</div>
+<p class="src rv">Search-result mockups to show the naming pattern. Pathway and new names are placeholders, and the endorsement wording needs Compliance approval. Source: University guidance to the rebrand project, December 2026 (section 9.0 of the plan).</p>
+<div class="grid2 rv" style="margin-top:40px;align-items:center">
+  <p class="quote">The domain can move before the name does. <em>The legal name can't move early.</em></p>
+  <div><h3>What this does to the SEO plan</h3><p>The domain cutover and the name change are now two separate events. If cutover comes first, the new host launches in step 1 wording. The upside: while "UAGC" stays in the endorsement, old-name searches keep finding a matching page, so the brand cliff becomes a slope.</p></div>
+</div>
+<div class="grid3 rv" style="margin-top:32px">{rg}</div>"""
+    return k.chapter("naming", "09", "Interim naming", "The name changes in two steps",
+                     "UAGC has to keep its legal name until accreditors and the Department of Education approve the change. Until then the new offer is endorsed, not renamed: \"provided by UAGC\".", body, split=True)
+
+
 def ch_entity():
     nodes = [("Wikidata", "Official site, new label, former names"), ("Wikipedia", "Sourced edit request on the Talk page"), ("Knowledge Panel", "Claim it once sources agree"),
              ("Business profiles", "Google, Apple, Bing, Yelp, BBB"), ("Directories", "IPEDS, Scorecard, US News, Niche"), ("AI answer engines", "ChatGPT, Gemini, Perplexity, Copilot"),
@@ -371,7 +417,8 @@ def ch_entity():
         a = -math.pi / 2 + i * 2 * math.pi / len(nodes)
         x, y = cx + rx * math.cos(a), cy + ry * math.sin(a)
         parts.append(f'<line x1="{cx}" y1="{cy}" x2="{x:.1f}" y2="{y:.1f}" stroke="{BLUE}" stroke-width="1.5" class="flow-dash"/>')
-        parts.append(f'<g><rect x="{x-125:.1f}" y="{y-30:.1f}" width="250" height="60" rx="10" fill="#fff" stroke="{NAVY}" stroke-width="1.5"/>'
+        wait = n not in ("Bridge page", "AI answer engines", "Press release")
+        parts.append(f'<g><rect x="{x-116:.1f}" y="{y-30:.1f}" width="232" height="60" rx="10" fill="#fff" stroke="{RED if wait else NAVY}" stroke-width="{2 if wait else 1.5}"{' stroke-dasharray="6 4"' if wait else ""}/>'
                      f'<text x="{x:.1f}" y="{y-5:.1f}" text-anchor="middle" font-size="16" font-weight="700" fill="{NAVY}">{esc(n)}</text>'
                      f'<text x="{x:.1f}" y="{y+15:.1f}" text-anchor="middle" font-size="11.5" fill="{GRAY}">{esc(d)}</text></g>')
     parts.append(f'<circle cx="{cx}" cy="{cy}" r="104" fill="{RED}" opacity=".12"/><circle cx="{cx}" cy="{cy}" r="86" fill="{RED}"/>'
@@ -379,14 +426,14 @@ def ch_entity():
                  f'<text x="{cx}" y="{cy+12}" text-anchor="middle" font-size="13" fill="#fff">formerly UAGC,</text>'
                  f'<text x="{cx}" y="{cy+30}" text-anchor="middle" font-size="13" fill="#fff">formerly Ashford</text>')
     svg = f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="Ten sources that must agree on the new name: Wikidata, Wikipedia, Knowledge Panel, business profiles, directories, AI answer engines, schema, press release, bridge page and social profiles" class="svg-t">{"".join(parts)}</svg>'
-    body = f"""<div class="const scroll-x rv">{svg}</div>
+    body = f"""<div class="rv">{k.legend([("Dashed red outline: rename only after the official name change", RED), ("Solid outline: update during the endorsed interim", NAVY)])}</div><div class="const scroll-x rv">{svg}</div>
 <div class="grid3 rv" style="margin-top:32px">
-  <div class="card"><h3>Bridge for 6 to 12 months</h3><p style="margin:0">"UAGC is now [new name], part of the University of Arizona" on page, in titles and in structured data, with a permanent name-change page.</p></div>
+  <div class="card"><h3>Bridge for 6 to 12 months</h3><p style="margin:0">From the official name change: "UAGC is now [new name], part of the University of Arizona" on page, in titles and in structured data, with a permanent name-change page.</p></div>
   <div class="card"><h3>Answer the old-name questions</h3><p style="margin:0">"Is UAGC still accredited?" "Is my UAGC degree still valid?" Keep those on the new site so it ranks for the retiring name.</p></div>
   <div class="card"><h3>Hold the branded results</h3><p style="margin:0">Bid on the old name during the bridge so the new site owns the branded results page while organic catches up.</p></div>
 </div>"""
-    return k.chapter("entity", "09", "Brand and entity", "Redirects move URLs. The name moves separately.",
-                     "Search engines and AI assistants hold a picture of what UAGC is. That picture is built from sources the redirects never touch, and each one has to be updated by hand.", body, split=True)
+    return k.chapter("entity", "10", "Brand and entity", "Redirects move URLs. The name moves separately.",
+                     "Search engines and AI assistants hold a picture of what UAGC is. That picture is built from sources the redirects never touch, and each one has to be updated by hand.", body, tone="gray", split=True)
 
 
 def ch_monitor():
@@ -410,17 +457,19 @@ def ch_monitor():
 <h3 class="rv" style="margin:48px 0 16px">Three ways back</h3>
 <div class="grid3 rv">{rolls}</div>
 <p class="src rv">Decide in advance who can trigger a rollback and which thresholds qualify, for example conversions down more than 50% for 72 hours with redirect errors confirmed.</p>"""
-    return k.chapter("monitor", "10", "Monitoring and rollback", "Watch closely. Know the way back.",
-                     "Old and new properties are reported together for a year, against a trend-adjusted baseline, with thresholds agreed before launch.", body, tone="gray", split=True)
+    return k.chapter("monitor", "11", "Monitoring and rollback", "Watch closely. Know the way back.",
+                     "Old and new properties are reported together for a year, against a trend-adjusted baseline, with thresholds agreed before launch.", body, split=True)
 
 
 def ch_risks():
     risks = {
         "High": [("Subdomains left out of the redirect plan", "About half of organic traffic lost"), ("Redirect chains through ashford.edu", "Slower equity transfer, wasted crawl"),
                  ("Old-name demand collapses before the new name lands", "Branded leads drop"), ("Knowledge panel and AI answers keep the old name", "Confusion and lost trust"),
-                 ("Migration blamed for the existing decline", "Wrong decisions"), ("Cannibalization with Arizona Online (option B)", "Both sites rank worse")],
+                 ("Migration blamed for the existing decline", "Wrong decisions"), ("Cannibalization with Arizona Online (option B)", "Both sites rank worse"),
+                 ("Pathway pages read as a University of Arizona degree", "Misrepresentation risk; AI answers repeat it"), ("Two rounds of title and schema changes", "Ranking turbulence twice")],
         "Medium": [("Mass redirects to the homepage", "Lost rankings through soft 404s"), ("Launch during an enrollment peak", "Revenue hit during the dip"),
-                   ("SSO and portal deep links break", "Student support load"), ("Compliance disclosures wrong after the rebrand", "Regulatory risk")],
+                   ("SSO and portal deep links break", "Student support load"), ("Compliance disclosures wrong after the rebrand", "Regulatory risk"),
+                   ("Entity sources renamed before approval", "Conflicting facts in the Knowledge Panel and AI answers")],
         "Low": [("Redirects removed or a domain lapses", "Permanent loss of link equity")],
     }
     col = {"High": RED, "Medium": BLUE, "Low": SILVER}
@@ -431,8 +480,8 @@ def ch_risks():
                 f'<span style="font-size:14px;line-height:20px;color:{GRAY}">{esc(i)}</span></div>' for r, i in rs) + "</div>"
         for lv, rs in risks.items())
     body = f'<div class="grid3 rv" style="align-items:start">{cols}</div>'
-    return k.chapter("risks", "11", "Risk register", "Eleven ways this goes wrong",
-                     "Most of the high-likelihood risks aren't technical. They are about scope, naming and how the results get read.", body, split=True)
+    return k.chapter("risks", "12", "Risk register", "Fourteen ways this goes wrong",
+                     "Most of the high-likelihood risks aren't technical. They are about scope, naming and how the results get read.", body, tone="gray", split=True)
 
 
 def ch_questions():
@@ -443,15 +492,17 @@ def ch_questions():
           "Does UAGC remain a separately accredited institution after the rebrand?",
           "Who in University of Arizona IT controls DNS and redirect infrastructure for arizona.edu subdomains?",
           "Which programs, specializations and emphases are live in the 2026–27 catalog, and where does each retired one go?",
-          "Which pages must stay for compliance, and is there content Legal wants removed?"]
+          "Which pages must stay for compliance, and is there content Legal wants removed?",
+          "When do accreditors and the Department of Education expect to approve the name change, and does cutover wait for it?",
+          "What are the pathway names and the approved endorsement wording, and who signs off the degree-granting line?"]
     body = '<ol class="qs rv">' + "".join(f"<li>{esc(q)}</li>" for q in qs) + "</ol>"
-    return k.chapter("questions", "12", "Open questions", "Eight decisions that unblock the plan",
-                     "These sit with Omar and leadership. The first one sets the shape of everything else.", body, tone="gray", split=True)
+    return k.chapter("questions", "13", "Open questions", "Ten decisions that unblock the plan",
+                     "These sit with Omar and leadership. The first one sets the shape of everything else.", body, split=True)
 
 
 def build():
     chapters = [ch_stake(), ch_iceberg(), ch_destination(), ch_architecture(), ch_keepdrop(), ch_timeline(), ch_dip(),
-                ch_launch(), ch_entity(), ch_monitor(), ch_risks(), ch_questions()]
+                ch_launch(), ch_naming(), ch_entity(), ch_monitor(), ch_risks(), ch_questions()]
     return k.shell("Domain Migration SEO Plan: Visual Edition",
                    "A visual walkthrough of the plan to move uagc.edu to the University of Arizona brand without losing search equity.",
                    hero(), chapters, "UAGC-Domain-Migration-SEO-Plan.html", "Read the full plan", MD,

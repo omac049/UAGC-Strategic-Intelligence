@@ -168,12 +168,14 @@ uagc.edu is not just a website move, it is a **domain change plus a brand retire
 2. Change of Address in Search Console for **every** uagc.edu variant (www, apex and each subdomain), as Google's guidance now requires.
 3. Decide which pages to keep and which to drop before mapping ([section 6 of the migration plan](UAGC-Domain-Migration-SEO-Plan.md#6-pages-to-keep-and-pages-to-drop)). Every dropped URL with traffic or links still gets a 301 to its nearest equivalent; 410 is the exception.
 4. Move content 1:1 first, redesign and consolidate later. Never change domain, templates, URL structure and brand on the same day if it can be avoided.
-5. A dual-brand bridge period ("UAGC is now [new name], part of the University of Arizona") on page, in titles and in structured data, so search engines and AI answer engines connect the old and new entity.
+5. A two-step name change ([section 9.0 of the migration plan](UAGC-Domain-Migration-SEO-Plan.md#90-interim-naming-the-endorsement-phase-added-december-11-2026)). UAGC keeps its legal name for accreditation and Department of Education purposes until the official name change is approved, so the first step is an endorsed name ("[Pathway], provided by UAGC") and every page says plainly that the degree comes from the University of Arizona Global Campus. Only after approval does the bridge wording ("UAGC is now [new name], part of the University of Arizona") go on page, in titles and in structured data.
 6. Benchmarks captured before launch and a monitored, staged cutover with a rollback plan.
 
 **Expected impact:** plan for a 10% to 30% dip in non-brand organic traffic for 2 to 4 months after cutover, recovering by month 6 if redirects are clean. Branded "uagc" traffic will decline permanently as the name fades; the goal is to have the new brand capture that intent, not to keep it.
 
 **Timeline:** ~6 months from decision to cutover, plus 12 months of post-move monitoring (section 13 of the migration plan).
+
+**Naming during the interim (added December 11, 2026):** new content in 4.2 and the Q2 "build for the new brand" work should be written so the name pattern is a template setting, not hard-coded copy. Until the official name change, pathway and program pages use the endorsement ("[Pathway], provided by UAGC"), keep "University of Arizona Global Campus" as the degree-granting institution, and never imply a degree from the University of Arizona itself. Comparison content ("University of Arizona vs. UAGC", pillar 2) should explain the endorsement in plain words.
 
 ---
 
@@ -332,3 +334,4 @@ Brand monitoring and AI-answer visibility (brand facts, wrong-facts tracking, AI
 - Blog redesign: status of the Dentsu tactical plan
 - Newsletter: launched or still TBD? (Groundwork has a module; ESP undecided)
 - Migration destination: dedicated arizona.edu subdomain (assumed), online.arizona.edu, or a www.arizona.edu subfolder?
+- Naming: when is the official name change expected from accreditors and the Department of Education, and what are the pathway names and approved endorsement wording for the interim?

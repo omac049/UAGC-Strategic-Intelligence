@@ -1,6 +1,6 @@
 # UAGC → University of Arizona: SEO Domain Migration Plan
 
-> **Status:** DRAFT v1.1 (Dec 10, 2026: added section 6, pages to keep and drop). Companion to [UAGC-Strategy-2027.md](UAGC-Strategy-2027.md); section 0 is written so it can be pulled into that document as its own section.
+> **Status:** DRAFT v1.2 (Dec 11, 2026: added the interim naming phase, section 9.0; Dec 10: added section 6, pages to keep and drop). Companion to [UAGC-Strategy-2027.md](UAGC-Strategy-2027.md); section 0 is written so it can be pulled into that document as its own section.
 > **Scope:** retiring the uagc.edu domain and brand and moving its search equity, content and entity signals to a University of Arizona property.
 > **Chosen path:** the University hasn't confirmed the destination, so this plan is built on the option that is best for SEO: **a dedicated University of Arizona subdomain** (shown as `global.arizona.edu`, a placeholder name) with a 1:1 URL move. Merging into online.arizona.edu and a subfolder on www.arizona.edu are covered as alternatives in section 3, with what changes if one of them is chosen.
 
@@ -20,10 +20,10 @@ uagc.edu is not just a website move, it is a **domain change plus a brand retire
 2. Change of Address in Search Console for **every** uagc.edu variant (www, apex and each subdomain), as Google's guidance now requires.
 3. Decide which pages to keep and which to drop before mapping (section 6). Every dropped URL with traffic or links still gets a 301 to its nearest equivalent; 410 is the exception.
 4. Move content 1:1 first, redesign and consolidate later. Never change domain, templates, URL structure and brand on the same day if it can be avoided.
-5. A dual-brand bridge period ("UAGC is now [new name], part of the University of Arizona") on page, in titles and in structured data, so search engines and AI answer engines connect the old and new entity.
+5. A two-step name change (section 9.0). UAGC keeps its legal name for accreditation and Department of Education purposes until the official name change is approved, so the first step is an endorsed name ("[Pathway], provided by UAGC") and every page says plainly that the degree comes from the University of Arizona Global Campus. Only after approval does the bridge wording ("UAGC is now [new name], part of the University of Arizona") go on page, in titles and in structured data.
 6. Benchmarks captured before launch and a monitored, staged cutover with a rollback plan.
 
-**Expected impact:** plan for a 10% to 30% dip in non-brand organic traffic for 2 to 4 months after cutover, recovering by month 6 if redirects are clean. Branded "uagc" traffic will decline permanently as the name fades; the goal is to have the new brand capture that intent, not to keep it.
+**Expected impact:** plan for a 10% to 30% dip in non-brand organic traffic for 2 to 4 months after cutover, recovering by month 6 if redirects are clean. Branded "uagc" traffic will decline permanently as the name fades; the goal is to have the new brand capture that intent, not to keep it. The interim naming phase slows that fade: while "UAGC" stays in the endorsement and the legal name, old-name searches keep finding a matching page.
 
 **Timeline:** ~6 months from decision to cutover, plus 12 months of post-move monitoring (section 13).
 
@@ -385,7 +385,34 @@ Required if option B (merge with Arizona Online) is chosen; optional otherwise.
 
 Redirects move URLs. The **entity** (what Google, Bing and AI assistants believe UAGC is) has to be moved separately.
 
-### 9.1 On-site messaging (bridge period, 6 to 12 months)
+### 9.0 Interim naming: the endorsement phase (added December 11, 2026)
+
+University guidance from the rebrand project (December 2026): UAGC has to keep its name for legal and accreditation reasons until an official name change is in place with its accreditors and the Department of Education. Until then the new offer is named through an endorsement, for example "Pathway B provided by UAGC" (pathway names are placeholders), and it must be clear that the pathway leads to a degree from the University of Arizona Global Campus.
+
+So the name moves in two steps, and the domain move is a separate event that can land in either one:
+
+| | Step 1: endorsed (interim) | Step 2: official name change |
+|---|---|---|
+| Starts | When the new offer names go public | When accreditors and the Department of Education approve the change (date unknown) |
+| Offer name on page | "[Pathway], provided by UAGC" | "[New name]", with "formerly UAGC" for 6 to 12 months |
+| Institution named as degree-granting | University of Arizona Global Campus, on every program and pathway page | [New name] |
+| Title pattern | `Online MBA: [Pathway], provided by UAGC` | `Online MBA \| [New name] (formerly UAGC)` |
+| Organization schema | `name` and `legalName` stay "University of Arizona Global Campus"; the pathway is a program or `brand`, with UAGC as `provider` | `name` changes; UAGC and Ashford move to `alternateName` (section 8) |
+| Wikidata, Wikipedia, IPEDS, College Scorecard, HLC, state authorization, Google Business Profile | Don't rename. They follow the legal name. Add the University of Arizona relationship and the new website only | Rename (9.2 to 9.4) |
+| Accreditation and disclosure copy | Unchanged legal name | Updated with Compliance sign-off |
+
+Rules for the interim:
+- **Say who grants the degree.** One standard line near the top of every pathway and program page and in the FAQ: "[Pathway] is provided by the University of Arizona Global Campus (UAGC). Graduates earn a degree from the University of Arizona Global Campus." Compliance approves the wording once, and templates reuse it.
+- **Never imply a University of Arizona degree.** Titles, meta descriptions, ad copy and schema must not let a pathway read as a degree from the University of Arizona itself. This is a compliance rule first and an SEO rule second: AI answers repeat whatever the page implies.
+- **Keep "UAGC" indexable.** The endorsement keeps "UAGC" and "University of Arizona Global Campus" in titles and body copy, which protects the roughly 62% of top-query clicks that are branded. Don't strip the name early.
+- **Hold the entity rename.** Sections 9.2 to 9.4 run at step 2, not at cutover. Updating Wikidata, directories or business profiles to a name the accreditor hasn't approved creates conflicting facts that search engines and AI answers will pick up.
+- **Expect two title waves.** Templates need a single setting for the name pattern so step 2 is one change, and Position Tracking should annotate both dates.
+- **Track both names.** Add the pathway names, the endorsement wording and the degree-granting line to brand-fact and AI-visibility monitoring from the day they go public.
+
+If the domain cutover comes before approval, the new host launches in step 1 wording and everything in sections 4 to 8 and 11 still applies. If approval comes first, steps 1 and 2 collapse and the bridge wording in 9.1 goes live at cutover.
+
+### 9.1 On-site messaging (bridge period, 6 to 12 months, from the official name change)
+- Applies from step 2 in 9.0. Before the official name change, use the endorsement wording instead.
 - Global banner and homepage module: "University of Arizona Global Campus (UAGC) is now [New Name], part of the University of Arizona." Link to a permanent **"About our name change"** page on the new site.
 - Dual-brand titles on brand and program pages, e.g. `Online MBA | [New Name] (formerly UAGC)`, then drop "formerly UAGC" after search volume for the old name falls.
 - Keep "UAGC" and "University of Arizona Global Campus" in body copy and FAQs ("Is UAGC still accredited?", "What happened to UAGC?", "Is my UAGC degree still valid?") so the new pages rank for old-name queries.
@@ -490,7 +517,9 @@ Keep uagc.edu (and ashford.edu) registered and auto-renewed indefinitely with re
 | 5. Launch | T-0 | Section 11.1 sequence, 72-hour war room |
 | 6. Stabilize | T+1 to T+12 weeks | Daily then weekly monitoring, fix 404s, outreach wave 1, GBP/Wikipedia/Wikidata/directories |
 | 7. Consolidate (if option B) | T+8 to T+20 weeks | Merge overlapping program and blog content, second redirect wave |
-| 8. Transition brand | T+6 to T+12 months | Drop "formerly UAGC" from titles as old-name demand falls; keep the name-change page and redirects permanently |
+| 8a. Endorsed interim | From the public naming until approval (date unknown; may start before T-0) | "[Pathway], provided by UAGC"; legal name unchanged in schema, disclosures, directories and listings (section 9.0) |
+| 8b. Official name change | On accreditor and Department of Education approval | Switch titles and schema to the new name, start the "formerly UAGC" bridge, and run the entity updates in 9.2 to 9.4 |
+| 8c. Transition brand | 6 to 12 months after 8b | Drop "formerly UAGC" from titles as old-name demand falls; keep the name-change page and redirects permanently |
 
 ---
 
@@ -509,6 +538,9 @@ Keep uagc.edu (and ashford.edu) registered and auto-renewed indefinitely with re
 | Migration blamed for pre-existing decline | High | Wrong decisions | Trend-adjusted baseline (section 1.1) |
 | SSO and student portal deep links break | Medium | Student support load | Identity team in plan, hostname-level redirects tested |
 | Compliance disclosures wrong after rebrand | Medium | Regulatory risk | Compliance sign-off on templates and program pages |
+| Pathway pages read as a University of Arizona degree during the interim | High | Misrepresentation risk; AI answers repeat it | Standard degree-granting line on every page, endorsement in titles, Compliance-approved wording (section 9.0) |
+| Entity sources renamed before accreditors and the Department of Education approve | Medium | Conflicting facts in the Knowledge Panel and AI answers; compliance exposure | Gate 9.2 to 9.4 on approval; one owner for the name switch |
+| Two rounds of title and schema changes | High | Ranking turbulence twice | One template setting for the name pattern; annotate both dates; don't combine step 2 with other changes |
 
 ---
 
@@ -522,6 +554,8 @@ Keep uagc.edu (and ashford.edu) registered and auto-renewed indefinitely with re
 6. Who in U of A IT controls DNS and redirect infrastructure for arizona.edu subdomains?
 7. Which program pages, specializations and emphases are live in the 2026–27 catalog, and where does each retired one go (for example, is sport performance psychology now the DPS Performance Psychology specialization)? Section 6.3 needs a program owner's sign-off.
 8. Which pages must stay for compliance (disclosures, teach-out, state authorization), and is there any content Legal wants removed (410)?
+9. When do accreditors and the Department of Education expect to approve the official name change, and does the domain cutover wait for it or go ahead in the endorsed interim?
+10. What are the pathway names, what is the approved endorsement wording ("provided by UAGC" or another form), and who signs off the degree-granting line?
 
 ---
 

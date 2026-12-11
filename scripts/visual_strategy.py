@@ -271,7 +271,8 @@ def ch_roadmap():
 </svg>"""
     body = f"""<div class="grid4 rv" style="align-items:stretch">{cards}</div>
 <div class="panel rv" style="margin-top:32px"><div class="scroll-x">{track}</div><p class="src">Q3 is the target window only if the destination decision lands in Q1. If the cutover date moves, Q3 and Q4 move with it. Thirty-day sprints run inside each quarter.</p>
-<p style="margin:16px 0 0"><a class="lnk" href="UAGC-Domain-Migration-Visual.html">See the migration plan, visual edition →</a></p></div>"""
+<p style="margin:16px 0 0"><a class="lnk" href="UAGC-Domain-Migration-Visual.html">See the migration plan, visual edition →</a></p></div>
+<div class="card rv" style="margin-top:20px;border-left:6px solid {RED}"><h3>The name changes in two steps</h3><p style="margin:0">UAGC keeps its legal name until accreditors and the Department of Education approve the change. Until then, new pages use an endorsement ("[Pathway], provided by UAGC") and say plainly that the degree comes from the University of Arizona Global Campus. Build the Q2 content so the name pattern is one template setting. <a class="lnk" href="UAGC-Domain-Migration-Visual.html#naming">See the naming chapter →</a></p></div>"""
     return k.chapter("roadmap", "09", "2027 roadmap", "Fix. Build. Migrate. Recover.",
                      "The migration takes about six months from decision to cutover, and that sets the shape of the year.", body, split=True)
 
@@ -313,7 +314,8 @@ def ch_operating():
     parts.append(f'<text x="{cx}" y="{cy+4}" text-anchor="middle" font-size="64" font-weight="800" fill="{NAVY}">30</text><text x="{cx}" y="{cy+30}" text-anchor="middle" font-size="16" fill="{GRAY}">day sprints</text>')
     svg = f'<svg viewBox="0 0 420 420" role="img" aria-label="30-day sprint cycle: plan, create, launch, measure" class="svg-t">{"".join(parts)}</svg>'
     qs = ["Migration destination: a dedicated arizona.edu subdomain (assumed), online.arizona.edu, or a www.arizona.edu subfolder?", "Referral and syndication partners: do we have any?",
-          "Blog redesign: what is the status of the agency's tactical plan?", "Newsletter: launched, or still to be decided? The module exists; the platform isn't chosen."]
+          "Blog redesign: what is the status of the agency's tactical plan?", "Newsletter: launched, or still to be decided? The module exists; the platform isn't chosen.",
+          "Naming: when is the official name change expected, and what are the pathway names and approved endorsement wording for the interim?"]
     body = f"""<div class="cycle rv"><div>{svg}</div>
 <div><h3>How the work runs</h3>
 <p><b>Workflow.</b> Topic ideation, an editorial calendar two to three months ahead, draft, review (editor, SEO, compliance, legal when needed), publish, distribute.</p>
@@ -321,7 +323,7 @@ def ch_operating():
 <p><b>Recurring.</b> A quarterly SEO refresh list and an annual compliance review.</p>
 <p><b>Tooling.</b> Brand facts and AI-answer visibility are tracked in the SEO Intelligence Platform. Add the new brand name and the bridge wording to its brand facts before cutover.</p></div></div>
 <h3 class="rv" style="margin:56px 0 16px">Still open</h3><ol class="qs rv">{"".join(f"<li>{esc(q)}</li>" for q in qs)}</ol>"""
-    return k.chapter("operating", "11", "Operating model", "Thirty-day sprints. Four open questions.",
+    return k.chapter("operating", "11", "Operating model", "Thirty-day sprints. Five open questions.",
                      "The cadence carries over from 2025. What is new is that every sprint has to fit around the migration track.", body, tone="gray", split=True)
 
 

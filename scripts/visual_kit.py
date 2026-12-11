@@ -8,7 +8,7 @@ import html as _html
 
 RED, BLUE, SKY, RIVER, NAVY, TAN, GRAY = "#AB0520", "#0076A8", "#81D3EB", "#007D8A", "#0C234B", "#D6D2C4", "#53565A"
 NAVY_DARK, LINE, SILVER, PAPER = "#05193C", "#D0D0CE", "#98A4AE", "#F1F1F0"
-AS_OF = "December 10, 2026"
+AS_OF = "December 11, 2026"
 REPO_BLOB = "https://github.com/omac049/UAGC-Strategic-Intelligence/blob/main/"
 
 
